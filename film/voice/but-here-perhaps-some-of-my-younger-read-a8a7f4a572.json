@@ -1,0 +1,114 @@
+{
+ "text": "But here, perhaps, some of my younger Readers may ask how a woman in Flatland can make herself invisible.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "63a327c3145e22b8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "here,",
+   0.194,
+   0.519
+  ],
+  [
+   "perhaps,",
+   0.679,
+   1.4040000000000001
+  ],
+  [
+   "some",
+   1.579,
+   1.729
+  ],
+  [
+   "of",
+   1.754,
+   1.804
+  ],
+  [
+   "my",
+   1.854,
+   2.054
+  ],
+  [
+   "younger",
+   2.129,
+   2.4290000000000003
+  ],
+  [
+   "Readers",
+   2.479,
+   2.854
+  ],
+  [
+   "may",
+   2.904,
+   3.079
+  ],
+  [
+   "ask",
+   3.154,
+   3.704
+  ],
+  [
+   "how",
+   3.8040000000000003,
+   3.954
+  ],
+  [
+   "a",
+   4.004,
+   4.054
+  ],
+  [
+   "woman",
+   4.129,
+   4.428999999999999
+  ],
+  [
+   "in",
+   4.478999999999999,
+   4.579
+  ],
+  [
+   "Flatland",
+   4.654,
+   5.428999999999999
+  ],
+  [
+   "can",
+   5.504,
+   5.629
+  ],
+  [
+   "make",
+   5.678999999999999,
+   5.879
+  ],
+  [
+   "herself",
+   5.928999999999999,
+   6.404
+  ],
+  [
+   "invisible.",
+   6.478999999999999,
+   7.206666666666666
+  ]
+ ]
+}

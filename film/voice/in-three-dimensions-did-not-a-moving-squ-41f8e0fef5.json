@@ -1,0 +1,139 @@
+{
+ "text": "In Three Dimensions, did not a moving Square produce\u2014did not this eye of mine behold it\u2014that blessed Being, a Cube, with eight terminal points?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e25361d57084224f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "In",
+   0.094,
+   0.194
+  ],
+  [
+   "Three",
+   0.269,
+   0.444
+  ],
+  [
+   "Dimensions,",
+   0.519,
+   1.444
+  ],
+  [
+   "did",
+   1.569,
+   1.719
+  ],
+  [
+   "not",
+   1.719,
+   1.869
+  ],
+  [
+   "a",
+   1.869,
+   1.994
+  ],
+  [
+   "moving",
+   1.994,
+   2.319
+  ],
+  [
+   "Square",
+   2.394,
+   2.719
+  ],
+  [
+   "produce\u2014did",
+   2.769,
+   3.794
+  ],
+  [
+   "not",
+   3.794,
+   3.944
+  ],
+  [
+   "this",
+   3.994,
+   4.169
+  ],
+  [
+   "eye",
+   4.319,
+   4.419
+  ],
+  [
+   "of",
+   4.444,
+   4.544
+  ],
+  [
+   "mine",
+   4.594,
+   4.894
+  ],
+  [
+   "behold",
+   4.944,
+   5.394
+  ],
+  [
+   "it\u2014that",
+   5.444,
+   6.119
+  ],
+  [
+   "blessed",
+   6.194,
+   6.469
+  ],
+  [
+   "Being,",
+   6.669,
+   7.194
+  ],
+  [
+   "a",
+   7.194,
+   7.444
+  ],
+  [
+   "Cube,",
+   7.444,
+   7.994
+  ],
+  [
+   "with",
+   8.119,
+   8.269
+  ],
+  [
+   "eight",
+   8.394,
+   8.569
+  ],
+  [
+   "terminal",
+   8.644,
+   9.069
+  ],
+  [
+   "points?",
+   9.144,
+   9.685333333333332
+  ]
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "section": "s00_front",
+ "title": "Front matter — half-title, title page, imprint, dedication, contents, Part I title page",
+ "parts": [
+  {
+   "scene": "S00",
+   "first": "s00.000",
+   "last": "s00.040"
+  }
+ ],
+ "unspoken": [
+  "CONTENTS",
+  "PART I",
+  "THIS WORLD",
+  "PART II",
+  "OTHER WORLDS"
+ ],
+ "lines": [
+  {
+   "id": "s00.000",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 1,
+   "pause": 2.5,
+   "text": "FLATLAND"
+  },
+  {
+   "id": "s00.001",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 2,
+   "pause": 2.5,
+   "text": "A Romance of Many Dimensions"
+  },
+  {
+   "id": "s00.002",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 3,
+   "pause": 1.2,
+   "text": "FLATLAND A Romance of Many Dimensions"
+  },
+  {
+   "id": "s00.004",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 5,
+   "pause": 2.0,
+   "text": "With Illustrations by the Author, A SQUARE"
+  },
+  {
+   "id": "s00.006",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 7,
+   "pause": 1.2,
+   "text": "“Fie, fie, how franticly I square my talk!’"
+  },
+  {
+   "id": "s00.007",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 8,
+   "pause": 0.45,
+   "text": "LONDON"
+  },
+  {
+   "id": "s00.008",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 9,
+   "pause": 0.45,
+   "text": "SEELEY & CO., 46, 47 & 48, ESSEX STREET, STRAND"
+  },
+  {
+   "id": "s00.009",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 10,
+   "pause": 0.45,
+   "text": "(Late of 54 FLEET STREET)"
+  },
+  {
+   "id": "s00.010",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 11,
+   "pause": 2.5,
+   "text": "1884"
+  },
+  {
+   "id": "s00.011",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 12,
+   "pause": 2.5,
+   "text": "LONDON: R. CLAY, SONS, AND TAYLOR, BREAD STREET HILL."
+  },
+  {
+   "id": "s00.014",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 15,
+   "pause": 0.6,
+   "text": "To The Inhabitants of SPACE IN GENERAL And H. C. IN PARTICULAR"
+  },
+  {
+   "id": "s00.017",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 18,
+   "pause": 0.8,
+   "text": "This Work is Dedicated By a Humble Native of Flatland"
+  },
+  {
+   "id": "s00.019",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 20,
+   "pause": 0.8,
+   "text": "In the Hope that Even as he was Initiated into the Mysteries Of THREE Dimensions"
+  },
+  {
+   "id": "s00.022",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 23,
+   "pause": 1.0,
+   "text": "Having been previously conversant With ONLY Two"
+  },
+  {
+   "id": "s00.024",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 25,
+   "pause": 0.6,
+   "text": "So the Citizens of that Celestial Region May aspire yet higher and higher"
+  },
+  {
+   "id": "s00.026",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 27,
+   "pause": 1.2,
+   "text": "To the Secrets of FOUR FIVE OR EVEN SIX Dimensions"
+  },
+  {
+   "id": "s00.027",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 28,
+   "pause": 0.6,
+   "text": "Thereby contributing To the Enlargement of THE IMAGINATION"
+  },
+  {
+   "id": "s00.029",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 30,
+   "pause": 1.0,
+   "text": "And the possible Development Of that most rare and excellent Gift of MODESTY"
+  },
+  {
+   "id": "s00.031",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 32,
+   "pause": 2.5,
+   "text": "Among the Superior Races Of SOLID HUMANITY"
+  },
+  {
+   "id": "s00.038",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 39,
+   "pause": 1.0,
+   "text": "PART I"
+  },
+  {
+   "id": "s00.039",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 40,
+   "pause": 1.2,
+   "text": "THIS WORLD"
+  },
+  {
+   "id": "s00.040",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 41,
+   "pause": 3.0,
+   "text": "“Be patient, for the world is broad and wide.”"
+  }
+ ]
+}

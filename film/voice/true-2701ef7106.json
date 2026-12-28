@@ -1,0 +1,24 @@
+{
+ "text": "\u201cTrue,\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9ae5ec96e74d2e22",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cTrue,\u201d",
+   0.26666666666666666,
+   0.5858156028368794
+  ]
+ ]
+}

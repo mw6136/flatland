@@ -1,0 +1,129 @@
+{
+ "text": "\u201cGo to bed,\u201d said I, a little ruffled by his interruption; \u201cif you would talk less nonsense, you would remember more sense.\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e07c25de7ad698b3",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cGo",
+   0.069,
+   0.244
+  ],
+  [
+   "to",
+   0.294,
+   0.369
+  ],
+  [
+   "bed,\u201d",
+   0.419,
+   0.869
+  ],
+  [
+   "said",
+   1.044,
+   1.219
+  ],
+  [
+   "I,",
+   1.269,
+   1.719
+  ],
+  [
+   "a",
+   1.844,
+   1.869
+  ],
+  [
+   "little",
+   1.919,
+   2.169
+  ],
+  [
+   "ruffled",
+   2.244,
+   2.619
+  ],
+  [
+   "by",
+   2.669,
+   2.844
+  ],
+  [
+   "his",
+   2.894,
+   3.019
+  ],
+  [
+   "interruption;",
+   3.044,
+   4.094
+  ],
+  [
+   "\u201cif",
+   4.269,
+   4.344
+  ],
+  [
+   "you",
+   4.394,
+   4.469
+  ],
+  [
+   "would",
+   4.494,
+   4.619
+  ],
+  [
+   "talk",
+   4.694,
+   4.969
+  ],
+  [
+   "less",
+   5.019,
+   5.219
+  ],
+  [
+   "nonsense,",
+   5.269,
+   6.069
+  ],
+  [
+   "you",
+   6.194,
+   6.269
+  ],
+  [
+   "would",
+   6.319,
+   6.444
+  ],
+  [
+   "remember",
+   6.494,
+   6.919
+  ],
+  [
+   "more",
+   6.969,
+   7.144
+  ],
+  [
+   "sense.\u201d",
+   7.269,
+   7.8293333333333335
+  ]
+ ]
+}

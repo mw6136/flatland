@@ -1,0 +1,144 @@
+{
+ "text": "This is effected by carefully-kept pedigrees, which are preserved and supervised by the State; and without a certified pedigree no Woman is allowed to marry.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "645aa0f5d7eda15a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "This",
+   0.069,
+   0.294
+  ],
+  [
+   "is",
+   0.369,
+   0.469
+  ],
+  [
+   "effected",
+   0.519,
+   1.044
+  ],
+  [
+   "by",
+   1.094,
+   1.269
+  ],
+  [
+   "carefully-kept",
+   1.344,
+   2.144
+  ],
+  [
+   "pedigrees,",
+   2.194,
+   3.144
+  ],
+  [
+   "which",
+   3.269,
+   3.444
+  ],
+  [
+   "are",
+   3.494,
+   3.544
+  ],
+  [
+   "preserved",
+   3.594,
+   4.369
+  ],
+  [
+   "and",
+   4.444,
+   4.544
+  ],
+  [
+   "supervised",
+   4.644,
+   5.344
+  ],
+  [
+   "by",
+   5.394,
+   5.519
+  ],
+  [
+   "the",
+   5.569,
+   5.644
+  ],
+  [
+   "State;",
+   5.719,
+   6.569
+  ],
+  [
+   "and",
+   6.694,
+   6.769
+  ],
+  [
+   "without",
+   6.794,
+   7.069
+  ],
+  [
+   "a",
+   7.094,
+   7.144
+  ],
+  [
+   "certified",
+   7.244,
+   7.844
+  ],
+  [
+   "pedigree",
+   7.894,
+   8.694
+  ],
+  [
+   "no",
+   8.844,
+   9.044
+  ],
+  [
+   "Woman",
+   9.094,
+   9.419
+  ],
+  [
+   "is",
+   9.494,
+   9.594
+  ],
+  [
+   "allowed",
+   9.644,
+   9.994
+  ],
+  [
+   "to",
+   10.044,
+   10.119
+  ],
+  [
+   "marry.",
+   10.169,
+   10.666666666666666
+  ]
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "text": "In that blessed region of Four Dimensions, shall we linger on the threshold of the Fifth, and not enter therein?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f16e39e339e9b3f8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "In",
+   0.094,
+   0.169
+  ],
+  [
+   "that",
+   0.219,
+   0.394
+  ],
+  [
+   "blessed",
+   0.469,
+   0.744
+  ],
+  [
+   "region",
+   0.919,
+   1.419
+  ],
+  [
+   "of",
+   1.494,
+   1.594
+  ],
+  [
+   "Four",
+   1.694,
+   1.869
+  ],
+  [
+   "Dimensions,",
+   1.969,
+   3.019
+  ],
+  [
+   "shall",
+   3.169,
+   3.294
+  ],
+  [
+   "we",
+   3.319,
+   3.369
+  ],
+  [
+   "linger",
+   3.469,
+   3.744
+  ],
+  [
+   "on",
+   3.894,
+   3.994
+  ],
+  [
+   "the",
+   3.994,
+   4.069
+  ],
+  [
+   "threshold",
+   4.144,
+   4.644
+  ],
+  [
+   "of",
+   4.669,
+   4.769
+  ],
+  [
+   "the",
+   4.769,
+   4.844
+  ],
+  [
+   "Fifth,",
+   4.944,
+   5.569
+  ],
+  [
+   "and",
+   5.719,
+   5.794
+  ],
+  [
+   "not",
+   5.844,
+   6.094
+  ],
+  [
+   "enter",
+   6.219,
+   6.494
+  ],
+  [
+   "therein?",
+   6.569,
+   7.253333333333333
+  ]
+ ]
+}

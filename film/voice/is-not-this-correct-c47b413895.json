@@ -1,0 +1,39 @@
+{
+ "text": "Is not this correct?\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6ec6ccb745566203",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Is",
+   0.11166666666666666,
+   0.23666666666666666
+  ],
+  [
+   "not",
+   0.2866666666666667,
+   0.5366666666666666
+  ],
+  [
+   "this",
+   0.5866666666666667,
+   0.7866666666666666
+  ],
+  [
+   "correct?\u201d",
+   0.8616666666666667,
+   1.536
+  ]
+ ]
+}

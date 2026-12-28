@@ -1,0 +1,104 @@
+{
+ "text": "and in my nightly visions the mysterious precept, \u201cUpward, not Northward,\u201d haunts me like a soul-devouring Sphinx.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e9d56e2bc6371a1e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.094,
+   0.194
+  ],
+  [
+   "in",
+   0.244,
+   0.319
+  ],
+  [
+   "my",
+   0.344,
+   0.494
+  ],
+  [
+   "nightly",
+   0.544,
+   0.869
+  ],
+  [
+   "visions",
+   0.919,
+   1.619
+  ],
+  [
+   "the",
+   1.694,
+   1.744
+  ],
+  [
+   "mysterious",
+   1.794,
+   2.519
+  ],
+  [
+   "precept,",
+   2.594,
+   3.369
+  ],
+  [
+   "\u201cUpward,",
+   3.544,
+   3.994
+  ],
+  [
+   "not",
+   4.174,
+   4.349
+  ],
+  [
+   "Northward,\u201d",
+   4.424,
+   5.199
+  ],
+  [
+   "haunts",
+   5.349,
+   5.599
+  ],
+  [
+   "me",
+   5.624,
+   5.724
+  ],
+  [
+   "like",
+   5.749,
+   5.899
+  ],
+  [
+   "a",
+   5.924,
+   5.974
+  ],
+  [
+   "soul-devouring",
+   6.049,
+   6.849
+  ],
+  [
+   "Sphinx.",
+   6.924,
+   7.5040000000000004
+  ]
+ ]
+}

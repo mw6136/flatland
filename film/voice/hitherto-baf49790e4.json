@@ -1,0 +1,24 @@
+{
+ "text": "\u201cHitherto,\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "97b461c9be5baea7",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cHitherto,\u201d",
+   0.2173758865248227,
+   0.8556737588652483
+  ]
+ ]
+}

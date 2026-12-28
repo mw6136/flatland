@@ -1,0 +1,49 @@
+{
+ "text": "But I mean to prove mine.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "49e4a10c49bbde1f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.14148936170212767,
+   0.24787234042553194
+  ],
+  [
+   "I",
+   0.301063829787234,
+   0.4074468085106383
+  ],
+  [
+   "mean",
+   0.46063829787234045,
+   0.6734042553191489
+  ],
+  [
+   "to",
+   0.7265957446808512,
+   0.8063829787234043
+  ],
+  [
+   "prove",
+   0.8595744680851065,
+   1.1255319148936171
+  ],
+  [
+   "mine.",
+   1.1787234042553194,
+   2.269148936170213
+  ]
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "text": "Well, that is just what we see when one of our triangular or other acquaintances comes towards us in Flatland.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "2498c95950b01b06",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Well,",
+   0.094,
+   0.369
+  ],
+  [
+   "that",
+   0.419,
+   0.569
+  ],
+  [
+   "is",
+   0.619,
+   0.719
+  ],
+  [
+   "just",
+   0.794,
+   1.069
+  ],
+  [
+   "what",
+   1.119,
+   1.244
+  ],
+  [
+   "we",
+   1.294,
+   1.419
+  ],
+  [
+   "see",
+   1.519,
+   1.894
+  ],
+  [
+   "when",
+   1.944,
+   2.094
+  ],
+  [
+   "one",
+   2.144,
+   2.269
+  ],
+  [
+   "of",
+   2.294,
+   2.344
+  ],
+  [
+   "our",
+   2.369,
+   2.469
+  ],
+  [
+   "triangular",
+   2.519,
+   3.594
+  ],
+  [
+   "or",
+   3.719,
+   3.869
+  ],
+  [
+   "other",
+   3.944,
+   4.169
+  ],
+  [
+   "acquaintances",
+   4.219,
+   5.194
+  ],
+  [
+   "comes",
+   5.294,
+   5.594
+  ],
+  [
+   "towards",
+   5.644,
+   6.069
+  ],
+  [
+   "us",
+   6.094,
+   6.544
+  ],
+  [
+   "in",
+   6.644,
+   6.744
+  ],
+  [
+   "Flatland.",
+   6.819,
+   7.466666666666667
+  ]
+ ]
+}

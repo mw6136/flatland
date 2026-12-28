@@ -1,0 +1,89 @@
+{
+ "text": "But a general view of the Code may be obtained from the following summary:\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "34a9d3f247b47256",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "a",
+   0.144,
+   0.294
+  ],
+  [
+   "general",
+   0.294,
+   0.744
+  ],
+  [
+   "view",
+   0.819,
+   0.994
+  ],
+  [
+   "of",
+   1.044,
+   1.144
+  ],
+  [
+   "the",
+   1.144,
+   1.219
+  ],
+  [
+   "Code",
+   1.294,
+   1.919
+  ],
+  [
+   "may",
+   2.019,
+   2.119
+  ],
+  [
+   "be",
+   2.169,
+   2.244
+  ],
+  [
+   "obtained",
+   2.319,
+   3.094
+  ],
+  [
+   "from",
+   3.169,
+   3.319
+  ],
+  [
+   "the",
+   3.319,
+   3.394
+  ],
+  [
+   "following",
+   3.494,
+   3.969
+  ],
+  [
+   "summary:\u2014",
+   4.069,
+   4.629333333333333
+  ]
+ ]
+}

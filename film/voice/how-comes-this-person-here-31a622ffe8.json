@@ -1,0 +1,44 @@
+{
+ "text": "\u201cHow comes this person here?\u201d",
+ "voice": "KokoroVoice(name='bf_emma', speed=0.88, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "274e93ad28f2a072",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cHow",
+   0.16166666666666665,
+   0.33666666666666667
+  ],
+  [
+   "comes",
+   0.38666666666666666,
+   0.6866666666666666
+  ],
+  [
+   "this",
+   0.7366666666666667,
+   0.8866666666666667
+  ],
+  [
+   "person",
+   0.9366666666666666,
+   1.3366666666666667
+  ],
+  [
+   "here?\u201d",
+   1.3866666666666667,
+   1.9626666666666666
+  ]
+ ]
+}

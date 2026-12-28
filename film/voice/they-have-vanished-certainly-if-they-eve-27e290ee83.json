@@ -1,0 +1,54 @@
+{
+ "text": "They have vanished, certainly\u2014if they ever appeared.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "dbb5302b524a1271",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "They",
+   0.1453900709219858,
+   0.2517730496453901
+  ],
+  [
+   "have",
+   0.2783687943262411,
+   0.3847517730496454
+  ],
+  [
+   "vanished,",
+   0.43794326241134757,
+   0.9964539007092199
+  ],
+  [
+   "certainly\u2014if",
+   1.2464539007092201,
+   2.1879432624113475
+  ],
+  [
+   "they",
+   2.2145390070921986,
+   2.347517730496454
+  ],
+  [
+   "ever",
+   2.4539007092198584,
+   2.5868794326241136
+  ],
+  [
+   "appeared.",
+   2.666666666666667,
+   3.7836879432624118
+  ]
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "text": "I replied that I had but one voice, and that I had not been aware that His Royal Highness had two.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "79a691473c98a85c",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.069,
+   0.169
+  ],
+  [
+   "replied",
+   0.219,
+   0.769
+  ],
+  [
+   "that",
+   0.819,
+   0.894
+  ],
+  [
+   "I",
+   0.944,
+   1.044
+  ],
+  [
+   "had",
+   1.094,
+   1.269
+  ],
+  [
+   "but",
+   1.319,
+   1.444
+  ],
+  [
+   "one",
+   1.519,
+   1.744
+  ],
+  [
+   "voice,",
+   1.819,
+   2.569
+  ],
+  [
+   "and",
+   2.694,
+   2.769
+  ],
+  [
+   "that",
+   2.794,
+   2.869
+  ],
+  [
+   "I",
+   2.944,
+   3.044
+  ],
+  [
+   "had",
+   3.069,
+   3.169
+  ],
+  [
+   "not",
+   3.219,
+   3.369
+  ],
+  [
+   "been",
+   3.419,
+   3.544
+  ],
+  [
+   "aware",
+   3.594,
+   4.219
+  ],
+  [
+   "that",
+   4.294,
+   4.394
+  ],
+  [
+   "His",
+   4.419,
+   4.544
+  ],
+  [
+   "Royal",
+   4.619,
+   4.944
+  ],
+  [
+   "Highness",
+   4.994,
+   5.419
+  ],
+  [
+   "had",
+   5.494,
+   5.719
+  ],
+  [
+   "two.",
+   5.819,
+   6.229333333333333
+  ]
+ ]
+}

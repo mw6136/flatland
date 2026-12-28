@@ -1,0 +1,124 @@
+{
+ "text": "I believe, at the moment of my onset, the Stranger had sunk below our Plane, and really found difficulty in rising.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b956c3354bedece6",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.094,
+   0.219
+  ],
+  [
+   "believe,",
+   0.269,
+   0.869
+  ],
+  [
+   "at",
+   0.994,
+   1.069
+  ],
+  [
+   "the",
+   1.119,
+   1.194
+  ],
+  [
+   "moment",
+   1.269,
+   1.594
+  ],
+  [
+   "of",
+   1.619,
+   1.669
+  ],
+  [
+   "my",
+   1.719,
+   1.894
+  ],
+  [
+   "onset,",
+   1.944,
+   2.744
+  ],
+  [
+   "the",
+   2.869,
+   2.944
+  ],
+  [
+   "Stranger",
+   3.019,
+   3.594
+  ],
+  [
+   "had",
+   3.644,
+   3.794
+  ],
+  [
+   "sunk",
+   3.869,
+   4.119
+  ],
+  [
+   "below",
+   4.169,
+   4.444
+  ],
+  [
+   "our",
+   4.469,
+   4.594
+  ],
+  [
+   "Plane,",
+   4.669,
+   5.419
+  ],
+  [
+   "and",
+   5.544,
+   5.669
+  ],
+  [
+   "really",
+   5.744,
+   6.069
+  ],
+  [
+   "found",
+   6.144,
+   6.419
+  ],
+  [
+   "difficulty",
+   6.469,
+   7.144
+  ],
+  [
+   "in",
+   7.219,
+   7.319
+  ],
+  [
+   "rising.",
+   7.369,
+   8.021333333333333
+  ]
+ ]
+}

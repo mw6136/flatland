@@ -1,0 +1,94 @@
+{
+ "text": "But my Wife had not my experience, nor the coolness necessary to note these characteristics.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d0ebff664540e003",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "my",
+   0.194,
+   0.394
+  ],
+  [
+   "Wife",
+   0.469,
+   0.994
+  ],
+  [
+   "had",
+   1.069,
+   1.219
+  ],
+  [
+   "not",
+   1.269,
+   1.444
+  ],
+  [
+   "my",
+   1.494,
+   1.694
+  ],
+  [
+   "experience,",
+   1.744,
+   2.794
+  ],
+  [
+   "nor",
+   2.919,
+   3.044
+  ],
+  [
+   "the",
+   3.094,
+   3.169
+  ],
+  [
+   "coolness",
+   3.244,
+   3.669
+  ],
+  [
+   "necessary",
+   3.719,
+   4.544
+  ],
+  [
+   "to",
+   4.644,
+   4.719
+  ],
+  [
+   "note",
+   4.769,
+   4.994
+  ],
+  [
+   "these",
+   5.044,
+   5.269
+  ],
+  [
+   "characteristics.",
+   5.344,
+   6.378666666666667
+  ]
+ ]
+}

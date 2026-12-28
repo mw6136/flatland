@@ -1,0 +1,54 @@
+{
+ "text": "Alas! How shall I make it clear?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d30213599c524b1d",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Alas!",
+   0.11533333333333333,
+   0.6403333333333333
+  ],
+  [
+   "How",
+   1.0053333333333334,
+   1.1803333333333332
+  ],
+  [
+   "shall",
+   1.2303333333333333,
+   1.3303333333333334
+  ],
+  [
+   "I",
+   1.3803333333333334,
+   1.4803333333333333
+  ],
+  [
+   "make",
+   1.5303333333333333,
+   1.7303333333333333
+  ],
+  [
+   "it",
+   1.7553333333333334,
+   1.8303333333333334
+  ],
+  [
+   "clear?",
+   1.8803333333333334,
+   2.4233333333333333
+  ]
+ ]
+}

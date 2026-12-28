@@ -1,0 +1,39 @@
+{
+ "text": "\u201cThat confirms my impression,\u201d",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "89def766e614825e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cThat",
+   0.12788461538461537,
+   0.2721153846153846
+  ],
+  [
+   "confirms",
+   0.3201923076923077,
+   0.7528846153846154
+  ],
+  [
+   "my",
+   0.8009615384615384,
+   0.9211538461538461
+  ],
+  [
+   "impression,\u201d",
+   0.9451923076923077,
+   1.805128205128205
+  ]
+ ]
+}

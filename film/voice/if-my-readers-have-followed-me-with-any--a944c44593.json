@@ -1,0 +1,154 @@
+{
+ "text": "If my Readers have followed me with any attention up to this point, they will not be surprised to hear that life is somewhat dull in Flatland.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c8fce4585c775afc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "If",
+   0.094,
+   0.194
+  ],
+  [
+   "my",
+   0.244,
+   0.444
+  ],
+  [
+   "Readers",
+   0.494,
+   0.844
+  ],
+  [
+   "have",
+   0.894,
+   1.019
+  ],
+  [
+   "followed",
+   1.094,
+   1.444
+  ],
+  [
+   "me",
+   1.494,
+   1.694
+  ],
+  [
+   "with",
+   1.744,
+   1.869
+  ],
+  [
+   "any",
+   1.919,
+   2.094
+  ],
+  [
+   "attention",
+   2.144,
+   2.669
+  ],
+  [
+   "up",
+   2.719,
+   2.869
+  ],
+  [
+   "to",
+   2.919,
+   2.994
+  ],
+  [
+   "this",
+   3.044,
+   3.194
+  ],
+  [
+   "point,",
+   3.269,
+   3.969
+  ],
+  [
+   "they",
+   4.094,
+   4.194
+  ],
+  [
+   "will",
+   4.244,
+   4.369
+  ],
+  [
+   "not",
+   4.419,
+   4.569
+  ],
+  [
+   "be",
+   4.619,
+   4.694
+  ],
+  [
+   "surprised",
+   4.744,
+   5.269
+  ],
+  [
+   "to",
+   5.319,
+   5.394
+  ],
+  [
+   "hear",
+   5.444,
+   6.044
+  ],
+  [
+   "that",
+   6.144,
+   6.294
+  ],
+  [
+   "life",
+   6.369,
+   6.944
+  ],
+  [
+   "is",
+   7.044,
+   7.144
+  ],
+  [
+   "somewhat",
+   7.219,
+   7.569
+  ],
+  [
+   "dull",
+   7.644,
+   8.169
+  ],
+  [
+   "in",
+   8.269,
+   8.369
+  ],
+  [
+   "Flatland.",
+   8.444,
+   9.109333333333334
+  ]
+ ]
+}

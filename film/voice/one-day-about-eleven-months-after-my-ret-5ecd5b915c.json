@@ -1,0 +1,129 @@
+{
+ "text": "One day, about eleven months after my return from Spaceland, I tried to see a Cube with my eye closed, but failed;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7698c6bb21a8bbd5",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "One",
+   0.069,
+   0.269
+  ],
+  [
+   "day,",
+   0.319,
+   0.619
+  ],
+  [
+   "about",
+   0.694,
+   0.969
+  ],
+  [
+   "eleven",
+   1.019,
+   1.394
+  ],
+  [
+   "months",
+   1.444,
+   1.769
+  ],
+  [
+   "after",
+   1.819,
+   2.019
+  ],
+  [
+   "my",
+   2.069,
+   2.219
+  ],
+  [
+   "return",
+   2.269,
+   2.694
+  ],
+  [
+   "from",
+   2.744,
+   2.894
+  ],
+  [
+   "Spaceland,",
+   2.969,
+   3.944
+  ],
+  [
+   "I",
+   4.069,
+   4.144
+  ],
+  [
+   "tried",
+   4.194,
+   4.444
+  ],
+  [
+   "to",
+   4.494,
+   4.569
+  ],
+  [
+   "see",
+   4.619,
+   4.769
+  ],
+  [
+   "a",
+   4.819,
+   4.869
+  ],
+  [
+   "Cube",
+   4.969,
+   5.369
+  ],
+  [
+   "with",
+   5.419,
+   5.544
+  ],
+  [
+   "my",
+   5.594,
+   5.769
+  ],
+  [
+   "eye",
+   5.844,
+   6.069
+  ],
+  [
+   "closed,",
+   6.144,
+   6.869
+  ],
+  [
+   "but",
+   6.994,
+   7.144
+  ],
+  [
+   "failed;",
+   7.244,
+   7.872
+  ]
+ ]
+}

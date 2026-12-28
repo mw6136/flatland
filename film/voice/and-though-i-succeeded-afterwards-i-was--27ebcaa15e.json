@@ -1,0 +1,139 @@
+{
+ "text": "and though I succeeded afterwards, I was not then quite certain (nor have I been ever afterwards) that I had exactly realized the original.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "221831f9ce7bc2e0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.069,
+   0.144
+  ],
+  [
+   "though",
+   0.169,
+   0.344
+  ],
+  [
+   "I",
+   0.419,
+   0.519
+  ],
+  [
+   "succeeded",
+   0.594,
+   1.119
+  ],
+  [
+   "afterwards,",
+   1.194,
+   2.044
+  ],
+  [
+   "I",
+   2.169,
+   2.244
+  ],
+  [
+   "was",
+   2.294,
+   2.419
+  ],
+  [
+   "not",
+   2.469,
+   2.644
+  ],
+  [
+   "then",
+   2.694,
+   2.894
+  ],
+  [
+   "quite",
+   2.969,
+   3.269
+  ],
+  [
+   "certain",
+   3.369,
+   4.119
+  ],
+  [
+   "(nor",
+   4.244,
+   4.394
+  ],
+  [
+   "have",
+   4.419,
+   4.519
+  ],
+  [
+   "I",
+   4.569,
+   4.644
+  ],
+  [
+   "been",
+   4.694,
+   4.844
+  ],
+  [
+   "ever",
+   4.919,
+   5.169
+  ],
+  [
+   "afterwards)",
+   5.244,
+   6.119
+  ],
+  [
+   "that",
+   6.244,
+   6.319
+  ],
+  [
+   "I",
+   6.369,
+   6.444
+  ],
+  [
+   "had",
+   6.469,
+   6.544
+  ],
+  [
+   "exactly",
+   6.594,
+   7.144
+  ],
+  [
+   "realized",
+   7.219,
+   7.794
+  ],
+  [
+   "the",
+   7.844,
+   7.944
+  ],
+  [
+   "original.",
+   7.994,
+   8.64
+  ]
+ ]
+}

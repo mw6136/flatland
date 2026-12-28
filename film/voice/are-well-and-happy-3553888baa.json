@@ -1,0 +1,39 @@
+{
+ "text": "\u201care well and happy.\u201d",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c465ce73ff814a49",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201care",
+   0.12788461538461537,
+   0.19999999999999998
+  ],
+  [
+   "well",
+   0.24807692307692308,
+   0.4163461538461538
+  ],
+  [
+   "and",
+   0.4403846153846154,
+   0.5125
+  ],
+  [
+   "happy.\u201d",
+   0.560576923076923,
+   1.2923076923076924
+  ]
+ ]
+}

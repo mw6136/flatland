@@ -1,0 +1,159 @@
+{
+ "text": "but I dare say you will suppose that we could at least distinguish by sight the Triangles Squares and other figures moving about as I have described them.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "13e74ba04a9c51f0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "but",
+   0.044,
+   0.144
+  ],
+  [
+   "I",
+   0.194,
+   0.294
+  ],
+  [
+   "dare",
+   0.369,
+   0.619
+  ],
+  [
+   "say",
+   0.694,
+   1.019
+  ],
+  [
+   "you",
+   1.094,
+   1.194
+  ],
+  [
+   "will",
+   1.244,
+   1.369
+  ],
+  [
+   "suppose",
+   1.444,
+   2.319
+  ],
+  [
+   "that",
+   2.394,
+   2.519
+  ],
+  [
+   "we",
+   2.569,
+   2.644
+  ],
+  [
+   "could",
+   2.694,
+   2.819
+  ],
+  [
+   "at",
+   2.869,
+   2.944
+  ],
+  [
+   "least",
+   2.994,
+   3.219
+  ],
+  [
+   "distinguish",
+   3.269,
+   4.019
+  ],
+  [
+   "by",
+   4.069,
+   4.244
+  ],
+  [
+   "sight",
+   4.344,
+   4.719
+  ],
+  [
+   "the",
+   4.769,
+   4.844
+  ],
+  [
+   "Triangles",
+   4.919,
+   5.494
+  ],
+  [
+   "Squares",
+   5.569,
+   6.469
+  ],
+  [
+   "and",
+   6.569,
+   6.644
+  ],
+  [
+   "other",
+   6.694,
+   6.894
+  ],
+  [
+   "figures",
+   6.969,
+   7.469
+  ],
+  [
+   "moving",
+   7.569,
+   7.844
+  ],
+  [
+   "about",
+   7.894,
+   8.544
+  ],
+  [
+   "as",
+   8.644,
+   8.744
+  ],
+  [
+   "I",
+   8.819,
+   8.894
+  ],
+  [
+   "have",
+   8.919,
+   9.019
+  ],
+  [
+   "described",
+   9.069,
+   9.644
+  ],
+  [
+   "them.",
+   9.694,
+   10.005333333333333
+  ]
+ ]
+}

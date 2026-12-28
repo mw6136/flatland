@@ -1,0 +1,64 @@
+{
+ "text": "They anticipated with delight the confusion that would ensue.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "51a202a282cffb67",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "They",
+   0.09033333333333333,
+   0.24033333333333334
+  ],
+  [
+   "anticipated",
+   0.31533333333333335,
+   1.1653333333333333
+  ],
+  [
+   "with",
+   1.2153333333333334,
+   1.3653333333333333
+  ],
+  [
+   "delight",
+   1.4153333333333333,
+   2.1403333333333334
+  ],
+  [
+   "the",
+   2.2403333333333335,
+   2.2903333333333333
+  ],
+  [
+   "confusion",
+   2.340333333333333,
+   3.1903333333333332
+  ],
+  [
+   "that",
+   3.2403333333333335,
+   3.340333333333333
+  ],
+  [
+   "would",
+   3.3903333333333334,
+   3.5403333333333333
+  ],
+  [
+   "ensue.",
+   3.6153333333333335,
+   4.309333333333333
+  ]
+ ]
+}

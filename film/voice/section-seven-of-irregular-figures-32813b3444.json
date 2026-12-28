@@ -1,0 +1,44 @@
+{
+ "text": "Section seven. Of Irregular Figures.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7b76fc66ae222e55",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Section",
+   0.11166666666666666,
+   0.5366666666666666
+  ],
+  [
+   "seven.",
+   0.6366666666666667,
+   1.2116666666666667
+  ],
+  [
+   "Of",
+   1.5066666666666666,
+   1.6066666666666665
+  ],
+  [
+   "Irregular",
+   1.6816666666666666,
+   2.231666666666667
+  ],
+  [
+   "Figures.",
+   2.3316666666666666,
+   2.978666666666667
+  ]
+ ]
+}

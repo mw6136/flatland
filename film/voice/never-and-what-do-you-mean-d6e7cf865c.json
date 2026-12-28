@@ -1,0 +1,49 @@
+{
+ "text": "Never. And what do you mean?",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "28410c59493502ba",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Never.",
+   0.10384615384615384,
+   0.36826923076923074
+  ],
+  [
+   "And",
+   0.4403846153846154,
+   0.5125
+  ],
+  [
+   "what",
+   0.5365384615384615,
+   0.6086538461538461
+  ],
+  [
+   "do",
+   0.6326923076923077,
+   0.7048076923076922
+  ],
+  [
+   "you",
+   0.7528846153846154,
+   0.8009615384615384
+  ],
+  [
+   "mean?",
+   0.8490384615384615,
+   1.4153846153846152
+  ]
+ ]
+}

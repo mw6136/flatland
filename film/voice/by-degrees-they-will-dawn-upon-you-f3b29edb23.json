@@ -1,0 +1,54 @@
+{
+ "text": "By degrees they will dawn upon you.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9220b2b9257c2758",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "By",
+   0.1453900709219858,
+   0.30496453900709225
+  ],
+  [
+   "degrees",
+   0.35815602836879434,
+   0.9166666666666667
+  ],
+  [
+   "they",
+   0.9698581560283688,
+   1.0496453900709222
+  ],
+  [
+   "will",
+   1.076241134751773,
+   1.2092198581560285
+  ],
+  [
+   "dawn",
+   1.2624113475177308,
+   1.50177304964539
+  ],
+  [
+   "upon",
+   1.5549645390070923,
+   1.820921985815603
+  ],
+  [
+   "you.",
+   1.8741134751773052,
+   2.725177304964539
+  ]
+ ]
+}

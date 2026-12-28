@@ -1,0 +1,44 @@
+{
+ "text": "\u201cWhat need of a certificate?\u201d",
+ "voice": "KokoroVoice(name='am_fenrir', speed=1.0, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6f1566fc29080e6d",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cWhat",
+   0.083,
+   0.233
+  ],
+  [
+   "need",
+   0.283,
+   0.433
+  ],
+  [
+   "of",
+   0.483,
+   0.533
+  ],
+  [
+   "a",
+   0.533,
+   0.633
+  ],
+  [
+   "certificate?\u201d",
+   0.633,
+   1.3653333333333333
+  ]
+ ]
+}

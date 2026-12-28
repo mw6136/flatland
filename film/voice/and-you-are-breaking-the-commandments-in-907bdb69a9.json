@@ -1,0 +1,79 @@
+{
+ "text": "\u201cand you are breaking the Commandments in thus dishonoring your own Grandson.\u201d",
+ "voice": "KokoroVoice(name='bf_emma', speed=0.88, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c89f56555cc55883",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cand",
+   0.144,
+   0.219
+  ],
+  [
+   "you",
+   0.269,
+   0.319
+  ],
+  [
+   "are",
+   0.394,
+   0.419
+  ],
+  [
+   "breaking",
+   0.494,
+   0.844
+  ],
+  [
+   "the",
+   0.869,
+   0.919
+  ],
+  [
+   "Commandments",
+   0.969,
+   1.619
+  ],
+  [
+   "in",
+   1.669,
+   1.744
+  ],
+  [
+   "thus",
+   1.794,
+   1.969
+  ],
+  [
+   "dishonoring",
+   2.019,
+   2.594
+  ],
+  [
+   "your",
+   2.644,
+   2.694
+  ],
+  [
+   "own",
+   2.844,
+   2.994
+  ],
+  [
+   "Grandson.\u201d",
+   3.044,
+   3.6906666666666665
+  ]
+ ]
+}

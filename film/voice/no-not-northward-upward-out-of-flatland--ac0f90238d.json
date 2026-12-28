@@ -1,0 +1,59 @@
+{
+ "text": "No, not Northward; upward; out of Flatland altogether.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "be0f60c0c67c021f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "No,",
+   0.19858156028368795,
+   0.4022761009401287
+  ],
+  [
+   "not",
+   0.4022761009401287,
+   0.657512782450932
+  ],
+  [
+   "Northward;",
+   0.657512782450932,
+   1.7441530595414814
+  ],
+  [
+   "upward;",
+   1.7441530595414814,
+   2.4934850733960086
+  ],
+  [
+   "out",
+   2.4934850733960086,
+   2.6909120897245584
+  ],
+  [
+   "of",
+   2.6909120897245584,
+   2.8208601352465776
+  ],
+  [
+   "Flatland",
+   2.8208601352465776,
+   3.2204148111495963
+  ],
+  [
+   "altogether.",
+   3.2204148111495963,
+   4.544326241134752
+  ]
+ ]
+}

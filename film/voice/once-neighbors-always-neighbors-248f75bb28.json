@@ -1,0 +1,39 @@
+{
+ "text": "Once neighbors, always neighbors.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d504f15295397a89",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Once",
+   0.11166666666666666,
+   0.4116666666666667
+  ],
+  [
+   "neighbors,",
+   0.46166666666666667,
+   1.1616666666666666
+  ],
+  [
+   "always",
+   1.3116666666666668,
+   1.6866666666666668
+  ],
+  [
+   "neighbors.",
+   1.7366666666666666,
+   2.4106666666666667
+  ]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "\u201cYou see,\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7d3c691f85013a0d",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cYou",
+   0.2173758865248227,
+   0.350354609929078
+  ],
+  [
+   "see,\u201d",
+   0.4567375886524823,
+   0.9354609929078014
+  ]
+ ]
+}

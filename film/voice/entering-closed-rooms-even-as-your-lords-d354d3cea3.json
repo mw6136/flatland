@@ -1,0 +1,129 @@
+{
+ "text": "entering closed rooms, even as your Lordship entered mine, without the opening of doors or windows, and appearing and vanishing at will?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b913f745beeea170",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "entering",
+   0.119,
+   0.544
+  ],
+  [
+   "closed",
+   0.619,
+   1.019
+  ],
+  [
+   "rooms,",
+   1.069,
+   1.819
+  ],
+  [
+   "even",
+   1.994,
+   2.219
+  ],
+  [
+   "as",
+   2.269,
+   2.344
+  ],
+  [
+   "your",
+   2.394,
+   2.494
+  ],
+  [
+   "Lordship",
+   2.594,
+   3.044
+  ],
+  [
+   "entered",
+   3.169,
+   3.419
+  ],
+  [
+   "mine,",
+   3.469,
+   4.194
+  ],
+  [
+   "without",
+   4.319,
+   4.569
+  ],
+  [
+   "the",
+   4.594,
+   4.644
+  ],
+  [
+   "opening",
+   4.819,
+   5.169
+  ],
+  [
+   "of",
+   5.219,
+   5.319
+  ],
+  [
+   "doors",
+   5.394,
+   5.869
+  ],
+  [
+   "or",
+   5.944,
+   5.994
+  ],
+  [
+   "windows,",
+   6.119,
+   6.894
+  ],
+  [
+   "and",
+   7.019,
+   7.094
+  ],
+  [
+   "appearing",
+   7.144,
+   7.719
+  ],
+  [
+   "and",
+   7.769,
+   7.844
+  ],
+  [
+   "vanishing",
+   7.894,
+   8.419
+  ],
+  [
+   "at",
+   8.569,
+   8.669
+  ],
+  [
+   "will?",
+   8.669,
+   9.045333333333334
+  ]
+ ]
+}

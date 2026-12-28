@@ -1,0 +1,179 @@
+{
+ "text": "Consequently, Nature herself supplies us with an ascending scale or Alphabet of angles for half a degree up to 60\u00b0, Specimens of which are placed in every Elementary School throughout the land.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "0989befab5a15d95",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Consequently,",
+   0.069,
+   0.969
+  ],
+  [
+   "Nature",
+   1.119,
+   1.444
+  ],
+  [
+   "herself",
+   1.494,
+   1.969
+  ],
+  [
+   "supplies",
+   2.044,
+   2.544
+  ],
+  [
+   "us",
+   2.569,
+   3.044
+  ],
+  [
+   "with",
+   3.119,
+   3.244
+  ],
+  [
+   "an",
+   3.269,
+   3.319
+  ],
+  [
+   "ascending",
+   3.369,
+   3.869
+  ],
+  [
+   "scale",
+   3.944,
+   4.494
+  ],
+  [
+   "or",
+   4.569,
+   4.719
+  ],
+  [
+   "Alphabet",
+   4.794,
+   5.244
+  ],
+  [
+   "of",
+   5.269,
+   5.369
+  ],
+  [
+   "angles",
+   5.444,
+   6.194
+  ],
+  [
+   "for",
+   6.269,
+   6.344
+  ],
+  [
+   "half",
+   6.419,
+   6.669
+  ],
+  [
+   "a",
+   6.694,
+   6.719
+  ],
+  [
+   "degree",
+   6.769,
+   7.294
+  ],
+  [
+   "up",
+   7.369,
+   7.519
+  ],
+  [
+   "to",
+   7.569,
+   7.644
+  ],
+  [
+   "60\u00b0,",
+   7.719,
+   8.044
+  ],
+  [
+   "Specimens",
+   8.094,
+   9.069
+  ],
+  [
+   "of",
+   9.244,
+   9.819
+  ],
+  [
+   "which",
+   9.869,
+   10.144
+  ],
+  [
+   "are",
+   10.194,
+   10.244
+  ],
+  [
+   "placed",
+   10.294,
+   10.919
+  ],
+  [
+   "in",
+   11.019,
+   11.119
+  ],
+  [
+   "every",
+   11.194,
+   11.469
+  ],
+  [
+   "Elementary",
+   11.519,
+   12.144
+  ],
+  [
+   "School",
+   12.219,
+   12.694
+  ],
+  [
+   "throughout",
+   12.794,
+   13.169
+  ],
+  [
+   "the",
+   13.219,
+   13.294
+  ],
+  [
+   "land.",
+   13.344,
+   13.845333333333333
+  ]
+ ]
+}

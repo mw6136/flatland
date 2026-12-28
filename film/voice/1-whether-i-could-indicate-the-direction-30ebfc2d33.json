@@ -1,0 +1,109 @@
+{
+ "text": "1. Whether I could indicate the direction which I meant when I used the words \u201cUpward, not Northward\u201d?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "07cd6d9c0c6b1f14",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "1.",
+   0.094,
+   0.494
+  ],
+  [
+   "Whether",
+   0.844,
+   1.0939999999999999
+  ],
+  [
+   "I",
+   1.144,
+   1.2189999999999999
+  ],
+  [
+   "could",
+   1.269,
+   1.419
+  ],
+  [
+   "indicate",
+   1.469,
+   1.919
+  ],
+  [
+   "the",
+   1.969,
+   2.0189999999999997
+  ],
+  [
+   "direction",
+   2.069,
+   2.669
+  ],
+  [
+   "which",
+   2.719,
+   2.894
+  ],
+  [
+   "I",
+   2.944,
+   3.044
+  ],
+  [
+   "meant",
+   3.094,
+   3.594
+  ],
+  [
+   "when",
+   3.669,
+   3.794
+  ],
+  [
+   "I",
+   3.844,
+   3.944
+  ],
+  [
+   "used",
+   4.019,
+   4.269
+  ],
+  [
+   "the",
+   4.294,
+   4.369
+  ],
+  [
+   "words",
+   4.444,
+   5.119
+  ],
+  [
+   "\u201cUpward,",
+   5.244,
+   5.844
+  ],
+  [
+   "not",
+   5.994,
+   6.169
+  ],
+  [
+   "Northward\u201d?",
+   6.244,
+   6.884666666666667
+  ]
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "text": "and that henceforth all individuals and all classes should be recognized as absolutely equal and entitled to equal rights.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7fa3a27f9b4c4b3e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.069,
+   0.144
+  ],
+  [
+   "that",
+   0.169,
+   0.294
+  ],
+  [
+   "henceforth",
+   0.344,
+   1.044
+  ],
+  [
+   "all",
+   1.144,
+   1.394
+  ],
+  [
+   "individuals",
+   1.419,
+   2.194
+  ],
+  [
+   "and",
+   2.244,
+   2.319
+  ],
+  [
+   "all",
+   2.394,
+   2.569
+  ],
+  [
+   "classes",
+   2.644,
+   3.494
+  ],
+  [
+   "should",
+   3.594,
+   3.694
+  ],
+  [
+   "be",
+   3.744,
+   3.819
+  ],
+  [
+   "recognized",
+   3.869,
+   4.569
+  ],
+  [
+   "as",
+   4.644,
+   4.769
+  ],
+  [
+   "absolutely",
+   4.844,
+   5.519
+  ],
+  [
+   "equal",
+   5.594,
+   6.394
+  ],
+  [
+   "and",
+   6.494,
+   6.569
+  ],
+  [
+   "entitled",
+   6.619,
+   7.444
+  ],
+  [
+   "to",
+   7.544,
+   7.669
+  ],
+  [
+   "equal",
+   7.744,
+   8.069
+  ],
+  [
+   "rights.",
+   8.119,
+   8.682666666666666
+  ]
+ ]
+}

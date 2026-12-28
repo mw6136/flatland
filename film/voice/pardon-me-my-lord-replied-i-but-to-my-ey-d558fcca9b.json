@@ -1,0 +1,149 @@
+{
+ "text": "\u201cPardon me, my Lord,\u201d replied I; \u201cbut to my eye the appearance is as of an Irregular Figure whose inside is laid open to the view;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b8667ed8ab60e066",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cPardon",
+   0.069,
+   0.394
+  ],
+  [
+   "me,",
+   0.419,
+   0.494
+  ],
+  [
+   "my",
+   0.569,
+   0.719
+  ],
+  [
+   "Lord,\u201d",
+   0.769,
+   1.319
+  ],
+  [
+   "replied",
+   1.494,
+   1.919
+  ],
+  [
+   "I;",
+   2.144,
+   2.719
+  ],
+  [
+   "\u201cbut",
+   2.844,
+   2.944
+  ],
+  [
+   "to",
+   2.994,
+   3.019
+  ],
+  [
+   "my",
+   3.119,
+   3.319
+  ],
+  [
+   "eye",
+   3.494,
+   3.619
+  ],
+  [
+   "the",
+   3.669,
+   3.719
+  ],
+  [
+   "appearance",
+   3.819,
+   4.544
+  ],
+  [
+   "is",
+   4.619,
+   4.744
+  ],
+  [
+   "as",
+   4.844,
+   4.969
+  ],
+  [
+   "of",
+   5.069,
+   5.119
+  ],
+  [
+   "an",
+   5.169,
+   5.219
+  ],
+  [
+   "Irregular",
+   5.294,
+   5.769
+  ],
+  [
+   "Figure",
+   5.869,
+   6.469
+  ],
+  [
+   "whose",
+   6.569,
+   6.744
+  ],
+  [
+   "inside",
+   6.819,
+   7.594
+  ],
+  [
+   "is",
+   7.669,
+   7.769
+  ],
+  [
+   "laid",
+   7.819,
+   8.044
+  ],
+  [
+   "open",
+   8.169,
+   8.469
+  ],
+  [
+   "to",
+   8.519,
+   8.544
+  ],
+  [
+   "the",
+   8.644,
+   8.719
+  ],
+  [
+   "view;",
+   8.794,
+   9.069
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "text": "\u201cThat is no easy task,\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ae4a8e4fc966fe2e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cThat",
+   0.1946808510638298,
+   0.3542553191489362
+  ],
+  [
+   "is",
+   0.4074468085106383,
+   0.5138297872340426
+  ],
+  [
+   "no",
+   0.5670212765957447,
+   0.7531914893617021
+  ],
+  [
+   "easy",
+   0.8063829787234043,
+   1.0723404255319149
+  ],
+  [
+   "task,\u201d",
+   1.152127659574468,
+   1.896808510638298
+  ]
+ ]
+}

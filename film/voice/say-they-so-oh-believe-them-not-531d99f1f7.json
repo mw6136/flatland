@@ -1,0 +1,54 @@
+{
+ "text": "Say they so? Oh, believe them not.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d97a7f9cef5859d5",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Say",
+   0.11533333333333333,
+   0.29033333333333333
+  ],
+  [
+   "they",
+   0.31533333333333335,
+   0.4653333333333333
+  ],
+  [
+   "so?",
+   0.5653333333333334,
+   1.0403333333333333
+  ],
+  [
+   "Oh,",
+   1.4053333333333333,
+   1.6303333333333332
+  ],
+  [
+   "believe",
+   1.7303333333333333,
+   2.1053333333333333
+  ],
+  [
+   "them",
+   2.1553333333333335,
+   2.3053333333333335
+  ],
+  [
+   "not.",
+   2.3553333333333333,
+   2.8493333333333335
+  ]
+ ]
+}

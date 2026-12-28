@@ -1,0 +1,270 @@
+{
+ "section": "s02",
+ "title": "Of the climate and houses in Flatland",
+ "parts": [
+  {
+   "scene": "S02",
+   "first": "s02.000",
+   "last": "s02.026"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s02.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section two. Of the climate and houses in Flatland."
+  },
+  {
+   "id": "s02.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "As with you, so also with us, there are four points of the compass North, South, East, and West."
+  },
+  {
+   "id": "s02.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "There being no sun nor other heavenly bodies, it is impossible for us to determine the North in the usual way; but we have a method of our own."
+  },
+  {
+   "id": "s02.003a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "By a Law of Nature with us, there is a constant attraction to the South;"
+  },
+  {
+   "id": "s02.003b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "and, although in temperate climates this is very slight—so that even a Woman in reasonable health can journey several furlongs northward without much difficulty—yet the hampering effect of the southward attraction is quite sufficient to serve as a compass in most parts of our earth."
+  },
+  {
+   "id": "s02.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "Moreover the rain (which falls at stated intervals) coming always from the North, is an additional assistance;"
+  },
+  {
+   "id": "s02.006",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "and in the towns we have the guidance of the houses, which of course have their side-walls running for the most part North and South, so that the roofs may keep off the rain from the North."
+  },
+  {
+   "id": "s02.007",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "In the country, where there are no houses, the trunks of the trees serve as some sort of guide."
+  },
+  {
+   "id": "s02.008",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.2,
+   "text": "Altogether, we have not so much difficulty as might be expected in determining our bearings."
+  },
+  {
+   "id": "s02.009a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Yet in our more temperate regions, in which the southward attraction is hardly felt, walking sometimes in a perfectly desolate plain where there have been no houses nor trees to guide me,"
+  },
+  {
+   "id": "s02.009b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "I have been occasionally compelled to remain stationary for hours together, waiting till the rain came before continuing my journey."
+  },
+  {
+   "id": "s02.010a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "On the weak and aged, and especially on delicate Females, the force of attraction tells much more heavily than on the robust of the Male Sex,"
+  },
+  {
+   "id": "s02.010b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "so that it is a point of breeding, if you meet a Lady in the street, always to give her the North side of the way—"
+  },
+  {
+   "id": "s02.011",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "by no means an easy thing to do always at short notice when you are in rude health and in a climate where it is difficult to tell your North from your South."
+  },
+  {
+   "id": "s02.012",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "Windows there are none in our houses: for the light comes to us alike in our homes and out of them, by day and by night, equally at all times and in all places, whence we know not."
+  },
+  {
+   "id": "s02.013",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "It was in old days, with our learned men, an interesting and oft-investigated question, What is the origin of light; and the solution of it has been repeatedly attempted, with no other result than to crowd our lunatic asylums with the would-be solvers."
+  },
+  {
+   "id": "s02.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "Hence, after fruitless attempts to suppress such investigations indirectly by making them liable to a heavy tax, the Legislature, in comparatively recent times, absolutely prohibited them."
+  },
+  {
+   "id": "s02.015",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "I, alas I alone in Flatland—know now only too well the true solution of this mysterious problem; but my knowledge cannot be made intelligible to a single one of my countrymen; and I am mocked at—"
+  },
+  {
+   "id": "s02.016",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "I, the sole possessor of the truths of Space and of the theory of the introduction of Light from the world of Three Dimensions—as if I were the maddest of the mad!"
+  },
+  {
+   "id": "s02.017",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "But a truce to these painful digressions: let me return to our houses."
+  },
+  {
+   "id": "s02.018",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "The most common form for the construction of a house is five-sided or pentagonal, as in the annexed figure."
+  },
+  {
+   "id": "s02.019a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "The two Northern sides RO, OF, constitute the roof, and for the most part have no doors;"
+  },
+  {
+   "id": "s02.019b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "on the East is a small door for the Women; on the West a much larger one for the Men; the South side or floor is usually doorless."
+  },
+  {
+   "id": "s02.020",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "Square and triangular houses are not allowed, and for this reason."
+  },
+  {
+   "id": "s02.021a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "The angles of a Square (and still more those of an equilateral Triangle) being much more pointed than those of a Pentagon,"
+  },
+  {
+   "id": "s02.021b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "and the lines of inanimate objects (such as houses) being dimmer than the lines of Men and Women,"
+  },
+  {
+   "id": "s02.021c",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "it follows that there is no little danger lest the points of a square or triangular house residence might do serious injury to an inconsiderate or perhaps absent-minded traveler suddenly running against them:"
+  },
+  {
+   "id": "s02.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 1.2,
+   "text": "and therefore, as early as the eleventh century of our era, triangular houses were universally forbidden by Law, the only exceptions being fortifications, powder-magazines, barracks, and other state buildings, which it is not desirable that the general public should approach without circumspection."
+  },
+  {
+   "id": "s02.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "At this period, square houses were still everywhere permitted, though discouraged by a special tax."
+  },
+  {
+   "id": "s02.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "But, about three centuries afterwards, the Law decided that in all towns containing a population above ten thousand, the angle of a Pentagon was the smallest house-angle that could be allowed consistently with the public safety."
+  },
+  {
+   "id": "s02.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "The good sense of the community has seconded the efforts of the Legislature; and now, even in the country, the pentagonal construction has superseded every other."
+  },
+  {
+   "id": "s02.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 3.0,
+   "text": "It is only now and then in some very remote and backward agricultural district that an antiquarian may still discover a square house."
+  }
+ ]
+}

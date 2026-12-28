@@ -1,0 +1,169 @@
+{
+ "text": "it is found that, as they wax in the mental ability necessary to employ their tremendous penetrating power to advantage, so do they wane in the power of penetration itself.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1d35dbe8d2192f76",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "it",
+   0.069,
+   0.144
+  ],
+  [
+   "is",
+   0.194,
+   0.294
+  ],
+  [
+   "found",
+   0.344,
+   0.669
+  ],
+  [
+   "that,",
+   0.719,
+   1.194
+  ],
+  [
+   "as",
+   1.344,
+   1.444
+  ],
+  [
+   "they",
+   1.494,
+   1.644
+  ],
+  [
+   "wax",
+   1.719,
+   2.119
+  ],
+  [
+   "in",
+   2.169,
+   2.269
+  ],
+  [
+   "the",
+   2.269,
+   2.344
+  ],
+  [
+   "mental",
+   2.419,
+   2.794
+  ],
+  [
+   "ability",
+   2.844,
+   3.294
+  ],
+  [
+   "necessary",
+   3.344,
+   4.294
+  ],
+  [
+   "to",
+   4.394,
+   4.444
+  ],
+  [
+   "employ",
+   4.544,
+   4.969
+  ],
+  [
+   "their",
+   5.019,
+   5.169
+  ],
+  [
+   "tremendous",
+   5.244,
+   5.819
+  ],
+  [
+   "penetrating",
+   5.894,
+   6.594
+  ],
+  [
+   "power",
+   6.669,
+   7.069
+  ],
+  [
+   "to",
+   7.144,
+   7.194
+  ],
+  [
+   "advantage,",
+   7.294,
+   8.369
+  ],
+  [
+   "so",
+   8.519,
+   8.619
+  ],
+  [
+   "do",
+   8.669,
+   8.744
+  ],
+  [
+   "they",
+   8.794,
+   8.944
+  ],
+  [
+   "wane",
+   9.019,
+   9.569
+  ],
+  [
+   "in",
+   9.644,
+   9.744
+  ],
+  [
+   "the",
+   9.744,
+   9.819
+  ],
+  [
+   "power",
+   9.894,
+   10.194
+  ],
+  [
+   "of",
+   10.294,
+   10.369
+  ],
+  [
+   "penetration",
+   10.419,
+   11.144
+  ],
+  [
+   "itself.",
+   11.194,
+   11.84
+  ]
+ ]
+}

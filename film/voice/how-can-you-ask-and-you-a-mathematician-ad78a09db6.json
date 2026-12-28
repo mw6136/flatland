@@ -1,0 +1,59 @@
+{
+ "text": "How can you ask? And you a mathematician!",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9d39c18468bbf93b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "How",
+   0.16808510638297874,
+   0.3542553191489362
+  ],
+  [
+   "can",
+   0.4074468085106383,
+   0.4872340425531915
+  ],
+  [
+   "you",
+   0.5138297872340426,
+   0.5936170212765959
+  ],
+  [
+   "ask?",
+   0.6468085106382979,
+   1.098936170212766
+  ],
+  [
+   "And",
+   1.5670212765957445,
+   1.646808510638298
+  ],
+  [
+   "you",
+   1.7,
+   1.8063829787234043
+  ],
+  [
+   "a",
+   1.8329787234042554,
+   1.8595744680851063
+  ],
+  [
+   "mathematician!",
+   1.9127659574468088,
+   3.5085106382978726
+  ]
+ ]
+}

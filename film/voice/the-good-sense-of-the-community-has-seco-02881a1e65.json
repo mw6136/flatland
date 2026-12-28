@@ -1,0 +1,149 @@
+{
+ "text": "The good sense of the community has seconded the efforts of the Legislature; and now, even in the country, the pentagonal construction has superseded every other.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "2b19c392a65f1f25",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.144
+  ],
+  [
+   "good",
+   0.219,
+   0.419
+  ],
+  [
+   "sense",
+   0.494,
+   0.819
+  ],
+  [
+   "of",
+   0.869,
+   0.969
+  ],
+  [
+   "the",
+   0.969,
+   1.019
+  ],
+  [
+   "community",
+   1.069,
+   1.894
+  ],
+  [
+   "has",
+   1.994,
+   2.144
+  ],
+  [
+   "seconded",
+   2.244,
+   2.719
+  ],
+  [
+   "the",
+   2.769,
+   2.819
+  ],
+  [
+   "efforts",
+   2.994,
+   3.344
+  ],
+  [
+   "of",
+   3.394,
+   3.494
+  ],
+  [
+   "the",
+   3.494,
+   3.569
+  ],
+  [
+   "Legislature;",
+   3.619,
+   4.769
+  ],
+  [
+   "and",
+   4.944,
+   5.019
+  ],
+  [
+   "now,",
+   5.069,
+   5.569
+  ],
+  [
+   "even",
+   5.744,
+   5.944
+  ],
+  [
+   "in",
+   5.994,
+   6.094
+  ],
+  [
+   "the",
+   6.094,
+   6.169
+  ],
+  [
+   "country,",
+   6.219,
+   6.969
+  ],
+  [
+   "the",
+   7.119,
+   7.169
+  ],
+  [
+   "pentagonal",
+   7.219,
+   7.844
+  ],
+  [
+   "construction",
+   7.894,
+   8.719
+  ],
+  [
+   "has",
+   8.794,
+   8.944
+  ],
+  [
+   "superseded",
+   9.019,
+   9.894
+  ],
+  [
+   "every",
+   10.044,
+   10.244
+  ],
+  [
+   "other.",
+   10.344,
+   10.688
+  ]
+ ]
+}

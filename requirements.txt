@@ -1,0 +1,13 @@
+# Python 3.13 (ManimGX 0.1.1 needs 3.13 or later; kokoro-onnx 0.6.1 needs earlier than 3.14).
+# The versions the film was rendered with.
+manimgx==0.1.1
+numpy==2.5.5
+soundfile==0.14.0
+imageio-ffmpeg==0.8.2
+# speaking lines again (the voice cache in film/voice/ already holds every line)
+kokoro-onnx==0.6.1
+onnxruntime==1.32.0
+espeakng-loader==0.2.4
+phonemizer==3.6.0
+# the test frame checks
+Pillow==13.0.0

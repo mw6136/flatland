@@ -1,0 +1,104 @@
+{
+ "text": "It is recorded that during that triennial agitation no less than twenty-three Circles perished in domestic discord.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "bc33f428ae9b7b12",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "It",
+   0.069,
+   0.144
+  ],
+  [
+   "is",
+   0.194,
+   0.294
+  ],
+  [
+   "recorded",
+   0.344,
+   1.244
+  ],
+  [
+   "that",
+   1.344,
+   1.469
+  ],
+  [
+   "during",
+   1.544,
+   1.944
+  ],
+  [
+   "that",
+   1.994,
+   2.169
+  ],
+  [
+   "triennial",
+   2.244,
+   2.819
+  ],
+  [
+   "agitation",
+   2.919,
+   3.894
+  ],
+  [
+   "no",
+   4.019,
+   4.194
+  ],
+  [
+   "less",
+   4.244,
+   4.819
+  ],
+  [
+   "than",
+   4.894,
+   5.044
+  ],
+  [
+   "twenty-three",
+   5.094,
+   5.644
+  ],
+  [
+   "Circles",
+   5.769,
+   6.319
+  ],
+  [
+   "perished",
+   6.419,
+   7.119
+  ],
+  [
+   "in",
+   7.219,
+   7.294
+  ],
+  [
+   "domestic",
+   7.344,
+   7.869
+  ],
+  [
+   "discord.",
+   7.919,
+   8.618666666666666
+  ]
+ ]
+}

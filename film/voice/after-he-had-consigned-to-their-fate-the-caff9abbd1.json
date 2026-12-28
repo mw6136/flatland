@@ -1,0 +1,164 @@
+{
+ "text": "After he had consigned to their fate the wretched policemen\u2014ill-fated and unwilling witnesses of a State-secret which they were not to be permitted to reveal\u2014he again addressed the Counselors.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "58bae0707e243b4a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "After",
+   0.069,
+   0.319
+  ],
+  [
+   "he",
+   0.369,
+   0.444
+  ],
+  [
+   "had",
+   0.469,
+   0.569
+  ],
+  [
+   "consigned",
+   0.619,
+   1.144
+  ],
+  [
+   "to",
+   1.194,
+   1.244
+  ],
+  [
+   "their",
+   1.294,
+   1.444
+  ],
+  [
+   "fate",
+   1.544,
+   1.944
+  ],
+  [
+   "the",
+   2.019,
+   2.094
+  ],
+  [
+   "wretched",
+   2.144,
+   2.519
+  ],
+  [
+   "policemen\u2014ill-fated",
+   2.569,
+   3.469
+  ],
+  [
+   "and",
+   3.619,
+   4.544
+  ],
+  [
+   "unwilling",
+   4.644,
+   4.744
+  ],
+  [
+   "witnesses",
+   4.844,
+   5.344
+  ],
+  [
+   "of",
+   5.419,
+   6.044
+  ],
+  [
+   "a",
+   6.119,
+   6.269
+  ],
+  [
+   "State-secret",
+   6.344,
+   7.419
+  ],
+  [
+   "which",
+   7.494,
+   7.694
+  ],
+  [
+   "they",
+   7.744,
+   7.819
+  ],
+  [
+   "were",
+   7.844,
+   7.919
+  ],
+  [
+   "not",
+   7.969,
+   8.119
+  ],
+  [
+   "to",
+   8.169,
+   8.344
+  ],
+  [
+   "be",
+   8.394,
+   8.819
+  ],
+  [
+   "permitted",
+   8.869,
+   8.944
+  ],
+  [
+   "to",
+   8.994,
+   9.894
+  ],
+  [
+   "reveal\u2014he",
+   10.019,
+   10.094
+  ],
+  [
+   "again",
+   10.144,
+   10.719
+  ],
+  [
+   "addressed",
+   10.819,
+   11.244
+  ],
+  [
+   "the",
+   11.294,
+   11.369
+  ],
+  [
+   "Counselors.",
+   11.444,
+   12.245333333333333
+  ]
+ ]
+}

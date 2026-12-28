@@ -1,0 +1,94 @@
+{
+ "text": "\u201cyou promised me, my dear, that there should be no ventilators in our new house.\u201d",
+ "voice": "KokoroVoice(name='bf_emma', speed=0.88, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "733437559809e366",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cyou",
+   0.144,
+   0.219
+  ],
+  [
+   "promised",
+   0.294,
+   0.669
+  ],
+  [
+   "me,",
+   0.694,
+   0.769
+  ],
+  [
+   "my",
+   0.844,
+   0.994
+  ],
+  [
+   "dear,",
+   1.044,
+   1.544
+  ],
+  [
+   "that",
+   1.669,
+   1.769
+  ],
+  [
+   "there",
+   1.819,
+   1.944
+  ],
+  [
+   "should",
+   1.994,
+   2.094
+  ],
+  [
+   "be",
+   2.144,
+   2.194
+  ],
+  [
+   "no",
+   2.269,
+   2.444
+  ],
+  [
+   "ventilators",
+   2.494,
+   3.244
+  ],
+  [
+   "in",
+   3.294,
+   3.344
+  ],
+  [
+   "our",
+   3.394,
+   3.469
+  ],
+  [
+   "new",
+   3.519,
+   3.644
+  ],
+  [
+   "house.\u201d",
+   3.719,
+   4.245333333333333
+  ]
+ ]
+}

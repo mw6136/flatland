@@ -1,0 +1,49 @@
+{
+ "text": "Scarcely one out of ten survives.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ab5daae38d1f5c36",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Scarcely",
+   0.11166666666666666,
+   0.7931481481481479
+  ],
+  [
+   "one",
+   0.7931481481481479,
+   1.3255555555555556
+  ],
+  [
+   "out",
+   1.3255555555555556,
+   1.5338888888888889
+  ],
+  [
+   "of",
+   1.5338888888888889,
+   1.672777777777778
+  ],
+  [
+   "ten",
+   1.672777777777778,
+   2.010740740740741
+  ],
+  [
+   "survives.",
+   2.010740740740741,
+   2.8373333333333335
+  ]
+ ]
+}

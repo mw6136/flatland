@@ -1,0 +1,114 @@
+{
+ "text": "\u201cIs not the procreation of a Square Son a certificate from Nature herself, proving the Equal-sidedness of the Father?\u201d",
+ "voice": "KokoroVoice(name='am_fenrir', speed=1.0, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "19974ec8f8507fff",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cIs",
+   0.158,
+   0.283
+  ],
+  [
+   "not",
+   0.333,
+   0.533
+  ],
+  [
+   "the",
+   0.558,
+   0.608
+  ],
+  [
+   "procreation",
+   0.658,
+   1.433
+  ],
+  [
+   "of",
+   1.533,
+   1.583
+  ],
+  [
+   "a",
+   1.583,
+   1.708
+  ],
+  [
+   "Square",
+   1.708,
+   2.083
+  ],
+  [
+   "Son",
+   2.183,
+   2.483
+  ],
+  [
+   "a",
+   2.483,
+   2.658
+  ],
+  [
+   "certificate",
+   2.658,
+   3.233
+  ],
+  [
+   "from",
+   3.283,
+   3.433
+  ],
+  [
+   "Nature",
+   3.483,
+   3.808
+  ],
+  [
+   "herself,",
+   3.858,
+   4.508
+  ],
+  [
+   "proving",
+   4.658,
+   5.033
+  ],
+  [
+   "the",
+   5.083,
+   5.133
+  ],
+  [
+   "Equal-sidedness",
+   5.308,
+   6.233
+  ],
+  [
+   "of",
+   6.283,
+   6.383
+  ],
+  [
+   "the",
+   6.383,
+   6.458
+  ],
+  [
+   "Father?\u201d",
+   6.533,
+   7.04
+  ]
+ ]
+}

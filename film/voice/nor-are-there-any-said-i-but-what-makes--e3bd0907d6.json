@@ -1,0 +1,144 @@
+{
+ "text": "\u201cNor are there any,\u201d said I; \u201cbut what makes you think that the stranger is a Woman? I see by my power of Sight Recognition\u2014\u2014\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8b3bb73279c16682",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cNor",
+   0.119,
+   0.269
+  ],
+  [
+   "are",
+   0.394,
+   0.419
+  ],
+  [
+   "there",
+   0.544,
+   0.769
+  ],
+  [
+   "any,\u201d",
+   0.844,
+   1.194
+  ],
+  [
+   "said",
+   1.369,
+   1.544
+  ],
+  [
+   "I;",
+   1.719,
+   2.169
+  ],
+  [
+   "\u201cbut",
+   2.269,
+   2.369
+  ],
+  [
+   "what",
+   2.419,
+   2.544
+  ],
+  [
+   "makes",
+   2.594,
+   2.794
+  ],
+  [
+   "you",
+   2.844,
+   2.894
+  ],
+  [
+   "think",
+   2.994,
+   3.244
+  ],
+  [
+   "that",
+   3.294,
+   3.469
+  ],
+  [
+   "the",
+   3.469,
+   3.544
+  ],
+  [
+   "stranger",
+   3.619,
+   4.144
+  ],
+  [
+   "is",
+   4.269,
+   4.344
+  ],
+  [
+   "a",
+   4.344,
+   4.519
+  ],
+  [
+   "Woman?",
+   4.519,
+   5.144
+  ],
+  [
+   "I",
+   5.319,
+   5.419
+  ],
+  [
+   "see",
+   5.494,
+   5.644
+  ],
+  [
+   "by",
+   5.719,
+   5.869
+  ],
+  [
+   "my",
+   5.919,
+   6.069
+  ],
+  [
+   "power",
+   6.144,
+   6.444
+  ],
+  [
+   "of",
+   6.519,
+   6.594
+  ],
+  [
+   "Sight",
+   6.669,
+   6.919
+  ],
+  [
+   "Recognition\u2014\u2014\u201d",
+   6.969,
+   7.786666666666667
+  ]
+ ]
+}

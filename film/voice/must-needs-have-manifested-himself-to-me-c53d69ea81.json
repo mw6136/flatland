@@ -1,0 +1,174 @@
+{
+ "text": "must needs have manifested himself to me, or to any Flatlander, as a Circle, at first of full size, then small, and at last very small indeed, approaching to a Point.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "89cbfbac98ea96ee",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "must",
+   0.094,
+   0.294
+  ],
+  [
+   "needs",
+   0.344,
+   0.669
+  ],
+  [
+   "have",
+   0.694,
+   0.819
+  ],
+  [
+   "manifested",
+   0.869,
+   1.444
+  ],
+  [
+   "himself",
+   1.469,
+   1.894
+  ],
+  [
+   "to",
+   1.944,
+   2.019
+  ],
+  [
+   "me,",
+   2.069,
+   2.594
+  ],
+  [
+   "or",
+   2.719,
+   2.794
+  ],
+  [
+   "to",
+   2.844,
+   2.944
+  ],
+  [
+   "any",
+   2.994,
+   3.244
+  ],
+  [
+   "Flatlander,",
+   3.319,
+   4.044
+  ],
+  [
+   "as",
+   4.194,
+   4.269
+  ],
+  [
+   "a",
+   4.319,
+   4.369
+  ],
+  [
+   "Circle,",
+   4.469,
+   5.169
+  ],
+  [
+   "at",
+   5.319,
+   5.419
+  ],
+  [
+   "first",
+   5.494,
+   5.794
+  ],
+  [
+   "of",
+   5.819,
+   5.894
+  ],
+  [
+   "full",
+   5.969,
+   6.194
+  ],
+  [
+   "size,",
+   6.269,
+   7.044
+  ],
+  [
+   "then",
+   7.169,
+   7.344
+  ],
+  [
+   "small,",
+   7.469,
+   8.144
+  ],
+  [
+   "and",
+   8.269,
+   8.344
+  ],
+  [
+   "at",
+   8.369,
+   8.419
+  ],
+  [
+   "last",
+   8.469,
+   8.819
+  ],
+  [
+   "very",
+   8.894,
+   9.169
+  ],
+  [
+   "small",
+   9.269,
+   9.619
+  ],
+  [
+   "indeed,",
+   9.644,
+   10.469
+  ],
+  [
+   "approaching",
+   10.644,
+   11.169
+  ],
+  [
+   "to",
+   11.219,
+   11.319
+  ],
+  [
+   "a",
+   11.369,
+   11.419
+  ],
+  [
+   "Point.",
+   11.494,
+   11.989333333333333
+  ]
+ ]
+}

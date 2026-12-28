@@ -1,0 +1,179 @@
+{
+ "text": "Consistently carrying out their policy of making Configuration the leading idea in every mind, the Circles reverse the nature of that Commandment which in Spaceland regulates the relations between parents and children.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ec9a3617c27753d4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Consistently",
+   0.069,
+   0.769
+  ],
+  [
+   "carrying",
+   0.844,
+   1.219
+  ],
+  [
+   "out",
+   1.269,
+   1.444
+  ],
+  [
+   "their",
+   1.494,
+   1.644
+  ],
+  [
+   "policy",
+   1.719,
+   2.419
+  ],
+  [
+   "of",
+   2.494,
+   2.594
+  ],
+  [
+   "making",
+   2.644,
+   2.994
+  ],
+  [
+   "Configuration",
+   3.044,
+   4.294
+  ],
+  [
+   "the",
+   4.369,
+   4.444
+  ],
+  [
+   "leading",
+   4.494,
+   4.794
+  ],
+  [
+   "idea",
+   4.869,
+   5.394
+  ],
+  [
+   "in",
+   5.444,
+   5.544
+  ],
+  [
+   "every",
+   5.619,
+   5.869
+  ],
+  [
+   "mind,",
+   5.919,
+   6.794
+  ],
+  [
+   "the",
+   6.919,
+   6.994
+  ],
+  [
+   "Circles",
+   7.069,
+   7.544
+  ],
+  [
+   "reverse",
+   7.594,
+   7.994
+  ],
+  [
+   "the",
+   8.044,
+   8.119
+  ],
+  [
+   "nature",
+   8.169,
+   8.544
+  ],
+  [
+   "of",
+   8.594,
+   8.669
+  ],
+  [
+   "that",
+   8.719,
+   8.894
+  ],
+  [
+   "Commandment",
+   8.944,
+   9.794
+  ],
+  [
+   "which",
+   9.869,
+   10.044
+  ],
+  [
+   "in",
+   10.094,
+   10.194
+  ],
+  [
+   "Spaceland",
+   10.269,
+   11.244
+  ],
+  [
+   "regulates",
+   11.369,
+   11.944
+  ],
+  [
+   "the",
+   11.994,
+   12.044
+  ],
+  [
+   "relations",
+   12.094,
+   12.944
+  ],
+  [
+   "between",
+   12.994,
+   13.344
+  ],
+  [
+   "parents",
+   13.419,
+   14.044
+  ],
+  [
+   "and",
+   14.144,
+   14.244
+  ],
+  [
+   "children.",
+   14.319,
+   14.890666666666666
+  ]
+ ]
+}

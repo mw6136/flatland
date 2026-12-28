@@ -1,0 +1,134 @@
+{
+ "text": "At the end of that time the child has, in all probability, added one more to the tombstones that crowd the Neo-Therapeutic Cemetery;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "72ebeef7758a053d",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "At",
+   0.069,
+   0.144
+  ],
+  [
+   "the",
+   0.169,
+   0.269
+  ],
+  [
+   "end",
+   0.319,
+   0.494
+  ],
+  [
+   "of",
+   0.519,
+   0.569
+  ],
+  [
+   "that",
+   0.619,
+   0.794
+  ],
+  [
+   "time",
+   0.869,
+   1.569
+  ],
+  [
+   "the",
+   1.669,
+   1.744
+  ],
+  [
+   "child",
+   1.794,
+   2.194
+  ],
+  [
+   "has,",
+   2.269,
+   2.894
+  ],
+  [
+   "in",
+   3.019,
+   3.119
+  ],
+  [
+   "all",
+   3.194,
+   3.369
+  ],
+  [
+   "probability,",
+   3.419,
+   4.419
+  ],
+  [
+   "added",
+   4.619,
+   4.894
+  ],
+  [
+   "one",
+   4.969,
+   5.169
+  ],
+  [
+   "more",
+   5.219,
+   5.444
+  ],
+  [
+   "to",
+   5.494,
+   5.544
+  ],
+  [
+   "the",
+   5.594,
+   5.669
+  ],
+  [
+   "tombstones",
+   5.744,
+   6.769
+  ],
+  [
+   "that",
+   6.844,
+   6.944
+  ],
+  [
+   "crowd",
+   7.019,
+   7.419
+  ],
+  [
+   "the",
+   7.469,
+   7.544
+  ],
+  [
+   "Neo-Therapeutic",
+   7.619,
+   8.494
+  ],
+  [
+   "Cemetery;",
+   8.569,
+   9.237333333333334
+  ]
+ ]
+}

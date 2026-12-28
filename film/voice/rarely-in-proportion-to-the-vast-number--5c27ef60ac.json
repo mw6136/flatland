@@ -1,0 +1,114 @@
+{
+ "text": "Rarely\u2014in proportion to the vast number of Isosceles births\u2014is a genuine and certifiable Equal-sided Triangle produced from Isosceles parents.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7eca4a9dc70ff9a4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Rarely\u2014in",
+   0.094,
+   0.774
+  ],
+  [
+   "proportion",
+   0.8240000000000001,
+   1.399
+  ],
+  [
+   "to",
+   1.449,
+   1.474
+  ],
+  [
+   "the",
+   1.549,
+   1.624
+  ],
+  [
+   "vast",
+   1.699,
+   2.074
+  ],
+  [
+   "number",
+   2.1239999999999997,
+   2.399
+  ],
+  [
+   "of",
+   2.4989999999999997,
+   2.5989999999999998
+  ],
+  [
+   "Isosceles",
+   2.674,
+   3.399
+  ],
+  [
+   "births\u2014is",
+   3.4739999999999998,
+   4.474
+  ],
+  [
+   "a",
+   4.474,
+   4.649
+  ],
+  [
+   "genuine",
+   4.649,
+   5.474
+  ],
+  [
+   "and",
+   5.574,
+   5.674
+  ],
+  [
+   "certifiable",
+   5.774,
+   6.549
+  ],
+  [
+   "Equal-sided",
+   6.674,
+   7.3740000000000006
+  ],
+  [
+   "Triangle",
+   7.449,
+   8.324
+  ],
+  [
+   "produced",
+   8.424,
+   8.873999999999999
+  ],
+  [
+   "from",
+   8.924,
+   9.074
+  ],
+  [
+   "Isosceles",
+   9.149,
+   9.899
+  ],
+  [
+   "parents.",
+   9.974,
+   10.568666666666665
+  ]
+ ]
+}

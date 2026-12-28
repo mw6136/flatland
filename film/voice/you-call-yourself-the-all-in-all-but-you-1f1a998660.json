@@ -1,0 +1,179 @@
+{
+ "text": "You call yourself the All in All, but you are the Nothing: your so-called Universe is a mere speck in a Line, and a Line is a mere shadow as compared with\u2014\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f31f1fabc18809c3",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "You",
+   0.069,
+   0.119
+  ],
+  [
+   "call",
+   0.194,
+   0.394
+  ],
+  [
+   "yourself",
+   0.444,
+   0.869
+  ],
+  [
+   "the",
+   0.919,
+   0.969
+  ],
+  [
+   "All",
+   1.144,
+   1.294
+  ],
+  [
+   "in",
+   1.344,
+   1.419
+  ],
+  [
+   "All,",
+   1.544,
+   1.944
+  ],
+  [
+   "but",
+   2.044,
+   2.144
+  ],
+  [
+   "you",
+   2.194,
+   2.244
+  ],
+  [
+   "are",
+   2.344,
+   2.369
+  ],
+  [
+   "the",
+   2.444,
+   2.519
+  ],
+  [
+   "Nothing:",
+   2.594,
+   3.369
+  ],
+  [
+   "your",
+   3.494,
+   3.594
+  ],
+  [
+   "so-called",
+   3.744,
+   4.344
+  ],
+  [
+   "Universe",
+   4.394,
+   5.019
+  ],
+  [
+   "is",
+   5.094,
+   5.169
+  ],
+  [
+   "a",
+   5.169,
+   5.344
+  ],
+  [
+   "mere",
+   5.344,
+   5.569
+  ],
+  [
+   "speck",
+   5.644,
+   5.944
+  ],
+  [
+   "in",
+   5.994,
+   6.069
+  ],
+  [
+   "a",
+   6.069,
+   6.219
+  ],
+  [
+   "Line,",
+   6.219,
+   6.919
+  ],
+  [
+   "and",
+   7.044,
+   7.119
+  ],
+  [
+   "a",
+   7.119,
+   7.269
+  ],
+  [
+   "Line",
+   7.269,
+   7.819
+  ],
+  [
+   "is",
+   7.894,
+   7.969
+  ],
+  [
+   "a",
+   7.969,
+   8.119
+  ],
+  [
+   "mere",
+   8.119,
+   8.319
+  ],
+  [
+   "shadow",
+   8.419,
+   8.844
+  ],
+  [
+   "as",
+   8.919,
+   9.019
+  ],
+  [
+   "compared",
+   9.069,
+   9.544
+  ],
+  [
+   "with\u2014\u201d",
+   9.594,
+   9.898666666666667
+  ]
+ ]
+}

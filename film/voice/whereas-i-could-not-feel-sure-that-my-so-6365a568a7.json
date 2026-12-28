@@ -1,0 +1,184 @@
+{
+ "text": "whereas I could not feel sure that my Sons\u2014so greatly did their patriotism and reverence for the Circles predominate over mere blind affection\u2014might not feel compelled to hand me over to the Prefect,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "741be69394a83af9",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "whereas",
+   0.069,
+   0.669
+  ],
+  [
+   "I",
+   0.744,
+   0.819
+  ],
+  [
+   "could",
+   0.869,
+   0.994
+  ],
+  [
+   "not",
+   1.044,
+   1.244
+  ],
+  [
+   "feel",
+   1.319,
+   1.519
+  ],
+  [
+   "sure",
+   1.644,
+   1.919
+  ],
+  [
+   "that",
+   1.969,
+   2.094
+  ],
+  [
+   "my",
+   2.144,
+   2.294
+  ],
+  [
+   "Sons\u2014so",
+   2.394,
+   3.519
+  ],
+  [
+   "greatly",
+   3.594,
+   4.094
+  ],
+  [
+   "did",
+   4.169,
+   4.269
+  ],
+  [
+   "their",
+   4.319,
+   4.469
+  ],
+  [
+   "patriotism",
+   4.544,
+   5.519
+  ],
+  [
+   "and",
+   5.619,
+   5.719
+  ],
+  [
+   "reverence",
+   5.794,
+   6.594
+  ],
+  [
+   "for",
+   6.694,
+   6.744
+  ],
+  [
+   "the",
+   6.794,
+   6.894
+  ],
+  [
+   "Circles",
+   6.969,
+   7.444
+  ],
+  [
+   "predominate",
+   7.494,
+   8.419
+  ],
+  [
+   "over",
+   8.544,
+   8.719
+  ],
+  [
+   "mere",
+   8.769,
+   9.019
+  ],
+  [
+   "blind",
+   9.094,
+   9.469
+  ],
+  [
+   "affection\u2014might",
+   9.519,
+   10.744
+  ],
+  [
+   "not",
+   10.794,
+   10.994
+  ],
+  [
+   "feel",
+   11.044,
+   11.244
+  ],
+  [
+   "compelled",
+   11.294,
+   11.719
+  ],
+  [
+   "to",
+   11.769,
+   11.794
+  ],
+  [
+   "hand",
+   11.894,
+   12.094
+  ],
+  [
+   "me",
+   12.119,
+   12.194
+  ],
+  [
+   "over",
+   12.344,
+   12.544
+  ],
+  [
+   "to",
+   12.619,
+   12.644
+  ],
+  [
+   "the",
+   12.744,
+   12.794
+  ],
+  [
+   "Prefect,",
+   12.844,
+   13.482666666666667
+  ]
+ ]
+}

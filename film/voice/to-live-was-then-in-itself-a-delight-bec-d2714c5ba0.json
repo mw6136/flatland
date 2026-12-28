@@ -1,0 +1,79 @@
+{
+ "text": "To live was then in itself a delight, because living implied seeing.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "474027050d40e291",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "To",
+   0.069,
+   0.169
+  ],
+  [
+   "live",
+   0.219,
+   0.519
+  ],
+  [
+   "was",
+   0.569,
+   0.719
+  ],
+  [
+   "then",
+   0.769,
+   0.994
+  ],
+  [
+   "in",
+   1.069,
+   1.144
+  ],
+  [
+   "itself",
+   1.194,
+   1.644
+  ],
+  [
+   "a",
+   1.694,
+   1.719
+  ],
+  [
+   "delight,",
+   1.769,
+   2.519
+  ],
+  [
+   "because",
+   2.644,
+   2.944
+  ],
+  [
+   "living",
+   3.019,
+   3.494
+  ],
+  [
+   "implied",
+   3.594,
+   4.144
+  ],
+  [
+   "seeing.",
+   4.244,
+   4.757333333333333
+  ]
+ ]
+}

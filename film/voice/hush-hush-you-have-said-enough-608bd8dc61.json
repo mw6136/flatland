@@ -1,0 +1,49 @@
+{
+ "text": "\u201cHush, hush, you have said enough,\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "96a7e527beb03ebd",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cHush,",
+   0.22127659574468087,
+   0.5404255319148936
+  ],
+  [
+   "hush,",
+   0.6202127659574468,
+   0.9659574468085107
+  ],
+  [
+   "you",
+   1.045744680851064,
+   1.1255319148936171
+  ],
+  [
+   "have",
+   1.152127659574468,
+   1.2585106382978726
+  ],
+  [
+   "said",
+   1.3117021276595746,
+   1.4978723404255319
+  ],
+  [
+   "enough,\u201d",
+   1.5244680851063832,
+   2.5085106382978726
+  ]
+ ]
+}

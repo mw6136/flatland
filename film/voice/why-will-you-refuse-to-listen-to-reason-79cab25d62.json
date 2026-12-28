@@ -1,0 +1,59 @@
+{
+ "text": "Why will you refuse to listen to reason?",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.45, reverb_seconds=2.4, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c0e46717bbc7d853",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Why",
+   0.16808510638297874,
+   0.38085106382978723
+  ],
+  [
+   "will",
+   0.4340425531914894,
+   0.5138297872340426
+  ],
+  [
+   "you",
+   0.5670212765957447,
+   0.6468085106382979
+  ],
+  [
+   "refuse",
+   0.7000000000000001,
+   1.2585106382978726
+  ],
+  [
+   "to",
+   1.3117021276595746,
+   1.3914893617021278
+  ],
+  [
+   "listen",
+   1.44468085106383,
+   1.7372340425531916
+  ],
+  [
+   "to",
+   1.7904255319148938,
+   1.870212765957447
+  ],
+  [
+   "reason?",
+   1.923404255319149,
+   3.0138297872340427
+  ]
+ ]
+}

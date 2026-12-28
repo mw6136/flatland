@@ -1,0 +1,114 @@
+{
+ "text": "All this very plausible reasoning does not convince me, as it has not convinced the wisest of our Statesmen,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "2a4233b354646e41",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "All",
+   0.119,
+   0.269
+  ],
+  [
+   "this",
+   0.319,
+   0.519
+  ],
+  [
+   "very",
+   0.594,
+   0.869
+  ],
+  [
+   "plausible",
+   0.944,
+   1.469
+  ],
+  [
+   "reasoning",
+   1.519,
+   2.244
+  ],
+  [
+   "does",
+   2.344,
+   2.544
+  ],
+  [
+   "not",
+   2.544,
+   2.769
+  ],
+  [
+   "convince",
+   2.819,
+   3.319
+  ],
+  [
+   "me,",
+   3.369,
+   3.519
+  ],
+  [
+   "as",
+   4.044,
+   4.119
+  ],
+  [
+   "it",
+   4.169,
+   4.219
+  ],
+  [
+   "has",
+   4.269,
+   4.444
+  ],
+  [
+   "not",
+   4.444,
+   4.619
+  ],
+  [
+   "convinced",
+   4.669,
+   5.344
+  ],
+  [
+   "the",
+   5.419,
+   5.494
+  ],
+  [
+   "wisest",
+   5.569,
+   6.094
+  ],
+  [
+   "of",
+   6.144,
+   6.219
+  ],
+  [
+   "our",
+   6.294,
+   6.369
+  ],
+  [
+   "Statesmen,",
+   6.419,
+   7.125333333333334
+  ]
+ ]
+}

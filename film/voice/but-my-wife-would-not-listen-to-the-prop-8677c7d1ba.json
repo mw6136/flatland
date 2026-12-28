@@ -1,0 +1,104 @@
+{
+ "text": "But my Wife would not listen to the proposal that our august Visitor should so incommode himself,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c3bfa50616005557",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "my",
+   0.194,
+   0.369
+  ],
+  [
+   "Wife",
+   0.444,
+   0.919
+  ],
+  [
+   "would",
+   0.969,
+   1.094
+  ],
+  [
+   "not",
+   1.144,
+   1.319
+  ],
+  [
+   "listen",
+   1.369,
+   1.744
+  ],
+  [
+   "to",
+   1.794,
+   1.819
+  ],
+  [
+   "the",
+   1.869,
+   1.919
+  ],
+  [
+   "proposal",
+   1.969,
+   2.994
+  ],
+  [
+   "that",
+   3.094,
+   3.194
+  ],
+  [
+   "our",
+   3.244,
+   3.319
+  ],
+  [
+   "august",
+   3.519,
+   3.944
+  ],
+  [
+   "Visitor",
+   3.994,
+   4.594
+  ],
+  [
+   "should",
+   4.694,
+   4.844
+  ],
+  [
+   "so",
+   4.894,
+   5.144
+  ],
+  [
+   "incommode",
+   5.219,
+   5.694
+  ],
+  [
+   "himself,",
+   5.719,
+   6.421333333333333
+  ]
+ ]
+}

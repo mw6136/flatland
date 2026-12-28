@@ -1,0 +1,59 @@
+{
+ "text": "Raising his voice, he now summoned the guard.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "764025e6e1727c32",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Raising",
+   0.11533333333333333,
+   0.5653333333333334
+  ],
+  [
+   "his",
+   0.6153333333333333,
+   0.7653333333333333
+  ],
+  [
+   "voice,",
+   0.8403333333333334,
+   1.4403333333333332
+  ],
+  [
+   "he",
+   1.5653333333333332,
+   1.6403333333333334
+  ],
+  [
+   "now",
+   1.6903333333333332,
+   1.9153333333333333
+  ],
+  [
+   "summoned",
+   2.0153333333333334,
+   2.340333333333333
+  ],
+  [
+   "the",
+   2.3653333333333335,
+   2.4153333333333333
+  ],
+  [
+   "guard.",
+   2.4903333333333335,
+   3.008
+  ]
+ ]
+}

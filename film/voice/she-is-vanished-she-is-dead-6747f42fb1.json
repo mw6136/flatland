@@ -1,0 +1,49 @@
+{
+ "text": "\u201cShe is vanished; she is dead.\u201d",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ea66a9633d20044e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cShe",
+   0.12788461538461537,
+   0.19999999999999998
+  ],
+  [
+   "is",
+   0.24807692307692308,
+   0.34423076923076923
+  ],
+  [
+   "vanished;",
+   0.39230769230769225,
+   0.8009615384615384
+  ],
+  [
+   "she",
+   0.8730769230769231,
+   0.9211538461538461
+  ],
+  [
+   "is",
+   0.9932692307692307,
+   1.0894230769230768
+  ],
+  [
+   "dead.\u201d",
+   1.1375,
+   1.7435897435897434
+  ]
+ ]
+}

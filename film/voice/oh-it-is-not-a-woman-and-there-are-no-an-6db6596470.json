@@ -1,0 +1,104 @@
+{
+ "text": "\u201cOh! it is not a Woman, and there are no angles either, not a trace of one.",
+ "voice": "KokoroVoice(name='bf_emma', speed=0.88, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "bea6de002402204b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cOh!",
+   0.269,
+   0.469
+  ],
+  [
+   "it",
+   0.9089999999999999,
+   0.984
+  ],
+  [
+   "is",
+   1.0339999999999998,
+   1.134
+  ],
+  [
+   "not",
+   1.184,
+   1.359
+  ],
+  [
+   "a",
+   1.359,
+   1.459
+  ],
+  [
+   "Woman,",
+   1.459,
+   1.959
+  ],
+  [
+   "and",
+   2.084,
+   2.159
+  ],
+  [
+   "there",
+   2.209,
+   2.359
+  ],
+  [
+   "are",
+   2.4339999999999997,
+   2.459
+  ],
+  [
+   "no",
+   2.534,
+   2.709
+  ],
+  [
+   "angles",
+   2.834,
+   3.134
+  ],
+  [
+   "either,",
+   3.259,
+   3.534
+  ],
+  [
+   "not",
+   3.609,
+   3.784
+  ],
+  [
+   "a",
+   3.784,
+   3.884
+  ],
+  [
+   "trace",
+   3.884,
+   4.184
+  ],
+  [
+   "of",
+   4.2090000000000005,
+   4.309
+  ],
+  [
+   "one.",
+   4.359,
+   4.649333333333333
+  ]
+ ]
+}

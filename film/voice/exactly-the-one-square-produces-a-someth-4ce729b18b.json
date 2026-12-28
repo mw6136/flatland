@@ -1,0 +1,94 @@
+{
+ "text": "Exactly. The one Square produces a Something-which-you-do-not-as-yet-know-a-name-for-but-which-we-call-a-Cube with eight terminal Points. Now are you convinced?",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "08345096b6573666",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Exactly.",
+   0.1226950354609929,
+   0.7875886524822695
+  ],
+  [
+   "The",
+   1.2556737588652485,
+   1.3088652482269503
+  ],
+  [
+   "one",
+   1.3620567375886525,
+   1.54822695035461
+  ],
+  [
+   "Square",
+   1.601418439716312,
+   1.8939716312056736
+  ],
+  [
+   "produces",
+   1.947163120567376,
+   2.399290780141844
+  ],
+  [
+   "a",
+   2.425886524822695,
+   2.4790780141843975
+  ],
+  [
+   "Something-which-you-do-not-as-yet-know-a-name-for-but-which-we-call-a-Cube",
+   2.55886524822695,
+   5.856737588652483
+  ],
+  [
+   "with",
+   5.963120567375887,
+   6.096099290780142
+  ],
+  [
+   "eight",
+   6.149290780141844,
+   6.362056737588653
+  ],
+  [
+   "terminal",
+   6.415248226950355,
+   6.840780141843972
+  ],
+  [
+   "Points.",
+   6.893971631205674,
+   7.718439716312058
+  ],
+  [
+   "Now",
+   8.292907801418439,
+   8.5322695035461
+  ],
+  [
+   "are",
+   8.585460992907803,
+   8.638652482269503
+  ],
+  [
+   "you",
+   8.691843971631206,
+   8.771631205673758
+  ],
+  [
+   "convinced?",
+   8.824822695035461,
+   9.968439716312057
+  ]
+ ]
+}

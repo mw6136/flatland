@@ -1,0 +1,44 @@
+{
+ "text": "\u201cWhence this ill-timed impertinent request?",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4e4e91dfc23d03d0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cWhence",
+   0.17198581560283688,
+   0.43794326241134757
+  ],
+  [
+   "this",
+   0.49113475177304966,
+   0.6773049645390071
+  ],
+  [
+   "ill-timed",
+   0.7836879432624114,
+   1.3687943262411348
+  ],
+  [
+   "impertinent",
+   1.4219858156028369,
+   2.0336879432624113
+  ],
+  [
+   "request?",
+   2.0868794326241136,
+   3.2836879432624113
+  ]
+ ]
+}

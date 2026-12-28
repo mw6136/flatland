@@ -1,0 +1,29 @@
+{
+ "text": "\u201cDear Grandpapa,\u201d",
+ "voice": "KokoroVoice(name='af_heart', speed=1.02, pitch=1.06, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "fdbd779eec634d70",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cDear",
+   0.13930817610062893,
+   0.3279874213836478
+  ],
+  [
+   "Grandpapa,\u201d",
+   0.3751572327044025,
+   0.9647798742138364
+  ]
+ ]
+}

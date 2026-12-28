@@ -1,0 +1,144 @@
+{
+ "text": "For the wise men in our country say that to see all things, or as they express it, omnividence, is the attribute of God alone.\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9fc0ef84e0369ba8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "For",
+   0.069,
+   0.119
+  ],
+  [
+   "the",
+   0.169,
+   0.244
+  ],
+  [
+   "wise",
+   0.319,
+   0.669
+  ],
+  [
+   "men",
+   0.719,
+   0.944
+  ],
+  [
+   "in",
+   0.994,
+   1.044
+  ],
+  [
+   "our",
+   1.094,
+   1.169
+  ],
+  [
+   "country",
+   1.219,
+   1.694
+  ],
+  [
+   "say",
+   1.794,
+   1.994
+  ],
+  [
+   "that",
+   2.044,
+   2.144
+  ],
+  [
+   "to",
+   2.194,
+   2.219
+  ],
+  [
+   "see",
+   2.344,
+   2.494
+  ],
+  [
+   "all",
+   2.669,
+   2.844
+  ],
+  [
+   "things,",
+   2.944,
+   3.719
+  ],
+  [
+   "or",
+   3.894,
+   3.969
+  ],
+  [
+   "as",
+   4.144,
+   4.244
+  ],
+  [
+   "they",
+   4.294,
+   4.444
+  ],
+  [
+   "express",
+   4.494,
+   4.969
+  ],
+  [
+   "it,",
+   5.044,
+   5.319
+  ],
+  [
+   "omnividence,",
+   5.494,
+   6.444
+  ],
+  [
+   "is",
+   6.569,
+   6.669
+  ],
+  [
+   "the",
+   6.719,
+   6.769
+  ],
+  [
+   "attribute",
+   6.944,
+   7.494
+  ],
+  [
+   "of",
+   7.569,
+   7.669
+  ],
+  [
+   "God",
+   7.744,
+   8.069
+  ],
+  [
+   "alone.\u201d",
+   8.119,
+   8.682666666666666
+  ]
+ ]
+}

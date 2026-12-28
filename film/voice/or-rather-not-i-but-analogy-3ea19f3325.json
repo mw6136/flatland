@@ -1,0 +1,49 @@
+{
+ "text": "Or rather not I, but Analogy.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "917dc6318b4ede5e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Or",
+   0.17198581560283688,
+   0.2783687943262411
+  ],
+  [
+   "rather",
+   0.33156028368794327,
+   0.6507092198581561
+  ],
+  [
+   "not",
+   0.7039007092198581,
+   0.8900709219858156
+  ],
+  [
+   "I,",
+   0.9432624113475179,
+   1.2890070921985817
+  ],
+  [
+   "but",
+   1.5124113475177308,
+   1.6187943262411348
+  ],
+  [
+   "Analogy.",
+   1.671985815602837,
+   2.975177304964539
+  ]
+ ]
+}

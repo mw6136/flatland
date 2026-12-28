@@ -1,0 +1,94 @@
+{
+ "text": "where I shall look down with him once more upon this land of Three Dimensions,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d050e7084ea0e0e2",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "where",
+   0.069,
+   0.169
+  ],
+  [
+   "I",
+   0.244,
+   0.369
+  ],
+  [
+   "shall",
+   0.369,
+   0.494
+  ],
+  [
+   "look",
+   0.544,
+   0.719
+  ],
+  [
+   "down",
+   0.769,
+   1.019
+  ],
+  [
+   "with",
+   1.044,
+   1.144
+  ],
+  [
+   "him",
+   1.169,
+   1.369
+  ],
+  [
+   "once",
+   1.444,
+   1.719
+  ],
+  [
+   "more",
+   1.769,
+   1.944
+  ],
+  [
+   "upon",
+   2.444,
+   2.694
+  ],
+  [
+   "this",
+   2.744,
+   2.944
+  ],
+  [
+   "land",
+   2.994,
+   3.494
+  ],
+  [
+   "of",
+   3.594,
+   3.694
+  ],
+  [
+   "Three",
+   3.794,
+   3.994
+  ],
+  [
+   "Dimensions,",
+   4.094,
+   5.034666666666666
+  ]
+ ]
+}

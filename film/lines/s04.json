@@ -1,0 +1,619 @@
+{
+ "section": "s04",
+ "title": "Concerning the Women",
+ "parts": [
+  {
+   "scene": "S04A",
+   "first": "s04.000",
+   "last": "s04.037"
+  },
+  {
+   "scene": "S04B",
+   "first": "s04.038",
+   "last": "s04.067b"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s04.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section four. Concerning the Women."
+  },
+  {
+   "id": "s04.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "If our highly pointed Triangles of the Soldier class are formidable, it may be readily inferred that far more formidable are our Women."
+  },
+  {
+   "id": "s04.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "For, if a Soldier is a wedge, a Woman is a needle; being, so to speak, all point, at least at the two extremities."
+  },
+  {
+   "id": "s04.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "Add to this the power of making herself practically invisible at will, and you will perceive that a Female, in Flatland, is a creature by no means to be trifled with."
+  },
+  {
+   "id": "s04.004",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "But here, perhaps, some of my younger Readers may ask how a woman in Flatland can make herself invisible."
+  },
+  {
+   "id": "s04.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "This ought, I think, to be apparent without any explanation."
+  },
+  {
+   "id": "s04.006",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.2,
+   "text": "However, a few words will make it clear to the most unreflecting."
+  },
+  {
+   "id": "s04.007",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.7,
+   "text": "Place a needle on a table."
+  },
+  {
+   "id": "s04.008",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Then, with your eye on the level of the table, look at it side-ways, and you see the whole length of it; but look at it end-ways, and you see nothing but a point: it has become practically invisible."
+  },
+  {
+   "id": "s04.009",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Just so is it with one of our Women."
+  },
+  {
+   "id": "s04.010a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "When her side is turned towards us, we see her as a straight line;"
+  },
+  {
+   "id": "s04.010b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "when the end containing her eye or mouth—for with us these two organs are identical—is the part that meets our eye, then we see nothing but a highly lustrous point;"
+  },
+  {
+   "id": "s04.011",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "but when the back is presented to our view, then—being only sub-lustrous, and, indeed, almost as dim as an inanimate object—her hinder extremity serves her as a kind of Invisible Cap."
+  },
+  {
+   "id": "s04.012",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "The dangers to which we are exposed from our Women must now be manifest to the meanest capacity in Spaceland."
+  },
+  {
+   "id": "s04.013",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "If even the angle of a respectable Triangle in the middle class is not without its dangers; if to run against a Working Man involves a gash; if collision with an Officer of the military class necessitates a serious wound;"
+  },
+  {
+   "id": "s04.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.8,
+   "text": "if a mere touch from the vertex of a Private Soldier brings with it danger of death;—what can it be to run against a Woman, except absolute and immediate destruction?"
+  },
+  {
+   "id": "s04.015",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "And when a Woman is invisible, or visible only as a dim sub-lustrous point, how difficult must it be, even for the most cautious, always to avoid collision!"
+  },
+  {
+   "id": "s04.016",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Many are the enactments made at different times in the different States of Flatland, in order to minimize this peril;"
+  },
+  {
+   "id": "s04.017",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "and in the Southern and less temperate climates, where the force of gravitation is greater, and human beings more liable to casual and involuntary motions, the Laws concerning Women are naturally much more stringent."
+  },
+  {
+   "id": "s04.018",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "But a general view of the Code may be obtained from the following summary:—"
+  },
+  {
+   "id": "s04.019",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "1. Every house shall have one entrance in the Eastern side, for the use of Females only; by which all females shall enter “in a becoming and respectful manner” and not by the Men’s or Western door."
+  },
+  {
+   "id": "s04.020",
+   "speaker": "narrator",
+   "kind": "footnote",
+   "para": 6,
+   "pause": 1.2,
+   "text": "A note: When I was in Spaceland I understood that some of your Priestly Circles have in the same way a separate entrance for Villagers, Farmers, and Teachers of Board Schools (Spectator, Sept. 1884, p. 1255) that they may “approach in a becoming and respectful manner.”"
+  },
+  {
+   "id": "s04.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 2.0,
+   "text": "2. No Female shall walk in any public place without continually keeping up her Peace-cry, under penalty of death."
+  },
+  {
+   "id": "s04.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 2.0,
+   "text": "3. Any Female, duly certified to be suffering from St. Vitus’s Dance, fits, chronic cold accompanied by violent sneezing, or any disease necessitating involuntary motions, shall be instantly destroyed."
+  },
+  {
+   "id": "s04.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "In some of the States there is an additional Law forbidding Females, under penalty of death, from walking or standing in any public place without moving their backs constantly from right to left so as to indicate their presence to those behind them;"
+  },
+  {
+   "id": "s04.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "others oblige a Woman, when traveling, to be followed by one of her sons, or servants, or by her husband; others confine Women altogether to their houses except during the religious festivals."
+  },
+  {
+   "id": "s04.025a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "But it has been found by the wisest of our Circles or Statesmen that the multiplication of restrictions on Females tends not only to the debilitation and diminution of the race,"
+  },
+  {
+   "id": "s04.025b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 1.2,
+   "text": "but also to the increase of domestic murders to such an extent that a State loses more than it gains by a too prohibitive Code."
+  },
+  {
+   "id": "s04.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "For whenever the temper of the Women is thus exasperated by confinement at home or hampering regulations abroad, they are apt to vent their spleen upon their husbands and children;"
+  },
+  {
+   "id": "s04.027",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "and in the less temperate climates the whole male population of a village has been sometimes destroyed in one or two hours of simultaneous female outbreak."
+  },
+  {
+   "id": "s04.028",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 1.2,
+   "text": "Hence the Three Laws, mentioned above, suffice for the better regulated States, and may be accepted as a rough exemplification of our Female Code."
+  },
+  {
+   "id": "s04.029",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "After all, our principal safeguard is found, not in Legislature, but in the interests of the Women themselves."
+  },
+  {
+   "id": "s04.030",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 1.2,
+   "text": "For, although they can inflict instantaneous death by a retrograde movement, yet unless they can at once disengage their stinging extremity from the struggling body of their victim, their own frail bodies are liable to be shattered."
+  },
+  {
+   "id": "s04.031",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "The power of Fashion is also on our side."
+  },
+  {
+   "id": "s04.032",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "I pointed out that in some less civilized States no female is suffered to stand in any public place without swaying her back from right to left."
+  },
+  {
+   "id": "s04.033",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "This practice has been universal among ladies of any pretensions to breeding in all well-governed States, as far back as the memory of Figures can reach."
+  },
+  {
+   "id": "s04.034",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "It is considered a disgrace to any State that legislation should have to enforce what ought to be, and is in every respectable female, a natural instinct."
+  },
+  {
+   "id": "s04.035",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "The rhythmical and, if I may so say, well-modulated undulation of the back in our ladies of Circular rank is envied and imitated by the wife of a common Equilateral, who can achieve nothing beyond a mere monotonous swing, like the ticking of a pendulum;"
+  },
+  {
+   "id": "s04.036",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "and the regular tick of the Equilateral is no less admired and copied by the wife of the progressive and aspiring Isosceles, in the females of whose family no “back-motion” of any kind has become as yet a necessity of life."
+  },
+  {
+   "id": "s04.037",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 2.0,
+   "text": "Hence, in every family of position and consideration, “back motion” is as prevalent as time itself; and the husbands and sons in these households enjoy immunity at least from invisible attacks."
+  },
+  {
+   "id": "s04.038",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "Not that it must be for a moment supposed that our Women are destitute of affection."
+  },
+  {
+   "id": "s04.039",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "But unfortunately the passion of the moment predominates, in the Frail Sex, over every other consideration."
+  },
+  {
+   "id": "s04.040",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "This is, of course, a necessity arising from their unfortunate conformation."
+  },
+  {
+   "id": "s04.041",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "For as they have no pretensions to an angle, being inferior in this respect to the very lowest of the Isosceles, they are consequently wholly devoid of brain-power, and have neither reflection, judgment nor forethought, and hardly any memory."
+  },
+  {
+   "id": "s04.042",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "Hence, in their fits of fury, they remember no claims and recognize no distinctions."
+  },
+  {
+   "id": "s04.043",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 2.0,
+   "text": "I have actually known a case where a Woman has exterminated her whole household, and half an hour afterwards, when her rage was over and the fragments swept away, has asked what has become of her husband and her children!"
+  },
+  {
+   "id": "s04.044",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "Obviously then a Woman is not to be irritated as long as she is in a position where she can turn round."
+  },
+  {
+   "id": "s04.045",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "When you have them in their apartments—which are constructed with a view to denying them that power—you can say and do what you like;"
+  },
+  {
+   "id": "s04.046a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "for they are then wholly impotent for mischief, and will not remember a few minutes hence the incident for which they may be at this moment threatening you with death,"
+  },
+  {
+   "id": "s04.046b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 1.2,
+   "text": "nor the promises which you may have found it necessary to make in order to pacify their fury."
+  },
+  {
+   "id": "s04.047",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "On the whole we get on pretty smoothly in our domestic relations, except in the lower strata of the Military Classes."
+  },
+  {
+   "id": "s04.048",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "There the want of tact and discretion on the part of the husbands produces at times indescribable disasters."
+  },
+  {
+   "id": "s04.049a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "Relying too much on the offensive weapons of their acute angles instead of the defensive organs of good sense and seasonable simulations,"
+  },
+  {
+   "id": "s04.049b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "these reckless creatures too often neglect the prescribed construction of the Women’s apartments, or irritate their wives by ill-advised expressions out of doors, which they refuse immediately to retract."
+  },
+  {
+   "id": "s04.050",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "Moreover a blunt and stolid regard for literal truth indisposes them to make those lavish promises by which the more judicious Circle can in a moment pacify his consort."
+  },
+  {
+   "id": "s04.051",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "The result is massacre; not however without its advantages, as it eliminates the more brutal and troublesome of the Isosceles;"
+  },
+  {
+   "id": "s04.052",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 1.2,
+   "text": "and by many of our Circles the destructiveness of the Thinner Sex is regarded as one among many providential arrangements for suppressing redundant population, and nipping Revolution in the bud."
+  },
+  {
+   "id": "s04.053",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.45,
+   "text": "Yet even in our best regulated and most approximately circular families I cannot say that the ideal of family life is so high as with you in Spaceland."
+  },
+  {
+   "id": "s04.054",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.45,
+   "text": "There is peace, in so far as the absence of slaughter may be called by that name, but there is necessarily little harmony of tastes or pursuits; and the cautious wisdom of the Circles has ensured safety at the cost of domestic comfort."
+  },
+  {
+   "id": "s04.055",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.45,
+   "text": "In every Circular or Polygonal household it has been a habit from time immemorial—and has now become a kind of instinct among the women of our higher classes—"
+  },
+  {
+   "id": "s04.056",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.45,
+   "text": "that the mothers and daughters should constantly keep their eyes and mouths towards their husband and his male friends;"
+  },
+  {
+   "id": "s04.057",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.45,
+   "text": "and for a lady in a family of distinction to turn her back upon her husband would be regarded as a kind of portent, involving loss of status."
+  },
+  {
+   "id": "s04.058",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 1.2,
+   "text": "But, as I shall soon shew, this custom, though it has the advantage of safety, is not without its disadvantages."
+  },
+  {
+   "id": "s04.059",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "In the house of the Working Man or respectable Tradesman—where the wife is allowed to turn her back upon her husband, while pursuing her household avocations—"
+  },
+  {
+   "id": "s04.060a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "there are at least intervals of quiet, when the wife is neither seen nor heard, except for the humming sound of the continuous Peace-cry;"
+  },
+  {
+   "id": "s04.060b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "but in the homes of the upper classes there is too often no peace."
+  },
+  {
+   "id": "s04.061",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "There the voluble mouth and bright penetrating eye are ever directed towards the Master of the household; and light itself is not more persistent than the stream of feminine discourse."
+  },
+  {
+   "id": "s04.062",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "The tact and skill which suffice to avert a Woman’s sting are unequal to the task of stopping a Woman’s mouth;"
+  },
+  {
+   "id": "s04.063a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "and as the wife has absolutely nothing to say, and absolutely no constraint of wit, sense, or conscience to prevent her from saying it,"
+  },
+  {
+   "id": "s04.063b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 1.2,
+   "text": "not a few cynics have been found to aver that they prefer the danger of the death-dealing but inaudible sting to the safe sonorousness of a Woman’s other end."
+  },
+  {
+   "id": "s04.064",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 1.0,
+   "text": "To my readers in Spaceland the condition of our Women may seem truly deplorable, and so indeed it is."
+  },
+  {
+   "id": "s04.065",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "A Male of the lowest type of the Isosceles may look forward to some improvement of his angle, and to the ultimate elevation of the whole of his degraded caste; but no Woman can entertain such hopes for her sex."
+  },
+  {
+   "id": "s04.066",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.6,
+   "text": "“Once a Woman, always a Woman” is a Decree of Nature; and the very Laws of Evolution seem suspended in her disfavor."
+  },
+  {
+   "id": "s04.067a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "Yet at least we can admire the wise Prearrangement which has ordained that, as they have no hopes, so they shall have no memory to recall, and no forethought to anticipate,"
+  },
+  {
+   "id": "s04.067b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 3.0,
+   "text": "the miseries and humiliations which are at once a necessity of their existence and the basis of the constitution of Flatland."
+  }
+ ]
+}

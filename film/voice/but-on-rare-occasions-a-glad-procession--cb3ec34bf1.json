@@ -1,0 +1,154 @@
+{
+ "text": "but on rare occasions a glad procession bears back the little one to his exultant parents, no longer a Polygon, but a Circle, at least by courtesy:",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "fd13ea6db628702e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "but",
+   0.044,
+   0.144
+  ],
+  [
+   "on",
+   0.169,
+   0.319
+  ],
+  [
+   "rare",
+   0.394,
+   0.669
+  ],
+  [
+   "occasions",
+   0.719,
+   1.644
+  ],
+  [
+   "a",
+   1.744,
+   1.794
+  ],
+  [
+   "glad",
+   1.869,
+   2.194
+  ],
+  [
+   "procession",
+   2.244,
+   2.794
+  ],
+  [
+   "bears",
+   2.869,
+   3.194
+  ],
+  [
+   "back",
+   3.244,
+   3.494
+  ],
+  [
+   "the",
+   3.544,
+   3.594
+  ],
+  [
+   "little",
+   3.644,
+   3.894
+  ],
+  [
+   "one",
+   3.944,
+   4.169
+  ],
+  [
+   "to",
+   4.219,
+   4.294
+  ],
+  [
+   "his",
+   4.319,
+   4.444
+  ],
+  [
+   "exultant",
+   4.494,
+   5.019
+  ],
+  [
+   "parents,",
+   5.094,
+   5.969
+  ],
+  [
+   "no",
+   6.094,
+   6.269
+  ],
+  [
+   "longer",
+   6.319,
+   6.619
+  ],
+  [
+   "a",
+   6.669,
+   6.719
+  ],
+  [
+   "Polygon,",
+   6.794,
+   7.569
+  ],
+  [
+   "but",
+   7.694,
+   7.794
+  ],
+  [
+   "a",
+   7.819,
+   7.869
+  ],
+  [
+   "Circle,",
+   7.969,
+   8.669
+  ],
+  [
+   "at",
+   8.819,
+   8.894
+  ],
+  [
+   "least",
+   8.944,
+   9.194
+  ],
+  [
+   "by",
+   9.244,
+   9.419
+  ],
+  [
+   "courtesy:",
+   9.494,
+   10.197333333333333
+  ]
+ ]
+}

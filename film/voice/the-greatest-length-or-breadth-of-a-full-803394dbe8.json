@@ -1,0 +1,119 @@
+{
+ "text": "The greatest length or breadth of a full-grown inhabitant of Flatland may be estimated at about eleven of your inches.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1aff0ef0b947f8d5",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.144
+  ],
+  [
+   "greatest",
+   0.219,
+   0.669
+  ],
+  [
+   "length",
+   0.719,
+   1.144
+  ],
+  [
+   "or",
+   1.244,
+   1.294
+  ],
+  [
+   "breadth",
+   1.444,
+   1.969
+  ],
+  [
+   "of",
+   2.119,
+   2.169
+  ],
+  [
+   "a",
+   2.169,
+   2.319
+  ],
+  [
+   "full-grown",
+   2.319,
+   2.994
+  ],
+  [
+   "inhabitant",
+   3.044,
+   3.594
+  ],
+  [
+   "of",
+   3.619,
+   3.694
+  ],
+  [
+   "Flatland",
+   3.769,
+   4.644
+  ],
+  [
+   "may",
+   4.744,
+   4.844
+  ],
+  [
+   "be",
+   4.869,
+   4.944
+  ],
+  [
+   "estimated",
+   5.119,
+   6.044
+  ],
+  [
+   "at",
+   6.169,
+   6.244
+  ],
+  [
+   "about",
+   6.269,
+   6.569
+  ],
+  [
+   "eleven",
+   6.644,
+   7.244
+  ],
+  [
+   "of",
+   7.344,
+   7.419
+  ],
+  [
+   "your",
+   7.469,
+   7.569
+  ],
+  [
+   "inches.",
+   7.744,
+   8.405333333333333
+  ]
+ ]
+}

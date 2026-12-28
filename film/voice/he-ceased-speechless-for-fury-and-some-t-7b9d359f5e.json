@@ -1,0 +1,109 @@
+{
+ "text": "He ceased, speechless for fury; and some time elapsed before I could induce him to resume his narrative.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1730e5e5b638a4e8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "He",
+   0.069,
+   0.194
+  ],
+  [
+   "ceased,",
+   0.269,
+   0.769
+  ],
+  [
+   "speechless",
+   0.919,
+   1.444
+  ],
+  [
+   "for",
+   1.494,
+   1.569
+  ],
+  [
+   "fury;",
+   1.669,
+   2.444
+  ],
+  [
+   "and",
+   2.569,
+   2.644
+  ],
+  [
+   "some",
+   2.719,
+   2.919
+  ],
+  [
+   "time",
+   2.969,
+   3.294
+  ],
+  [
+   "elapsed",
+   3.344,
+   3.844
+  ],
+  [
+   "before",
+   3.894,
+   4.194
+  ],
+  [
+   "I",
+   4.244,
+   4.344
+  ],
+  [
+   "could",
+   4.394,
+   4.519
+  ],
+  [
+   "induce",
+   4.569,
+   4.944
+  ],
+  [
+   "him",
+   4.969,
+   5.369
+  ],
+  [
+   "to",
+   5.444,
+   5.519
+  ],
+  [
+   "resume",
+   5.569,
+   6.069
+  ],
+  [
+   "his",
+   6.119,
+   6.269
+  ],
+  [
+   "narrative.",
+   6.319,
+   7.018666666666666
+  ]
+ ]
+}

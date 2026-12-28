@@ -1,0 +1,114 @@
+{
+ "text": "Here Nature herself appeared to erect a barrier, and to plead against extending the innovation to these two classes.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "38e9f1d24233b1dd",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Here",
+   0.069,
+   0.269
+  ],
+  [
+   "Nature",
+   0.319,
+   0.694
+  ],
+  [
+   "herself",
+   0.744,
+   1.469
+  ],
+  [
+   "appeared",
+   1.569,
+   1.969
+  ],
+  [
+   "to",
+   2.019,
+   2.119
+  ],
+  [
+   "erect",
+   2.169,
+   2.494
+  ],
+  [
+   "a",
+   2.519,
+   2.544
+  ],
+  [
+   "barrier,",
+   2.594,
+   3.369
+  ],
+  [
+   "and",
+   3.494,
+   3.569
+  ],
+  [
+   "to",
+   3.619,
+   3.694
+  ],
+  [
+   "plead",
+   3.769,
+   4.394
+  ],
+  [
+   "against",
+   4.494,
+   4.844
+  ],
+  [
+   "extending",
+   4.894,
+   5.419
+  ],
+  [
+   "the",
+   5.444,
+   5.544
+  ],
+  [
+   "innovation",
+   5.594,
+   6.444
+  ],
+  [
+   "to",
+   6.519,
+   6.594
+  ],
+  [
+   "these",
+   6.644,
+   6.919
+  ],
+  [
+   "two",
+   6.994,
+   7.169
+  ],
+  [
+   "classes.",
+   7.219,
+   7.914666666666666
+  ]
+ ]
+}

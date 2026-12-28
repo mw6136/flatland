@@ -1,0 +1,44 @@
+{
+ "text": "But it is not so.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "aeeac026d9d50109",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.06533333333333333,
+   0.16533333333333333
+  ],
+  [
+   "it",
+   0.21533333333333332,
+   0.31533333333333335
+  ],
+  [
+   "is",
+   0.3903333333333333,
+   0.5153333333333333
+  ],
+  [
+   "not",
+   0.5903333333333334,
+   0.8153333333333334
+  ],
+  [
+   "so.",
+   0.9153333333333333,
+   1.5146666666666666
+  ]
+ ]
+}

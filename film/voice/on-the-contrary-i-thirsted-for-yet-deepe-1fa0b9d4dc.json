@@ -1,0 +1,104 @@
+{
+ "text": "On the contrary, I thirsted for yet deeper and fuller drafts than he was offering to me.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "df253a468282949b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "On",
+   0.094,
+   0.194
+  ],
+  [
+   "the",
+   0.194,
+   0.269
+  ],
+  [
+   "contrary,",
+   0.319,
+   1.069
+  ],
+  [
+   "I",
+   1.244,
+   1.344
+  ],
+  [
+   "thirsted",
+   1.444,
+   1.919
+  ],
+  [
+   "for",
+   1.969,
+   2.019
+  ],
+  [
+   "yet",
+   2.094,
+   2.294
+  ],
+  [
+   "deeper",
+   2.394,
+   2.794
+  ],
+  [
+   "and",
+   2.869,
+   2.969
+  ],
+  [
+   "fuller",
+   3.069,
+   3.269
+  ],
+  [
+   "drafts",
+   3.344,
+   4.119
+  ],
+  [
+   "than",
+   4.194,
+   4.294
+  ],
+  [
+   "he",
+   4.344,
+   4.394
+  ],
+  [
+   "was",
+   4.444,
+   4.569
+  ],
+  [
+   "offering",
+   4.694,
+   5.044
+  ],
+  [
+   "to",
+   5.094,
+   5.119
+  ],
+  [
+   "me.",
+   5.219,
+   5.419
+  ]
+ ]
+}

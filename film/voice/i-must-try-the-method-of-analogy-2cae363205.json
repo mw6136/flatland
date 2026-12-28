@@ -1,0 +1,54 @@
+{
+ "text": "I must try the method of Analogy.\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c6a9e1503a6d41cd",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.1946808510638298,
+   0.301063829787234
+  ],
+  [
+   "must",
+   0.3542553191489362,
+   0.5404255319148936
+  ],
+  [
+   "try",
+   0.6202127659574468,
+   0.9127659574468086
+  ],
+  [
+   "the",
+   0.9659574468085107,
+   1.045744680851064
+  ],
+  [
+   "method",
+   1.098936170212766,
+   1.471276595744681
+  ],
+  [
+   "of",
+   1.5244680851063832,
+   1.5776595744680852
+  ],
+  [
+   "Analogy.\u201d",
+   1.6042553191489364,
+   2.8276595744680852
+  ]
+ ]
+}

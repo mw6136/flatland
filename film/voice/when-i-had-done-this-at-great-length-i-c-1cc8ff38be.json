@@ -1,0 +1,104 @@
+{
+ "text": "When I had done this at great length, I cried triumphantly, \u201cDoes this at last convince you?\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "885ddd87f4564a31",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "When",
+   0.069,
+   0.169
+  ],
+  [
+   "I",
+   0.219,
+   0.294
+  ],
+  [
+   "had",
+   0.319,
+   0.394
+  ],
+  [
+   "done",
+   0.444,
+   0.644
+  ],
+  [
+   "this",
+   0.694,
+   0.894
+  ],
+  [
+   "at",
+   0.944,
+   1.019
+  ],
+  [
+   "great",
+   1.069,
+   1.344
+  ],
+  [
+   "length,",
+   1.394,
+   1.919
+  ],
+  [
+   "I",
+   2.069,
+   2.169
+  ],
+  [
+   "cried",
+   2.219,
+   2.519
+  ],
+  [
+   "triumphantly,",
+   2.569,
+   3.594
+  ],
+  [
+   "\u201cDoes",
+   3.769,
+   3.919
+  ],
+  [
+   "this",
+   3.969,
+   4.144
+  ],
+  [
+   "at",
+   4.194,
+   4.294
+  ],
+  [
+   "last",
+   4.344,
+   4.744
+  ],
+  [
+   "convince",
+   4.819,
+   5.344
+  ],
+  [
+   "you?\u201d",
+   5.419,
+   5.738666666666667
+  ]
+ ]
+}

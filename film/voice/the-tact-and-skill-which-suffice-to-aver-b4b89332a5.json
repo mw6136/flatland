@@ -1,0 +1,124 @@
+{
+ "text": "The tact and skill which suffice to avert a Woman\u2019s sting are unequal to the task of stopping a Woman\u2019s mouth;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8cd0133f71204479",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.144
+  ],
+  [
+   "tact",
+   0.219,
+   0.594
+  ],
+  [
+   "and",
+   0.644,
+   0.744
+  ],
+  [
+   "skill",
+   0.844,
+   1.294
+  ],
+  [
+   "which",
+   1.344,
+   1.519
+  ],
+  [
+   "suffice",
+   1.569,
+   1.994
+  ],
+  [
+   "to",
+   2.044,
+   2.144
+  ],
+  [
+   "avert",
+   2.194,
+   2.544
+  ],
+  [
+   "a",
+   2.594,
+   2.644
+  ],
+  [
+   "Woman\u2019s",
+   2.694,
+   2.994
+  ],
+  [
+   "sting",
+   3.069,
+   3.819
+  ],
+  [
+   "are",
+   3.944,
+   4.094
+  ],
+  [
+   "unequal",
+   4.194,
+   4.869
+  ],
+  [
+   "to",
+   4.944,
+   5.019
+  ],
+  [
+   "the",
+   5.069,
+   5.144
+  ],
+  [
+   "task",
+   5.219,
+   5.644
+  ],
+  [
+   "of",
+   5.694,
+   5.794
+  ],
+  [
+   "stopping",
+   5.869,
+   6.244
+  ],
+  [
+   "a",
+   6.294,
+   6.344
+  ],
+  [
+   "Woman\u2019s",
+   6.394,
+   6.769
+  ],
+  [
+   "mouth;",
+   6.844,
+   7.317333333333333
+  ]
+ ]
+}

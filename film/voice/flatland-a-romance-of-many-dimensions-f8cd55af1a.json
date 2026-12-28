@@ -1,0 +1,49 @@
+{
+ "text": "FLATLAND A Romance of Many Dimensions",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8826222bdf198ebd",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "FLATLAND",
+   0.11166666666666666,
+   0.7116666666666667
+  ],
+  [
+   "A",
+   0.8116666666666666,
+   0.8616666666666667
+  ],
+  [
+   "Romance",
+   0.9366666666666666,
+   1.8366666666666667
+  ],
+  [
+   "of",
+   1.9366666666666668,
+   2.0366666666666666
+  ],
+  [
+   "Many",
+   2.111666666666667,
+   2.4116666666666666
+  ],
+  [
+   "Dimensions",
+   2.4616666666666664,
+   3.4346666666666668
+  ]
+ ]
+}

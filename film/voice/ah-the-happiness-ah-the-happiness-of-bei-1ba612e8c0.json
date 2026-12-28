@@ -1,0 +1,59 @@
+{
+ "text": "Ah, the happiness, ah, the happiness of Being!\u201d",
+ "voice": "KokoroVoice(name='af_nicole', speed=0.92, pitch=1.08, reverb=0.45, reverb_seconds=3.0, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7c0fb00d565dc413",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Ah,",
+   0.12993827160493826,
+   0.43086419753086413
+  ],
+  [
+   "the",
+   0.5003086419753086,
+   0.569753086419753
+  ],
+  [
+   "happiness,",
+   0.6160493827160494,
+   1.958641975308642
+  ],
+  [
+   "ah,",
+   2.2132716049382717,
+   2.6993827160493824
+  ],
+  [
+   "the",
+   2.8151234567901233,
+   2.884567901234568
+  ],
+  [
+   "happiness",
+   2.954012345679012,
+   3.4632716049382717
+  ],
+  [
+   "of",
+   3.5095679012345675,
+   3.6021604938271605
+  ],
+  [
+   "Being!\u201d",
+   3.6484567901234564,
+   4.207407407407406
+  ]
+ ]
+}

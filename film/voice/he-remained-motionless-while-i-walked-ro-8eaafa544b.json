@@ -1,0 +1,104 @@
+{
+ "text": "He remained motionless while I walked round him, beginning from his eye and returning to it again.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "dfcbde402c126bcc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "He",
+   0.069,
+   0.169
+  ],
+  [
+   "remained",
+   0.219,
+   0.669
+  ],
+  [
+   "motionless",
+   0.744,
+   1.444
+  ],
+  [
+   "while",
+   1.494,
+   1.619
+  ],
+  [
+   "I",
+   1.669,
+   1.769
+  ],
+  [
+   "walked",
+   1.844,
+   2.094
+  ],
+  [
+   "round",
+   2.144,
+   2.419
+  ],
+  [
+   "him,",
+   2.444,
+   2.919
+  ],
+  [
+   "beginning",
+   3.044,
+   3.519
+  ],
+  [
+   "from",
+   3.569,
+   3.694
+  ],
+  [
+   "his",
+   3.719,
+   3.844
+  ],
+  [
+   "eye",
+   3.919,
+   4.519
+  ],
+  [
+   "and",
+   4.619,
+   4.694
+  ],
+  [
+   "returning",
+   4.744,
+   5.244
+  ],
+  [
+   "to",
+   5.319,
+   5.419
+  ],
+  [
+   "it",
+   5.469,
+   5.544
+  ],
+  [
+   "again.",
+   5.594,
+   6.144
+  ]
+ ]
+}

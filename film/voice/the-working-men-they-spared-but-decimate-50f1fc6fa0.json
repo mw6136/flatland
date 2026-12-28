@@ -1,0 +1,54 @@
+{
+ "text": "The Working Men they spared but decimated.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "11e75b2078840eda",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.06533333333333333,
+   0.14033333333333334
+  ],
+  [
+   "Working",
+   0.19033333333333333,
+   0.5903333333333334
+  ],
+  [
+   "Men",
+   0.6403333333333333,
+   0.9153333333333333
+  ],
+  [
+   "they",
+   0.9653333333333334,
+   1.1153333333333333
+  ],
+  [
+   "spared",
+   1.2153333333333334,
+   1.9153333333333333
+  ],
+  [
+   "but",
+   2.0153333333333334,
+   2.1403333333333334
+  ],
+  [
+   "decimated.",
+   2.215333333333333,
+   3.136
+  ]
+ ]
+}

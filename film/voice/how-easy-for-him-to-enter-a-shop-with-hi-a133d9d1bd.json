@@ -1,0 +1,139 @@
+{
+ "text": "How easy for him to enter a shop with his polygonal front foremost, and to order goods to any extent from a confiding tradesman!",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "5247501174255aba",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "How",
+   0.069,
+   0.294
+  ],
+  [
+   "easy",
+   0.369,
+   0.694
+  ],
+  [
+   "for",
+   0.744,
+   0.819
+  ],
+  [
+   "him",
+   0.869,
+   1.069
+  ],
+  [
+   "to",
+   1.119,
+   1.194
+  ],
+  [
+   "enter",
+   1.269,
+   1.519
+  ],
+  [
+   "a",
+   1.569,
+   1.619
+  ],
+  [
+   "shop",
+   1.719,
+   2.219
+  ],
+  [
+   "with",
+   2.269,
+   2.394
+  ],
+  [
+   "his",
+   2.419,
+   2.544
+  ],
+  [
+   "polygonal",
+   2.619,
+   3.144
+  ],
+  [
+   "front",
+   3.219,
+   3.494
+  ],
+  [
+   "foremost,",
+   3.594,
+   4.544
+  ],
+  [
+   "and",
+   4.669,
+   4.744
+  ],
+  [
+   "to",
+   4.794,
+   4.869
+  ],
+  [
+   "order",
+   4.944,
+   5.169
+  ],
+  [
+   "goods",
+   5.244,
+   5.744
+  ],
+  [
+   "to",
+   5.819,
+   5.919
+  ],
+  [
+   "any",
+   5.969,
+   6.194
+  ],
+  [
+   "extent",
+   6.269,
+   6.944
+  ],
+  [
+   "from",
+   7.019,
+   7.144
+  ],
+  [
+   "a",
+   7.169,
+   7.194
+  ],
+  [
+   "confiding",
+   7.244,
+   7.894
+  ],
+  [
+   "tradesman!",
+   7.969,
+   8.682666666666666
+  ]
+ ]
+}

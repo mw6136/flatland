@@ -1,0 +1,94 @@
+{
+ "text": "Take for example an equilateral Triangle\u2014who represents with us a Tradesman of the respectable class.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "51ad329facc76549",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Take",
+   0.069,
+   0.319
+  ],
+  [
+   "for",
+   0.369,
+   0.469
+  ],
+  [
+   "example",
+   0.519,
+   1.244
+  ],
+  [
+   "an",
+   1.344,
+   1.444
+  ],
+  [
+   "equilateral",
+   1.519,
+   2.219
+  ],
+  [
+   "Triangle\u2014who",
+   2.294,
+   3.169
+  ],
+  [
+   "represents",
+   3.294,
+   3.394
+  ],
+  [
+   "with",
+   3.444,
+   4.044
+  ],
+  [
+   "us",
+   4.094,
+   4.219
+  ],
+  [
+   "a",
+   4.244,
+   4.669
+  ],
+  [
+   "Tradesman",
+   4.769,
+   4.819
+  ],
+  [
+   "of",
+   4.894,
+   5.694
+  ],
+  [
+   "the",
+   5.794,
+   5.944
+  ],
+  [
+   "respectable",
+   5.994,
+   6.669
+  ],
+  [
+   "class.",
+   6.744,
+   7.317333333333333
+  ]
+ ]
+}

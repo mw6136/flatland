@@ -1,0 +1,114 @@
+{
+ "text": "This made me more melancholy than before, and determined me to take some step; yet what, I knew not.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f14392b9d49aacda",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "This",
+   0.069,
+   0.219
+  ],
+  [
+   "made",
+   0.269,
+   0.469
+  ],
+  [
+   "me",
+   0.494,
+   0.594
+  ],
+  [
+   "more",
+   0.644,
+   0.819
+  ],
+  [
+   "melancholy",
+   0.869,
+   1.494
+  ],
+  [
+   "than",
+   1.544,
+   1.669
+  ],
+  [
+   "before,",
+   1.719,
+   2.469
+  ],
+  [
+   "and",
+   2.594,
+   2.669
+  ],
+  [
+   "determined",
+   2.694,
+   3.219
+  ],
+  [
+   "me",
+   3.244,
+   3.344
+  ],
+  [
+   "to",
+   3.394,
+   3.469
+  ],
+  [
+   "take",
+   3.519,
+   3.769
+  ],
+  [
+   "some",
+   3.819,
+   3.969
+  ],
+  [
+   "step;",
+   4.069,
+   4.794
+  ],
+  [
+   "yet",
+   4.919,
+   5.094
+  ],
+  [
+   "what,",
+   5.144,
+   5.619
+  ],
+  [
+   "I",
+   5.794,
+   5.894
+  ],
+  [
+   "knew",
+   5.944,
+   6.094
+  ],
+  [
+   "not.",
+   6.144,
+   6.613333333333333
+  ]
+ ]
+}

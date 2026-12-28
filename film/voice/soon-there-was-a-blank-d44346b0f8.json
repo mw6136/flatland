@@ -1,0 +1,44 @@
+{
+ "text": "Soon there was a blank.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7809937a89d328cc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Soon",
+   0.13666666666666666,
+   0.681111111111111
+  ],
+  [
+   "there",
+   0.681111111111111,
+   0.9241666666666667
+  ],
+  [
+   "was",
+   0.9241666666666667,
+   1.1366666666666667
+  ],
+  [
+   "a",
+   1.1366666666666667,
+   1.238777777777778
+  ],
+  [
+   "blank.",
+   1.238777777777778,
+   1.7493333333333334
+  ]
+ ]
+}

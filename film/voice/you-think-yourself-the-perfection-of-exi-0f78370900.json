@@ -1,0 +1,104 @@
+{
+ "text": "You think yourself the perfection of existence, while you are in reality the most imperfect and imbecile.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "553f719fe39d05a8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "You",
+   0.069,
+   0.144
+  ],
+  [
+   "think",
+   0.194,
+   0.344
+  ],
+  [
+   "yourself",
+   0.394,
+   0.919
+  ],
+  [
+   "the",
+   0.969,
+   1.019
+  ],
+  [
+   "perfection",
+   1.069,
+   1.619
+  ],
+  [
+   "of",
+   1.669,
+   1.744
+  ],
+  [
+   "existence,",
+   1.794,
+   2.794
+  ],
+  [
+   "while",
+   2.919,
+   3.069
+  ],
+  [
+   "you",
+   3.144,
+   3.294
+  ],
+  [
+   "are",
+   3.369,
+   3.519
+  ],
+  [
+   "in",
+   3.594,
+   3.694
+  ],
+  [
+   "reality",
+   3.744,
+   4.619
+  ],
+  [
+   "the",
+   4.719,
+   4.794
+  ],
+  [
+   "most",
+   4.844,
+   5.119
+  ],
+  [
+   "imperfect",
+   5.194,
+   5.994
+  ],
+  [
+   "and",
+   6.069,
+   6.194
+  ],
+  [
+   "imbecile.",
+   6.269,
+   7.018666666666666
+  ]
+ ]
+}

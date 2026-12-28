@@ -1,0 +1,49 @@
+{
+ "text": "I mean nothing of the kind.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "598e360e84d36512",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.1946808510638298,
+   0.25483789260385004
+  ],
+  [
+   "mean",
+   0.25483789260385004,
+   0.5290273556231004
+  ],
+  [
+   "nothing",
+   0.5290273556231004,
+   1.0229483282674772
+  ],
+  [
+   "of",
+   1.0229483282674772,
+   1.1432624113475178
+  ],
+  [
+   "the",
+   1.1432624113475178,
+   1.5404255319148938
+  ],
+  [
+   "kind.",
+   1.5404255319148938,
+   2.3489361702127662
+  ]
+ ]
+}

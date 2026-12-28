@@ -1,0 +1,99 @@
+{
+ "text": "But I must not allow questions of School Board politics to divert me from my subject.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "bab5d9e507c522af",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "I",
+   0.194,
+   0.294
+  ],
+  [
+   "must",
+   0.344,
+   0.594
+  ],
+  [
+   "not",
+   0.644,
+   0.794
+  ],
+  [
+   "allow",
+   0.844,
+   1.194
+  ],
+  [
+   "questions",
+   1.269,
+   1.794
+  ],
+  [
+   "of",
+   1.844,
+   1.919
+  ],
+  [
+   "School",
+   1.994,
+   2.344
+  ],
+  [
+   "Board",
+   2.419,
+   2.694
+  ],
+  [
+   "politics",
+   2.744,
+   3.669
+  ],
+  [
+   "to",
+   3.769,
+   3.844
+  ],
+  [
+   "divert",
+   3.894,
+   4.319
+  ],
+  [
+   "me",
+   4.369,
+   4.544
+  ],
+  [
+   "from",
+   4.594,
+   4.719
+  ],
+  [
+   "my",
+   4.769,
+   4.969
+  ],
+  [
+   "subject.",
+   5.044,
+   5.674666666666667
+  ]
+ ]
+}

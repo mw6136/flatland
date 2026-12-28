@@ -1,0 +1,179 @@
+{
+ "text": "Or if it indeed be so, that this other Space is really Thoughtland, then take me to that blessed Region where I in Thought shall see the insides of all solid things.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "2dd792a480e1c115",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Or",
+   0.094,
+   0.169
+  ],
+  [
+   "if",
+   0.319,
+   0.419
+  ],
+  [
+   "it",
+   0.469,
+   0.544
+  ],
+  [
+   "indeed",
+   0.594,
+   0.994
+  ],
+  [
+   "be",
+   1.044,
+   1.144
+  ],
+  [
+   "so,",
+   1.294,
+   1.919
+  ],
+  [
+   "that",
+   2.044,
+   2.144
+  ],
+  [
+   "this",
+   2.194,
+   2.344
+  ],
+  [
+   "other",
+   2.444,
+   2.594
+  ],
+  [
+   "Space",
+   2.669,
+   3.119
+  ],
+  [
+   "is",
+   3.194,
+   3.294
+  ],
+  [
+   "really",
+   3.394,
+   3.719
+  ],
+  [
+   "Thoughtland,",
+   3.819,
+   4.744
+  ],
+  [
+   "then",
+   4.869,
+   5.044
+  ],
+  [
+   "take",
+   5.119,
+   5.369
+  ],
+  [
+   "me",
+   5.394,
+   5.469
+  ],
+  [
+   "to",
+   5.544,
+   5.569
+  ],
+  [
+   "that",
+   5.669,
+   5.844
+  ],
+  [
+   "blessed",
+   5.919,
+   6.194
+  ],
+  [
+   "Region",
+   6.344,
+   7.019
+  ],
+  [
+   "where",
+   7.094,
+   7.244
+  ],
+  [
+   "I",
+   7.369,
+   7.494
+  ],
+  [
+   "in",
+   7.544,
+   7.644
+  ],
+  [
+   "Thought",
+   7.744,
+   8.344
+  ],
+  [
+   "shall",
+   8.444,
+   8.594
+  ],
+  [
+   "see",
+   8.669,
+   8.794
+  ],
+  [
+   "the",
+   8.844,
+   8.894
+  ],
+  [
+   "insides",
+   9.019,
+   9.869
+  ],
+  [
+   "of",
+   9.944,
+   10.044
+  ],
+  [
+   "all",
+   10.194,
+   10.369
+  ],
+  [
+   "solid",
+   10.469,
+   10.794
+  ],
+  [
+   "things.",
+   10.869,
+   11.456
+  ]
+ ]
+}

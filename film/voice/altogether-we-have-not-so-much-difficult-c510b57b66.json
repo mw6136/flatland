@@ -1,0 +1,94 @@
+{
+ "text": "Altogether, we have not so much difficulty as might be expected in determining our bearings.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "37bb900e46f65bbc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Altogether,",
+   0.119,
+   0.919
+  ],
+  [
+   "we",
+   1.044,
+   1.094
+  ],
+  [
+   "have",
+   1.144,
+   1.269
+  ],
+  [
+   "not",
+   1.269,
+   1.469
+  ],
+  [
+   "so",
+   1.569,
+   1.769
+  ],
+  [
+   "much",
+   1.819,
+   2.044
+  ],
+  [
+   "difficulty",
+   2.094,
+   3.044
+  ],
+  [
+   "as",
+   3.169,
+   3.269
+  ],
+  [
+   "might",
+   3.319,
+   3.519
+  ],
+  [
+   "be",
+   3.569,
+   3.619
+  ],
+  [
+   "expected",
+   3.694,
+   4.494
+  ],
+  [
+   "in",
+   4.569,
+   4.669
+  ],
+  [
+   "determining",
+   4.719,
+   5.369
+  ],
+  [
+   "our",
+   5.444,
+   5.519
+  ],
+  [
+   "bearings.",
+   5.569,
+   6.272
+  ]
+ ]
+}

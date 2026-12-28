@@ -1,0 +1,134 @@
+{
+ "text": "Thus, in the most brutal and formidable of the soldier class creatures almost on a level with women in their lack of intelligence\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8c617b72696e79cd",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Thus,",
+   0.094,
+   0.544
+  ],
+  [
+   "in",
+   0.664,
+   0.764
+  ],
+  [
+   "the",
+   0.764,
+   0.8140000000000001
+  ],
+  [
+   "most",
+   0.864,
+   1.139
+  ],
+  [
+   "brutal",
+   1.214,
+   1.614
+  ],
+  [
+   "and",
+   1.689,
+   1.789
+  ],
+  [
+   "formidable",
+   1.864,
+   2.489
+  ],
+  [
+   "of",
+   2.539,
+   2.6390000000000002
+  ],
+  [
+   "the",
+   2.6390000000000002,
+   2.714
+  ],
+  [
+   "soldier",
+   2.789,
+   3.189
+  ],
+  [
+   "class",
+   3.239,
+   3.489
+  ],
+  [
+   "creatures",
+   3.539,
+   4.414
+  ],
+  [
+   "almost",
+   4.563999999999999,
+   4.9639999999999995
+  ],
+  [
+   "on",
+   5.063999999999999,
+   5.138999999999999
+  ],
+  [
+   "a",
+   5.138999999999999,
+   5.289
+  ],
+  [
+   "level",
+   5.289,
+   5.563999999999999
+  ],
+  [
+   "with",
+   5.614,
+   5.763999999999999
+  ],
+  [
+   "women",
+   5.8389999999999995,
+   6.489
+  ],
+  [
+   "in",
+   6.614,
+   6.688999999999999
+  ],
+  [
+   "their",
+   6.739,
+   6.888999999999999
+  ],
+  [
+   "lack",
+   6.938999999999999,
+   7.289
+  ],
+  [
+   "of",
+   7.364,
+   7.438999999999999
+  ],
+  [
+   "intelligence\u2014",
+   7.489,
+   8.404
+  ]
+ ]
+}

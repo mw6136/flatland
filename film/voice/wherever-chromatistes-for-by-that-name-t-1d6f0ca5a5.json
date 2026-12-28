@@ -1,0 +1,144 @@
+{
+ "text": "Wherever Chromatistes,\u2014for by that name the most trustworthy authorities concur in calling him,\u2014turned his variegated frame, there he at once excited attention, and attracted respect.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "20d4bf66d0bfa618",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Wherever",
+   0.069,
+   0.494
+  ],
+  [
+   "Chromatistes,\u2014for",
+   0.569,
+   1.994
+  ],
+  [
+   "by",
+   2.069,
+   2.269
+  ],
+  [
+   "that",
+   2.319,
+   2.494
+  ],
+  [
+   "name",
+   2.544,
+   2.919
+  ],
+  [
+   "the",
+   2.969,
+   3.019
+  ],
+  [
+   "most",
+   3.069,
+   3.344
+  ],
+  [
+   "trustworthy",
+   3.419,
+   3.969
+  ],
+  [
+   "authorities",
+   4.019,
+   4.594
+  ],
+  [
+   "concur",
+   4.644,
+   5.019
+  ],
+  [
+   "in",
+   5.169,
+   5.269
+  ],
+  [
+   "calling",
+   5.344,
+   5.694
+  ],
+  [
+   "him,\u2014turned",
+   5.744,
+   6.669
+  ],
+  [
+   "his",
+   6.719,
+   6.894
+  ],
+  [
+   "variegated",
+   6.969,
+   7.694
+  ],
+  [
+   "frame,",
+   7.769,
+   8.544
+  ],
+  [
+   "there",
+   8.669,
+   8.794
+  ],
+  [
+   "he",
+   8.844,
+   8.894
+  ],
+  [
+   "at",
+   9.019,
+   9.094
+  ],
+  [
+   "once",
+   9.094,
+   9.419
+  ],
+  [
+   "excited",
+   9.494,
+   9.969
+  ],
+  [
+   "attention,",
+   10.019,
+   10.869
+  ],
+  [
+   "and",
+   10.994,
+   11.069
+  ],
+  [
+   "attracted",
+   11.119,
+   11.694
+  ],
+  [
+   "respect.",
+   11.744,
+   12.437333333333333
+  ]
+ ]
+}

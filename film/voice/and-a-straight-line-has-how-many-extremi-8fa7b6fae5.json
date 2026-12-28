@@ -1,0 +1,59 @@
+{
+ "text": "And a straight Line has how many extremities?",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "0bee3e14504f3457",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "And",
+   0.16808510638297874,
+   0.24787234042553194
+  ],
+  [
+   "a",
+   0.274468085106383,
+   0.301063829787234
+  ],
+  [
+   "straight",
+   0.3542553191489362,
+   0.7000000000000001
+  ],
+  [
+   "Line",
+   0.7531914893617021,
+   1.152127659574468
+  ],
+  [
+   "has",
+   1.2053191489361703,
+   1.3648936170212767
+  ],
+  [
+   "how",
+   1.4180851063829787,
+   1.5510638297872341
+  ],
+  [
+   "many",
+   1.5776595744680852,
+   1.7638297872340425
+  ],
+  [
+   "extremities?",
+   1.8170212765957447,
+   3.3063829787234047
+  ]
+ ]
+}

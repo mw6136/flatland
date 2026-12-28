@@ -1,0 +1,99 @@
+{
+ "text": "The second object aimed at by the Bill was the gradual demoralization of the Circles themselves.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "518971f1f857fe77",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.2765520833333333
+  ],
+  [
+   "second",
+   0.2765520833333333,
+   0.6861875
+  ],
+  [
+   "object",
+   0.6861875,
+   1.2285982142857141
+  ],
+  [
+   "aimed",
+   1.2285982142857141,
+   1.694
+  ],
+  [
+   "at",
+   1.694,
+   1.840875
+  ],
+  [
+   "by",
+   1.840875,
+   1.994
+  ],
+  [
+   "the",
+   1.994,
+   2.2174375000000004
+  ],
+  [
+   "Bill",
+   2.2174375000000004,
+   3.0230625000000004
+  ],
+  [
+   "was",
+   3.0230625000000004,
+   3.205875
+  ],
+  [
+   "the",
+   3.205875,
+   3.3977109375000003
+  ],
+  [
+   "gradual",
+   3.3977109375000003,
+   3.91040625
+  ],
+  [
+   "demoralization",
+   3.91040625,
+   5.08275
+  ],
+  [
+   "of",
+   5.08275,
+   5.2515
+  ],
+  [
+   "the",
+   5.2515,
+   5.44790625
+  ],
+  [
+   "Circles",
+   5.44790625,
+   5.954416666666667
+  ],
+  [
+   "themselves.",
+   5.954416666666667,
+   6.933333333333334
+  ]
+ ]
+}

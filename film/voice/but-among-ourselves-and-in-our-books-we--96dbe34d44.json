@@ -1,0 +1,114 @@
+{
+ "text": "but among ourselves, and in our books, we have an entirely different vocabulary and I may almost say, idiom.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "cb7bf3a814d9b242",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "but",
+   0.044,
+   0.144
+  ],
+  [
+   "among",
+   0.169,
+   0.394
+  ],
+  [
+   "ourselves,",
+   0.469,
+   1.469
+  ],
+  [
+   "and",
+   1.594,
+   1.669
+  ],
+  [
+   "in",
+   1.694,
+   1.769
+  ],
+  [
+   "our",
+   1.794,
+   1.919
+  ],
+  [
+   "books,",
+   1.994,
+   2.594
+  ],
+  [
+   "we",
+   2.719,
+   2.794
+  ],
+  [
+   "have",
+   2.844,
+   2.969
+  ],
+  [
+   "an",
+   2.994,
+   3.044
+  ],
+  [
+   "entirely",
+   3.094,
+   3.669
+  ],
+  [
+   "different",
+   3.744,
+   4.019
+  ],
+  [
+   "vocabulary",
+   4.069,
+   5.144
+  ],
+  [
+   "and",
+   5.244,
+   5.319
+  ],
+  [
+   "I",
+   5.369,
+   5.444
+  ],
+  [
+   "may",
+   5.494,
+   5.594
+  ],
+  [
+   "almost",
+   5.644,
+   5.994
+  ],
+  [
+   "say,",
+   6.094,
+   6.494
+  ],
+  [
+   "idiom.",
+   6.619,
+   7.168
+  ]
+ ]
+}

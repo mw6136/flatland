@@ -1,0 +1,74 @@
+{
+ "text": "Obviously you will see a straight line, half red, half green.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "613a00308250e552",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Obviously",
+   0.069,
+   0.694
+  ],
+  [
+   "you",
+   0.769,
+   0.844
+  ],
+  [
+   "will",
+   0.869,
+   0.969
+  ],
+  [
+   "see",
+   1.044,
+   1.194
+  ],
+  [
+   "a",
+   1.219,
+   1.269
+  ],
+  [
+   "straight",
+   1.319,
+   1.644
+  ],
+  [
+   "line,",
+   1.694,
+   2.269
+  ],
+  [
+   "half",
+   2.419,
+   2.719
+  ],
+  [
+   "red,",
+   2.794,
+   3.119
+  ],
+  [
+   "half",
+   3.2689999999999997,
+   3.544
+  ],
+  [
+   "green.",
+   3.594,
+   4.1033333333333335
+  ]
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "text": "Even to Women and Soldiers should the Gospel of Three Dimensions be proclaimed.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "cb5b208c6ce10c11",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Even",
+   0.069,
+   0.344
+  ],
+  [
+   "to",
+   0.394,
+   0.469
+  ],
+  [
+   "Women",
+   0.519,
+   0.919
+  ],
+  [
+   "and",
+   0.994,
+   1.094
+  ],
+  [
+   "Soldiers",
+   1.169,
+   2.069
+  ],
+  [
+   "should",
+   2.169,
+   2.269
+  ],
+  [
+   "the",
+   2.319,
+   2.394
+  ],
+  [
+   "Gospel",
+   2.469,
+   2.944
+  ],
+  [
+   "of",
+   2.994,
+   3.094
+  ],
+  [
+   "Three",
+   3.169,
+   3.394
+  ],
+  [
+   "Dimensions",
+   3.444,
+   4.294
+  ],
+  [
+   "be",
+   4.369,
+   4.469
+  ],
+  [
+   "proclaimed.",
+   4.519,
+   5.269333333333333
+  ]
+ ]
+}

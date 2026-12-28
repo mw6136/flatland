@@ -1,0 +1,129 @@
+{
+ "text": "\u201cOnce a Woman, always a Woman\u201d is a Decree of Nature; and the very Laws of Evolution seem suspended in her disfavor.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9dcbcdf9a2d96d36",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cOnce",
+   0.069,
+   0.319
+  ],
+  [
+   "a",
+   0.369,
+   0.419
+  ],
+  [
+   "Woman,",
+   0.469,
+   0.919
+  ],
+  [
+   "always",
+   1.044,
+   1.419
+  ],
+  [
+   "a",
+   1.469,
+   1.519
+  ],
+  [
+   "Woman\u201d",
+   1.594,
+   2.169
+  ],
+  [
+   "is",
+   2.344,
+   2.444
+  ],
+  [
+   "a",
+   2.494,
+   2.519
+  ],
+  [
+   "Decree",
+   2.569,
+   2.969
+  ],
+  [
+   "of",
+   3.019,
+   3.119
+  ],
+  [
+   "Nature;",
+   3.169,
+   4.044
+  ],
+  [
+   "and",
+   4.194,
+   4.269
+  ],
+  [
+   "the",
+   4.294,
+   4.344
+  ],
+  [
+   "very",
+   4.419,
+   4.694
+  ],
+  [
+   "Laws",
+   4.769,
+   5.119
+  ],
+  [
+   "of",
+   5.169,
+   5.219
+  ],
+  [
+   "Evolution",
+   5.269,
+   5.869
+  ],
+  [
+   "seem",
+   5.969,
+   6.194
+  ],
+  [
+   "suspended",
+   6.244,
+   7.169
+  ],
+  [
+   "in",
+   7.269,
+   7.369
+  ],
+  [
+   "her",
+   7.419,
+   7.544
+  ],
+  [
+   "disfavor.",
+   7.594,
+   8.384
+  ]
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "text": "2. No Female shall walk in any public place without continually keeping up her Peace-cry, under penalty of death.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3b2f1d2e52f22902",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "2.",
+   0.094,
+   0.519
+  ],
+  [
+   "No",
+   0.854,
+   1.029
+  ],
+  [
+   "Female",
+   1.104,
+   1.554
+  ],
+  [
+   "shall",
+   1.629,
+   1.779
+  ],
+  [
+   "walk",
+   1.8539999999999999,
+   2.129
+  ],
+  [
+   "in",
+   2.1790000000000003,
+   2.254
+  ],
+  [
+   "any",
+   2.304,
+   2.454
+  ],
+  [
+   "public",
+   2.529,
+   2.879
+  ],
+  [
+   "place",
+   2.929,
+   3.554
+  ],
+  [
+   "without",
+   3.654,
+   4.004
+  ],
+  [
+   "continually",
+   4.054,
+   4.729
+  ],
+  [
+   "keeping",
+   4.804,
+   5.104
+  ],
+  [
+   "up",
+   5.129,
+   5.254
+  ],
+  [
+   "her",
+   5.279,
+   5.379
+  ],
+  [
+   "Peace-cry,",
+   5.454,
+   6.379
+  ],
+  [
+   "under",
+   6.529,
+   6.754
+  ],
+  [
+   "penalty",
+   6.829,
+   7.354
+  ],
+  [
+   "of",
+   7.404,
+   7.504
+  ],
+  [
+   "death.",
+   7.579,
+   8.039333333333333
+  ]
+ ]
+}

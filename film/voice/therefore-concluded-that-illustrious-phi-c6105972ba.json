@@ -1,0 +1,139 @@
+{
+ "text": "Therefore, concluded that illustrious Philosopher, neither good conduct nor bad conduct is a fit subject, in any sober estimation, for either praise or blame.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4d9ae0facd6d82da",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Therefore,",
+   0.094,
+   0.619
+  ],
+  [
+   "concluded",
+   0.8039999999999999,
+   1.354
+  ],
+  [
+   "that",
+   1.4040000000000001,
+   1.554
+  ],
+  [
+   "illustrious",
+   1.604,
+   2.179
+  ],
+  [
+   "Philosopher,",
+   2.229,
+   3.154
+  ],
+  [
+   "neither",
+   3.3289999999999997,
+   3.654
+  ],
+  [
+   "good",
+   3.7039999999999997,
+   3.879
+  ],
+  [
+   "conduct",
+   3.9539999999999997,
+   4.454000000000001
+  ],
+  [
+   "nor",
+   4.554,
+   4.729
+  ],
+  [
+   "bad",
+   4.804,
+   5.054
+  ],
+  [
+   "conduct",
+   5.104,
+   5.854
+  ],
+  [
+   "is",
+   5.954000000000001,
+   6.029
+  ],
+  [
+   "a",
+   6.079000000000001,
+   6.1290000000000004
+  ],
+  [
+   "fit",
+   6.229,
+   6.429
+  ],
+  [
+   "subject,",
+   6.5040000000000004,
+   7.3790000000000004
+  ],
+  [
+   "in",
+   7.5040000000000004,
+   7.579000000000001
+  ],
+  [
+   "any",
+   7.6290000000000004,
+   7.854
+  ],
+  [
+   "sober",
+   7.954000000000001,
+   8.328999999999999
+  ],
+  [
+   "estimation,",
+   8.379,
+   9.354
+  ],
+  [
+   "for",
+   9.479,
+   9.604
+  ],
+  [
+   "either",
+   9.679,
+   9.953999999999999
+  ],
+  [
+   "praise",
+   10.029,
+   10.629
+  ],
+  [
+   "or",
+   10.729,
+   10.828999999999999
+  ],
+  [
+   "blame.",
+   10.904,
+   11.480666666666666
+  ]
+ ]
+}

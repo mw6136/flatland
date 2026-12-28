@@ -1,0 +1,493 @@
+{
+ "output": "build/Flatland.mp4",
+ "subtitles": "build/Flatland.srt",
+ "frames": 417452,
+ "fps": 30,
+ "seconds": 13915.066666666668,
+ "parts": [
+  {
+   "stem": "s00-S00",
+   "section": "s00_front",
+   "start": 0.0,
+   "frames": 4631,
+   "captions": 36
+  },
+  {
+   "stem": "s01-S01",
+   "section": "s01",
+   "start": 154.36666666666667,
+   "frames": 8667,
+   "captions": 116
+  },
+  {
+   "stem": "s02-S02",
+   "section": "s02",
+   "start": 443.26666666666665,
+   "frames": 10347,
+   "captions": 132
+  },
+  {
+   "stem": "s03-S03A",
+   "section": "s03",
+   "start": 788.1666666666666,
+   "frames": 8685,
+   "captions": 107
+  },
+  {
+   "stem": "s03-S03B",
+   "section": "s03",
+   "start": 1077.6666666666667,
+   "frames": 8055,
+   "captions": 99
+  },
+  {
+   "stem": "s04-S04A",
+   "section": "s04",
+   "start": 1346.1666666666667,
+   "frames": 13385,
+   "captions": 170
+  },
+  {
+   "stem": "s04-S04B",
+   "section": "s04",
+   "start": 1792.3333333333333,
+   "frames": 11073,
+   "captions": 139
+  },
+  {
+   "stem": "s05-S05A",
+   "section": "s05",
+   "start": 2161.4333333333334,
+   "frames": 11697,
+   "captions": 150
+  },
+  {
+   "stem": "s05-S05B",
+   "section": "s05",
+   "start": 2551.3333333333335,
+   "frames": 11376,
+   "captions": 143
+  },
+  {
+   "stem": "s06-S06A",
+   "section": "s06",
+   "start": 2930.5333333333333,
+   "frames": 11001,
+   "captions": 135
+  },
+  {
+   "stem": "s06-S06B",
+   "section": "s06",
+   "start": 3297.233333333333,
+   "frames": 11842,
+   "captions": 147
+  },
+  {
+   "stem": "s07-S07A",
+   "section": "s07",
+   "start": 3691.9666666666667,
+   "frames": 7730,
+   "captions": 98
+  },
+  {
+   "stem": "s07-S07B",
+   "section": "s07",
+   "start": 3949.633333333333,
+   "frames": 8314,
+   "captions": 109
+  },
+  {
+   "stem": "s08-S08",
+   "section": "s08",
+   "start": 4226.766666666666,
+   "frames": 13404,
+   "captions": 167
+  },
+  {
+   "stem": "s09-S09A",
+   "section": "s09",
+   "start": 4673.566666666667,
+   "frames": 8003,
+   "captions": 101
+  },
+  {
+   "stem": "s09-S09B",
+   "section": "s09",
+   "start": 4940.333333333333,
+   "frames": 9051,
+   "captions": 113
+  },
+  {
+   "stem": "s10-S10A",
+   "section": "s10",
+   "start": 5242.033333333334,
+   "frames": 7906,
+   "captions": 99
+  },
+  {
+   "stem": "s10-S10B",
+   "section": "s10",
+   "start": 5505.566666666667,
+   "frames": 12155,
+   "captions": 152
+  },
+  {
+   "stem": "s11-S11",
+   "section": "s11",
+   "start": 5910.733333333334,
+   "frames": 12985,
+   "captions": 159
+  },
+  {
+   "stem": "s12-S12A",
+   "section": "s12",
+   "start": 6343.566666666667,
+   "frames": 10160,
+   "captions": 127
+  },
+  {
+   "stem": "s12-S12C",
+   "section": "s12",
+   "start": 6682.233333333334,
+   "frames": 12495,
+   "captions": 154
+  },
+  {
+   "stem": "s12b-S12B",
+   "section": "s12b_part2_title",
+   "start": 7098.733333333334,
+   "frames": 631,
+   "captions": 4
+  },
+  {
+   "stem": "s13-S13A",
+   "section": "s13",
+   "start": 7119.766666666666,
+   "frames": 9828,
+   "captions": 126
+  },
+  {
+   "stem": "s13-S13B",
+   "section": "s13",
+   "start": 7447.366666666667,
+   "frames": 10113,
+   "captions": 141
+  },
+  {
+   "stem": "s14-S14A",
+   "section": "s14",
+   "start": 7784.466666666666,
+   "frames": 11629,
+   "captions": 159
+  },
+  {
+   "stem": "s14-S14B",
+   "section": "s14",
+   "start": 8172.1,
+   "frames": 11236,
+   "captions": 156
+  },
+  {
+   "stem": "s15-S15A",
+   "section": "s15",
+   "start": 8546.633333333333,
+   "frames": 7565,
+   "captions": 94
+  },
+  {
+   "stem": "s15-S15B",
+   "section": "s15",
+   "start": 8798.8,
+   "frames": 8284,
+   "captions": 114
+  },
+  {
+   "stem": "s16-S16A",
+   "section": "s16",
+   "start": 9074.933333333332,
+   "frames": 9356,
+   "captions": 126
+  },
+  {
+   "stem": "s16-S16B",
+   "section": "s16",
+   "start": 9386.8,
+   "frames": 9392,
+   "captions": 117
+  },
+  {
+   "stem": "s16-S16C",
+   "section": "s16",
+   "start": 9699.866666666667,
+   "frames": 10265,
+   "captions": 134
+  },
+  {
+   "stem": "s17-S17",
+   "section": "s17",
+   "start": 10042.033333333333,
+   "frames": 11714,
+   "captions": 159
+  },
+  {
+   "stem": "s18-S18A",
+   "section": "s18",
+   "start": 10432.5,
+   "frames": 12734,
+   "captions": 167
+  },
+  {
+   "stem": "s18-S18B",
+   "section": "s18",
+   "start": 10856.966666666667,
+   "frames": 8895,
+   "captions": 119
+  },
+  {
+   "stem": "s19-S19A",
+   "section": "s19",
+   "start": 11153.466666666667,
+   "frames": 9050,
+   "captions": 117
+  },
+  {
+   "stem": "s19-S19B",
+   "section": "s19",
+   "start": 11455.133333333333,
+   "frames": 12638,
+   "captions": 158
+  },
+  {
+   "stem": "s19-S19C",
+   "section": "s19",
+   "start": 11876.4,
+   "frames": 7935,
+   "captions": 103
+  },
+  {
+   "stem": "s20-S20A",
+   "section": "s20",
+   "start": 12140.9,
+   "frames": 7201,
+   "captions": 92
+  },
+  {
+   "stem": "s20-S20B",
+   "section": "s20",
+   "start": 12380.933333333332,
+   "frames": 7845,
+   "captions": 96
+  },
+  {
+   "stem": "s21-S21",
+   "section": "s21",
+   "start": 12642.433333333332,
+   "frames": 12256,
+   "captions": 162
+  },
+  {
+   "stem": "s22-S22A",
+   "section": "s22",
+   "start": 13050.966666666667,
+   "frames": 9739,
+   "captions": 121
+  },
+  {
+   "stem": "s22-S22B",
+   "section": "s22",
+   "start": 13375.6,
+   "frames": 10708,
+   "captions": 121
+  },
+  {
+   "stem": "credits-Credits",
+   "section": "",
+   "start": 13732.533333333333,
+   "frames": 5476,
+   "captions": 0
+  }
+ ],
+ "chapters": [
+  [
+   0.0,
+   154.36666666666667,
+   "Flatland: A Romance of Many Dimensions"
+  ],
+  [
+   154.36666666666667,
+   443.26666666666665,
+   "§ 1 · Of the Nature of Flatland"
+  ],
+  [
+   443.26666666666665,
+   788.1666666666666,
+   "§ 2 · Of the climate and houses in Flatland"
+  ],
+  [
+   788.1666666666666,
+   1346.1666666666667,
+   "§ 3 · Concerning the Inhabitants of Flatland"
+  ],
+  [
+   1346.1666666666667,
+   2161.4333333333334,
+   "§ 4 · Concerning the Women"
+  ],
+  [
+   2161.4333333333334,
+   2930.5333333333333,
+   "§ 5 · Of our methods of recognizing one another"
+  ],
+  [
+   2930.5333333333333,
+   3691.9666666666667,
+   "§ 6 · Of Recognition by Sight"
+  ],
+  [
+   3691.9666666666667,
+   4226.766666666666,
+   "§ 7 · Of Irregular Figures"
+  ],
+  [
+   4226.766666666666,
+   4673.566666666667,
+   "§ 8 · Of the Ancient Practice of Painting"
+  ],
+  [
+   4673.566666666667,
+   5242.033333333334,
+   "§ 9 · Of the Universal Color Bill"
+  ],
+  [
+   5242.033333333334,
+   5910.733333333334,
+   "§ 10 · Of the Suppression of the Chromatic Sedition"
+  ],
+  [
+   5910.733333333334,
+   6343.566666666667,
+   "§ 11 · Concerning our Priests"
+  ],
+  [
+   6343.566666666667,
+   7098.733333333334,
+   "§ 12 · Of the Doctrine of our Priests"
+  ],
+  [
+   7098.733333333334,
+   7119.766666666666,
+   "Part II · Other Worlds"
+  ],
+  [
+   7119.766666666666,
+   7784.466666666666,
+   "§ 13 · How I had a Vision of Lineland"
+  ],
+  [
+   7784.466666666666,
+   8546.633333333333,
+   "§ 14 · How I vainly tried to explain the nature of Flatland"
+  ],
+  [
+   8546.633333333333,
+   9074.933333333332,
+   "§ 15 · Concerning a Stranger from Spaceland"
+  ],
+  [
+   9074.933333333332,
+   10042.033333333333,
+   "§ 16 · How the Stranger vainly endeavored to reveal to me in words the mysteries of Spaceland"
+  ],
+  [
+   10042.033333333333,
+   10432.5,
+   "§ 17 · How the Sphere, having in vain tried words, resorted to deeds"
+  ],
+  [
+   10432.5,
+   11153.466666666667,
+   "§ 18 · How I came to Spaceland, and what I saw there"
+  ],
+  [
+   11153.466666666667,
+   12140.9,
+   "§ 19 · How, though the Sphere showed me other mysteries of Spaceland, I still desired more; and what came of it"
+  ],
+  [
+   12140.9,
+   12642.433333333332,
+   "§ 20 · How the Sphere encouraged me in a Vision"
+  ],
+  [
+   12642.433333333332,
+   13050.966666666667,
+   "§ 21 · How I tried to teach the theory of Three Dimensions to my Grandson, and with what success"
+  ],
+  [
+   13050.966666666667,
+   13732.533333333333,
+   "§ 22 · How I then tried to diffuse the Theory of Three Dimensions by other means, and of the result"
+  ],
+  [
+   13732.533333333333,
+   13915.066666666668,
+   "Credits"
+  ]
+ ],
+ "captions": 4912,
+ "master": {
+  "source": "build/Flatland.premaster.wav",
+  "output": "build/Flatland.master.wav",
+  "seconds": 13915.066666666668,
+  "before": {
+   "integrated": -19.871839415578556,
+   "range": 2.949791008208102,
+   "max_momentary": -11.249274346909102,
+   "max_short_term": -16.129820971612254,
+   "true_peak": -0.09796969050674997,
+   "sample_peak": -0.09796969050675053,
+   "seconds": 13915.066666666668,
+   "true_peak_floor": -6.371839415578556
+  },
+  "gain": 3.871839415578556,
+  "after": {
+   "integrated": -16.039159169494894,
+   "range": 2.920490765064125,
+   "max_momentary": -8.657361497379394,
+   "max_short_term": -12.548385236861716,
+   "true_peak": -1.4990981388933857,
+   "sample_peak": -1.4999999974748084,
+   "seconds": 13915.066666666668,
+   "true_peak_floor": -2.5
+  },
+  "passes": 1,
+  "limited_share": 0.025299365256364805,
+  "max_reduction": 5.273869725270321,
+  "elapsed": 675.4759012999712,
+  "notes": []
+ },
+ "film": {
+  "start_error_ms": 0.0,
+  "end_error_ms": 0.0,
+  "packets": 374688,
+  "ebur128": "I -16.0 LUFS, LRA 2.9 LU, true peak -1.4 dBTP, max M -8.7, max S -12.6 LUFS, 13915.00 s",
+  "integrated": -16.0,
+  "range": 2.9,
+  "true_peak": -1.4,
+  "max_momentary": -8.7,
+  "max_short_term": -12.6,
+  "seconds": 13914.999979
+ },
+ "checks": {
+  "master WAV at -16.0 ± 0.3 LUFS": true,
+  "every video packet copied": true,
+  "each part's picture starts at its offset (within 1 ms)": true,
+  "the picture ends at the parts' total length (within 1 ms)": true,
+  "chapters read back as written (within 1 ms)": true,
+  "sound as long as the video (within a frame)": true,
+  "film at -16.0 ± 0.5 LUFS (ebur128)": true,
+  "film true peak ≤ -1.0 dBTP (ebur128)": true
+ },
+ "warnings": [],
+ "elapsed": 2428.0203661000123
+}

@@ -1,0 +1,49 @@
+{
+ "text": "But that is not my meaning.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7b77dc93d4e607c4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.14148936170212767,
+   0.24787234042553194
+  ],
+  [
+   "that",
+   0.301063829787234,
+   0.5936170212765959
+  ],
+  [
+   "is",
+   0.6468085106382979,
+   0.7531914893617021
+  ],
+  [
+   "not",
+   0.8063829787234043,
+   1.0191489361702128
+  ],
+  [
+   "my",
+   1.0723404255319149,
+   1.2851063829787235
+  ],
+  [
+   "meaning.",
+   1.3382978723404255,
+   2.4553191489361703
+  ]
+ ]
+}

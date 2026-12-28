@@ -1,0 +1,64 @@
+{
+ "text": "Then is omnividence the attribute of others beside Gods?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "eed4a985f87b745c",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Then",
+   0.09033333333333333,
+   0.3903333333333333
+  ],
+  [
+   "is",
+   0.4653333333333333,
+   0.6153333333333333
+  ],
+  [
+   "omnividence",
+   0.7653333333333333,
+   1.7153333333333334
+  ],
+  [
+   "the",
+   1.8153333333333332,
+   1.8653333333333333
+  ],
+  [
+   "attribute",
+   2.0403333333333333,
+   2.5153333333333334
+  ],
+  [
+   "of",
+   2.5653333333333332,
+   2.6653333333333333
+  ],
+  [
+   "others",
+   2.7903333333333333,
+   3.090333333333333
+  ],
+  [
+   "beside",
+   3.1403333333333334,
+   3.5403333333333333
+  ],
+  [
+   "Gods?",
+   3.6153333333333335,
+   4.16
+  ]
+ ]
+}

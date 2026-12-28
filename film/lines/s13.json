@@ -1,0 +1,734 @@
+{
+ "section": "s13",
+ "title": "How I had a Vision of Lineland",
+ "parts": [
+  {
+   "scene": "S13A",
+   "first": "s13.000",
+   "last": "s13.035c"
+  },
+  {
+   "scene": "S13B",
+   "first": "s13.036",
+   "last": "s13.075"
+  }
+ ],
+ "unspoken": [
+  "PART II",
+  "OTHER LANDS"
+ ],
+ "lines": [
+  {
+   "id": "s13.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section thirteen. How I had a Vision of Lineland."
+  },
+  {
+   "id": "s13.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "IT was the last day but one of the 1999th year of our era, and the first day of the Long Vacation."
+  },
+  {
+   "id": "s13.004",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Having amused myself till a late hour with my favorite recreation of Geometry, I had retired to rest with an unsolved problem in my mind."
+  },
+  {
+   "id": "s13.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 2.5,
+   "text": "In the night I had a dream."
+  },
+  {
+   "id": "s13.006",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "I saw before me a vast multitude of small Straight Lines (which I naturally assumed to be Women) interspersed with other Beings still smaller and of the nature of lustrous Points—"
+  },
+  {
+   "id": "s13.007",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "all moving to and fro in one and the same Straight Line, and, as nearly as I could judge, with the same velocity."
+  },
+  {
+   "id": "s13.008",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.8,
+   "text": "A noise of confused, multitudinous chirping or twittering issued from them at intervals as long as they were moving; but sometimes they ceased from motion, and then all was silence."
+  },
+  {
+   "id": "s13.009",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "Approaching one of the largest of what I thought to be Women, I accosted her, but received no answer."
+  },
+  {
+   "id": "s13.010",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "A second and third appeal on my part were equally ineffectual."
+  },
+  {
+   "id": "s13.011a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.3,
+   "text": "Losing patience at what appeared to me intolerable rudeness, I brought my mouth into a position full in front of her mouth so as to intercept her motion, and loudly repeated my question,"
+  },
+  {
+   "id": "s13.011b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 1.2,
+   "text": "“Woman, what signifies this concourse, and this strange and confused chirping, and this monotonous motion to and fro in one and the same Straight Line?”"
+  },
+  {
+   "id": "s13.012a",
+   "speaker": "king",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.3,
+   "text": "“I am no Woman,”"
+  },
+  {
+   "id": "s13.012b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.3,
+   "text": "replied the small Line;"
+  },
+  {
+   "id": "s13.012c",
+   "speaker": "king",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "“I am the Monarch of the world."
+  },
+  {
+   "id": "s13.013",
+   "speaker": "king",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "But thou, whence intrudest thou into my realm of Lineland?”"
+  },
+  {
+   "id": "s13.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Receiving this abrupt reply, I begged pardon if I had in any way startled or molested his Royal Highness; and describing myself as a stranger I besought the King to give me some account of his dominions."
+  },
+  {
+   "id": "s13.015",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "But I had the greatest possible difficulty in obtaining any information on points that really interested me;"
+  },
+  {
+   "id": "s13.016",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "for the Monarch could not refrain from constantly assuming that whatever was familiar to him must also be known to me and that I was simulating ignorance in jest."
+  },
+  {
+   "id": "s13.017",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 1.2,
+   "text": "However, by persevering questions I elicited the following facts:"
+  },
+  {
+   "id": "s13.018",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "It seemed that this poor ignorant Monarch—as he called himself—was persuaded that the Straight Line which he called his Kingdom, and in which he passed his existence, constituted the whole of the world, and indeed the whole of Space."
+  },
+  {
+   "id": "s13.019",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Not being able either to move or to see, save in his Straight Line, he had no conception of anything out of it."
+  },
+  {
+   "id": "s13.020a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.3,
+   "text": "Though he had heard my voice when I first addressed him, the sounds had come to him in a manner so contrary to his experience that he had made no answer,"
+  },
+  {
+   "id": "s13.020b",
+   "speaker": "king",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.3,
+   "text": "“seeing no man,”"
+  },
+  {
+   "id": "s13.020c",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.3,
+   "text": "as he expressed it,"
+  },
+  {
+   "id": "s13.020d",
+   "speaker": "king",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "“and hearing a voice as it were from my own intestines.”"
+  },
+  {
+   "id": "s13.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Until the moment when I placed my mouth in his World, he had neither seen me, nor heard anything except confused sounds beating against what I called his side, but what he called his inside or stomach;"
+  },
+  {
+   "id": "s13.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "nor had he even now the least conception of the region from which I had come."
+  },
+  {
+   "id": "s13.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 1.2,
+   "text": "Outside his World, or Line, all was a blank to him; nay, not even a blank, for a blank implies Space; say, rather, all was non-existent."
+  },
+  {
+   "id": "s13.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "His subjects—of whom the small Lines were Men and the Points Women—were all alike confined in motion and eye-sight to that single Straight Line, which was their World."
+  },
+  {
+   "id": "s13.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "It need scarcely be added that the whole of their horizon was limited to a Point; nor could any one ever see anything but a Point."
+  },
+  {
+   "id": "s13.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Man, woman, child, thing—each was a Point to the eye of a Linelander."
+  },
+  {
+   "id": "s13.027",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Only by the sound of the voice could sex or age be distinguished."
+  },
+  {
+   "id": "s13.028",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Moreover, as each individual occupied the whole of the narrow path, so to speak, which constituted his Universe, and no one could move to the right or left to make way for passers by, it followed that no Linelander could ever pass another."
+  },
+  {
+   "id": "s13.029",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Once neighbors, always neighbors."
+  },
+  {
+   "id": "s13.030",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Neighborhood with them was like marriage with us."
+  },
+  {
+   "id": "s13.031",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 1.2,
+   "text": "Neighbors remained neighbors till death did them part."
+  },
+  {
+   "id": "s13.032",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "Such a life, with all vision limited to a Point, and all motion to a Straight Line, seemed to me inexpressibly dreary; and I was surprised to note the vivacity and cheerfulness of the King."
+  },
+  {
+   "id": "s13.033",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "Wondering whether it was possible, amid circumstances so unfavorable to domestic relations, to enjoy the pleasures of conjugal union, I hesitated for some time to question his Royal Highness on so delicate a subject;"
+  },
+  {
+   "id": "s13.034",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "but at last I plunged into it by abruptly inquiring as to the health of his family."
+  },
+  {
+   "id": "s13.035a",
+   "speaker": "king",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.3,
+   "text": "“My wives and children,”"
+  },
+  {
+   "id": "s13.035b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.3,
+   "text": "he replied,"
+  },
+  {
+   "id": "s13.035c",
+   "speaker": "king",
+   "kind": "line",
+   "para": 10,
+   "pause": 2.0,
+   "text": "“are well and happy.”"
+  },
+  {
+   "id": "s13.036",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "Staggered at this answer—for in the immediate proximity of the Monarch (as I had noted in my dream before I entered Lineland) there were none but Men—"
+  },
+  {
+   "id": "s13.037",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "I ventured to reply, “Pardon me, but I cannot imagine how your Royal Highness can at any time either see or approach their Majesties, when there are at least half a dozen intervening individuals, whom you can neither see through, nor pass by?"
+  },
+  {
+   "id": "s13.038",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 1.2,
+   "text": "Is it possible that in Lineland proximity is not necessary for marriage and for the generation of children?”"
+  },
+  {
+   "id": "s13.039a",
+   "speaker": "king",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.3,
+   "text": "“How can you ask so absurd a question?”"
+  },
+  {
+   "id": "s13.039b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.3,
+   "text": "replied the Monarch."
+  },
+  {
+   "id": "s13.040",
+   "speaker": "king",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "“If it were indeed as you suggest, the Universe would soon be depopulated."
+  },
+  {
+   "id": "s13.041",
+   "speaker": "king",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "No, no; neighborhood is needless for the union of hearts; and the birth of children is too important a matter to have been allowed to depend upon such an accident as proximity."
+  },
+  {
+   "id": "s13.042",
+   "speaker": "king",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "You cannot be ignorant of this."
+  },
+  {
+   "id": "s13.043",
+   "speaker": "king",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "Yet since you are pleased to affect ignorance, I will instruct you as if you were the veriest baby in Lineland."
+  },
+  {
+   "id": "s13.044",
+   "speaker": "king",
+   "kind": "line",
+   "para": 12,
+   "pause": 1.2,
+   "text": "Know, then, that marriages are consummated by means of the faculty of sound and the sense of hearing."
+  },
+  {
+   "id": "s13.045",
+   "speaker": "king",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "“You are of course aware that every Man has two mouths or voices—as well as two eyes—a bass at one and a tenor at the other of his extremities."
+  },
+  {
+   "id": "s13.046",
+   "speaker": "king",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "I should not mention this, but that I have been unable to distinguish your tenor in the course of our conversation.”"
+  },
+  {
+   "id": "s13.047",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "I replied that I had but one voice, and that I had not been aware that His Royal Highness had two."
+  },
+  {
+   "id": "s13.048a",
+   "speaker": "king",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.3,
+   "text": "“That confirms my impression,”"
+  },
+  {
+   "id": "s13.048b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.3,
+   "text": "said the King,"
+  },
+  {
+   "id": "s13.048c",
+   "speaker": "king",
+   "kind": "line",
+   "para": 13,
+   "pause": 1.2,
+   "text": "“that you are not a Man, but a feminine Monstrosity with a bass voice and an utterly uneducated ear. But to continue."
+  },
+  {
+   "id": "s13.050a",
+   "speaker": "king",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.2,
+   "text": "“Nature herself having ordained that every Man should wed two wives——”"
+  },
+  {
+   "id": "s13.050b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "“Why two?” asked I."
+  },
+  {
+   "id": "s13.050c",
+   "speaker": "king",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "“You carry your affected simplicity too far,”"
+  },
+  {
+   "id": "s13.050d",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "he cried."
+  },
+  {
+   "id": "s13.051",
+   "speaker": "king",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "“How can there be a completely harmonious union without the combination of the Four in One, viz. the Bass and Tenor of the Man and the Soprano and Contralto of the two Women?”"
+  },
+  {
+   "id": "s13.052",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "“But supposing,” said I, “that a man should prefer one wife or three?”"
+  },
+  {
+   "id": "s13.053a",
+   "speaker": "king",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "“It is impossible,”"
+  },
+  {
+   "id": "s13.053b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "he said;"
+  },
+  {
+   "id": "s13.053c",
+   "speaker": "king",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "“it is as inconceivable as that two and one should make five, or that the human eye should see a Straight Line.”"
+  },
+  {
+   "id": "s13.054",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 1.2,
+   "text": "I would have interrupted him; but he proceeded as follows:"
+  },
+  {
+   "id": "s13.055",
+   "speaker": "king",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "“Once in the middle of each week a Law of Nature compels us to move to and fro with a rhythmic motion of more than usual violence, which continues for the time you would take to count a hundred and one."
+  },
+  {
+   "id": "s13.056",
+   "speaker": "king",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "In the midst of this choral dance, at the fifty-first pulsation, the inhabitants of the Universe pause in full career, and each individual sends forth his richest, fullest, sweetest strain."
+  },
+  {
+   "id": "s13.057",
+   "speaker": "king",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "It is in this decisive moment that all our marriages are made."
+  },
+  {
+   "id": "s13.058",
+   "speaker": "king",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "So exquisite is the adaptation of Bass to Treble, of Tenor to Contralto, that oftentimes the Loved Ones, though twenty thousand leagues away, recognize at once the responsive note of their destined Lover; and, penetrating the paltry obstacles of distance, Love unites the three."
+  },
+  {
+   "id": "s13.059",
+   "speaker": "king",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.3,
+   "text": "The marriage in that instant consummated results in a threefold Male and Female offspring which takes its place in Lineland,"
+  },
+  {
+   "id": "s13.060",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "“What! Always threefold?” said I. “Must one wife then always have twins?”"
+  },
+  {
+   "id": "s13.062a",
+   "speaker": "king",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.3,
+   "text": "“Bass-voiced Monstrosity! yes,”"
+  },
+  {
+   "id": "s13.062b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.3,
+   "text": "replied the King."
+  },
+  {
+   "id": "s13.063",
+   "speaker": "king",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "“How else could the balance of the Sexes be maintained, if two girls were not born for every boy?"
+  },
+  {
+   "id": "s13.064",
+   "speaker": "king",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.8,
+   "text": "Would you ignore the very Alphabet of Nature?”"
+  },
+  {
+   "id": "s13.065",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 2.0,
+   "text": "He ceased, speechless for fury; and some time elapsed before I could induce him to resume his narrative."
+  },
+  {
+   "id": "s13.066",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "“You will not, of course, suppose that every bachelor among us finds his mates at the first wooing in this universal Marriage Chorus."
+  },
+  {
+   "id": "s13.067",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "On the contrary, the process is by most of us many times repeated."
+  },
+  {
+   "id": "s13.068",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "Few are the hearts whose happy lot it is at once to recognize in each other’s voices the partner intended for them by Providence, and to fly into a reciprocal and perfectly harmonious embrace."
+  },
+  {
+   "id": "s13.069",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "With most of us the courtship is of long duration."
+  },
+  {
+   "id": "s13.070",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "The Wooer’s voices may perhaps accord with one of the future wives, but not with both; or not, at first, with either; or the Soprano and Contralto may not quite harmonize."
+  },
+  {
+   "id": "s13.071",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "In such cases Nature has provided that every weekly Chorus shall bring the three Lovers into closer harmony."
+  },
+  {
+   "id": "s13.072",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "Each trial of voice, each fresh discovery of discord, almost imperceptibly induces the less perfect to modify his or her vocal utterance so as to approximate to the more perfect."
+  },
+  {
+   "id": "s13.073",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "And after many trials and many approximations, the result is at last achieved."
+  },
+  {
+   "id": "s13.074",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "There comes a day at last, when, while the wonted Marriage Chorus goes forth from universal Lineland, the three far-off Lovers suddenly find themselves in exact harmony, and, before they are aware, the wedded Triplet is rapt vocally into a duplicate embrace;"
+  },
+  {
+   "id": "s13.075",
+   "speaker": "king",
+   "kind": "line",
+   "para": 18,
+   "pause": 3.0,
+   "text": "and Nature rejoices over one more marriage and over three more births.”"
+  }
+ ]
+}

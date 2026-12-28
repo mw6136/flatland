@@ -1,0 +1,149 @@
+{
+ "text": "When, for example, the question arose about the treatment of those lunatics who said that they had received the power of seeing the insides of things,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "50b104a531dbf262",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "When,",
+   0.069,
+   0.319
+  ],
+  [
+   "for",
+   0.394,
+   0.494
+  ],
+  [
+   "example,",
+   0.544,
+   1.344
+  ],
+  [
+   "the",
+   1.469,
+   1.544
+  ],
+  [
+   "question",
+   1.594,
+   2.044
+  ],
+  [
+   "arose",
+   2.119,
+   2.569
+  ],
+  [
+   "about",
+   2.619,
+   2.819
+  ],
+  [
+   "the",
+   2.869,
+   2.944
+  ],
+  [
+   "treatment",
+   3.019,
+   3.519
+  ],
+  [
+   "of",
+   3.569,
+   3.644
+  ],
+  [
+   "those",
+   3.694,
+   3.994
+  ],
+  [
+   "lunatics",
+   4.069,
+   5.019
+  ],
+  [
+   "who",
+   5.094,
+   5.219
+  ],
+  [
+   "said",
+   5.319,
+   5.794
+  ],
+  [
+   "that",
+   5.869,
+   6.019
+  ],
+  [
+   "they",
+   6.069,
+   6.219
+  ],
+  [
+   "had",
+   6.269,
+   6.394
+  ],
+  [
+   "received",
+   6.444,
+   6.869
+  ],
+  [
+   "the",
+   6.919,
+   6.994
+  ],
+  [
+   "power",
+   7.069,
+   7.694
+  ],
+  [
+   "of",
+   7.769,
+   7.869
+  ],
+  [
+   "seeing",
+   7.969,
+   8.269
+  ],
+  [
+   "the",
+   8.319,
+   8.419
+  ],
+  [
+   "insides",
+   8.494,
+   9.119
+  ],
+  [
+   "of",
+   9.144,
+   9.244
+  ],
+  [
+   "things,",
+   9.319,
+   9.898666666666667
+  ]
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "text": "Needless to say that henceforth the use of Color was abolished, and its possession prohibited.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ef97d88d2fd26a96",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Needless",
+   0.094,
+   0.494
+  ],
+  [
+   "to",
+   0.544,
+   0.619
+  ],
+  [
+   "say",
+   0.694,
+   0.969
+  ],
+  [
+   "that",
+   1.019,
+   1.119
+  ],
+  [
+   "henceforth",
+   1.194,
+   1.869
+  ],
+  [
+   "the",
+   1.944,
+   2.019
+  ],
+  [
+   "use",
+   2.094,
+   2.319
+  ],
+  [
+   "of",
+   2.369,
+   2.469
+  ],
+  [
+   "Color",
+   2.544,
+   2.844
+  ],
+  [
+   "was",
+   2.894,
+   3.044
+  ],
+  [
+   "abolished,",
+   3.094,
+   4.019
+  ],
+  [
+   "and",
+   4.144,
+   4.219
+  ],
+  [
+   "its",
+   4.244,
+   4.394
+  ],
+  [
+   "possession",
+   4.444,
+   5.094
+  ],
+  [
+   "prohibited.",
+   5.169,
+   5.973333333333334
+  ]
+ ]
+}

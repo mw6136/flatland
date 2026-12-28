@@ -1,0 +1,74 @@
+{
+ "text": "Assuming her most gracious manner, my Wife advanced towards the Stranger,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "0f12f5ae40b5c8c0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Assuming",
+   0.09033333333333333,
+   0.5403333333333333
+  ],
+  [
+   "her",
+   0.5903333333333334,
+   0.6903333333333334
+  ],
+  [
+   "most",
+   0.7403333333333333,
+   0.9903333333333333
+  ],
+  [
+   "gracious",
+   1.0653333333333332,
+   1.5403333333333333
+  ],
+  [
+   "manner,",
+   1.5903333333333334,
+   2.1903333333333332
+  ],
+  [
+   "my",
+   2.340333333333333,
+   2.4903333333333335
+  ],
+  [
+   "Wife",
+   2.5403333333333333,
+   2.8903333333333334
+  ],
+  [
+   "advanced",
+   2.9403333333333332,
+   3.465333333333333
+  ],
+  [
+   "towards",
+   3.5403333333333333,
+   3.9153333333333333
+  ],
+  [
+   "the",
+   3.965333333333333,
+   4.040333333333334
+  ],
+  [
+   "Stranger,",
+   4.115333333333333,
+   4.864
+  ]
+ ]
+}

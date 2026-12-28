@@ -1,0 +1,64 @@
+{
+ "text": "The professions, the public services are closed against them;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "0cf4636b4a7f8e85",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.06533333333333333,
+   0.14033333333333334
+  ],
+  [
+   "professions,",
+   0.19033333333333333,
+   1.1653333333333333
+  ],
+  [
+   "the",
+   1.2903333333333333,
+   1.3403333333333334
+  ],
+  [
+   "public",
+   1.3903333333333334,
+   1.7403333333333333
+  ],
+  [
+   "services",
+   1.7903333333333333,
+   2.3653333333333335
+  ],
+  [
+   "are",
+   2.4403333333333332,
+   2.5153333333333334
+  ],
+  [
+   "closed",
+   2.590333333333333,
+   2.9903333333333335
+  ],
+  [
+   "against",
+   3.0403333333333333,
+   3.3903333333333334
+  ],
+  [
+   "them;",
+   3.4403333333333332,
+   3.776
+  ]
+ ]
+}

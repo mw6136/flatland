@@ -1,0 +1,69 @@
+{
+ "text": "\u2014two Proverbs, very common with the Frailer Sex in Flatland.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "70b5d9a95e82ab25",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u2014two",
+   0.189,
+   0.5622142857142858
+  ],
+  [
+   "Proverbs,",
+   0.5622142857142858,
+   1.544078125
+  ],
+  [
+   "very",
+   1.544078125,
+   1.8761875
+  ],
+  [
+   "common",
+   1.8761875,
+   2.3086874999999996
+  ],
+  [
+   "with",
+   2.3086874999999996,
+   2.505770833333333
+  ],
+  [
+   "the",
+   2.505770833333333,
+   2.677888888888889
+  ],
+  [
+   "Frailer",
+   2.677888888888889,
+   3.2921249999999995
+  ],
+  [
+   "Sex",
+   3.2921249999999995,
+   3.630145833333333
+  ],
+  [
+   "in",
+   3.630145833333333,
+   3.7833055555555557
+  ],
+  [
+   "Flatland.",
+   3.7833055555555557,
+   4.379333333333333
+  ]
+ ]
+}

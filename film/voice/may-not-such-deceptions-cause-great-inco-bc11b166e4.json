@@ -1,0 +1,54 @@
+{
+ "text": "May not such deceptions cause great inconvenience?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1674141de101724b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "May",
+   0.09033333333333333,
+   0.19033333333333333
+  ],
+  [
+   "not",
+   0.24033333333333334,
+   0.41533333333333333
+  ],
+  [
+   "such",
+   0.4653333333333333,
+   0.7153333333333334
+  ],
+  [
+   "deceptions",
+   0.7653333333333333,
+   1.6153333333333333
+  ],
+  [
+   "cause",
+   1.6903333333333332,
+   2.0153333333333334
+  ],
+  [
+   "great",
+   2.1153333333333335,
+   2.4903333333333335
+  ],
+  [
+   "inconvenience?",
+   2.5653333333333332,
+   3.541333333333333
+  ]
+ ]
+}

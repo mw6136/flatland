@@ -1,0 +1,49 @@
+{
+ "text": "Say that again, you young rascal.\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "74b8852cc2f42213",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Say",
+   0.13666666666666666,
+   0.33666666666666667
+  ],
+  [
+   "that",
+   0.38666666666666666,
+   0.5366666666666666
+  ],
+  [
+   "again,",
+   0.5866666666666667,
+   1.1866666666666668
+  ],
+  [
+   "you",
+   1.3366666666666667,
+   1.4366666666666668
+  ],
+  [
+   "young",
+   1.5116666666666667,
+   1.7866666666666666
+  ],
+  [
+   "rascal.\u201d",
+   1.8616666666666666,
+   2.538666666666667
+  ]
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "text": "I know not: but doubtless my Teacher knows.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "0d4d2bcd6f662219",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.09033333333333333,
+   0.21533333333333332
+  ],
+  [
+   "know",
+   0.2653333333333333,
+   0.44033333333333335
+  ],
+  [
+   "not:",
+   0.49033333333333334,
+   0.9903333333333333
+  ],
+  [
+   "but",
+   1.1153333333333333,
+   1.2153333333333334
+  ],
+  [
+   "doubtless",
+   1.2903333333333333,
+   1.7153333333333334
+  ],
+  [
+   "my",
+   1.7653333333333334,
+   1.9403333333333332
+  ],
+  [
+   "Teacher",
+   2.0153333333333334,
+   2.3903333333333334
+  ],
+  [
+   "knows.",
+   2.4403333333333332,
+   3.072
+  ]
+ ]
+}

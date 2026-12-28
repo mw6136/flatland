@@ -1,0 +1,159 @@
+{
+ "text": "\u201cNot so,\u201d replied I, \u201cthe matter is now so clear to me, the nature of real space so palpable, that methinks I could make a child understand it.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "2393f313bc0f1ad7",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cNot",
+   0.094,
+   0.294
+  ],
+  [
+   "so,\u201d",
+   0.394,
+   0.794
+  ],
+  [
+   "replied",
+   0.929,
+   1.354
+  ],
+  [
+   "I,",
+   1.404,
+   1.954
+  ],
+  [
+   "\u201cthe",
+   2.1039999999999996,
+   2.154
+  ],
+  [
+   "matter",
+   2.2039999999999997,
+   2.5789999999999997
+  ],
+  [
+   "is",
+   2.629,
+   2.7289999999999996
+  ],
+  [
+   "now",
+   2.779,
+   3.004
+  ],
+  [
+   "so",
+   3.0789999999999997,
+   3.279
+  ],
+  [
+   "clear",
+   3.3539999999999996,
+   3.629
+  ],
+  [
+   "to",
+   3.679,
+   3.754
+  ],
+  [
+   "me,",
+   3.804,
+   4.279
+  ],
+  [
+   "the",
+   4.404,
+   4.479
+  ],
+  [
+   "nature",
+   4.529,
+   4.904
+  ],
+  [
+   "of",
+   4.954,
+   5.053999999999999
+  ],
+  [
+   "real",
+   5.129,
+   5.379
+  ],
+  [
+   "space",
+   5.454,
+   5.829
+  ],
+  [
+   "so",
+   5.904,
+   6.079
+  ],
+  [
+   "palpable,",
+   6.154,
+   6.979
+  ],
+  [
+   "that",
+   7.104,
+   7.229
+  ],
+  [
+   "methinks",
+   7.279,
+   8.004
+  ],
+  [
+   "I",
+   8.104,
+   8.204
+  ],
+  [
+   "could",
+   8.254,
+   8.404
+  ],
+  [
+   "make",
+   8.454,
+   8.604
+  ],
+  [
+   "a",
+   8.629,
+   8.679
+  ],
+  [
+   "child",
+   8.754,
+   9.204
+  ],
+  [
+   "understand",
+   9.279,
+   9.954
+  ],
+  [
+   "it.",
+   10.004,
+   10.228666666666667
+  ]
+ ]
+}

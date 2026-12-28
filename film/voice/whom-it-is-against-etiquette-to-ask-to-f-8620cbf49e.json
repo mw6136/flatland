@@ -1,0 +1,174 @@
+{
+ "text": "whom it is against etiquette to ask to \u201cfeel,\u201d and who, by their superior culture and breeding, know all about your movements, while you know very little or nothing about theirs.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7c476ba17076de0a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "whom",
+   0.069,
+   0.219
+  ],
+  [
+   "it",
+   0.269,
+   0.344
+  ],
+  [
+   "is",
+   0.394,
+   0.519
+  ],
+  [
+   "against",
+   0.569,
+   0.919
+  ],
+  [
+   "etiquette",
+   0.994,
+   1.394
+  ],
+  [
+   "to",
+   1.444,
+   1.519
+  ],
+  [
+   "ask",
+   1.569,
+   1.794
+  ],
+  [
+   "to",
+   1.844,
+   1.919
+  ],
+  [
+   "\u201cfeel,\u201d",
+   2.044,
+   2.844
+  ],
+  [
+   "and",
+   3.019,
+   3.119
+  ],
+  [
+   "who,",
+   3.169,
+   3.719
+  ],
+  [
+   "by",
+   3.844,
+   3.994
+  ],
+  [
+   "their",
+   4.044,
+   4.194
+  ],
+  [
+   "superior",
+   4.269,
+   4.819
+  ],
+  [
+   "culture",
+   4.894,
+   5.369
+  ],
+  [
+   "and",
+   5.419,
+   5.494
+  ],
+  [
+   "breeding,",
+   5.544,
+   6.194
+  ],
+  [
+   "know",
+   6.319,
+   6.494
+  ],
+  [
+   "all",
+   6.544,
+   6.694
+  ],
+  [
+   "about",
+   6.719,
+   6.944
+  ],
+  [
+   "your",
+   6.994,
+   7.144
+  ],
+  [
+   "movements,",
+   7.194,
+   7.994
+  ],
+  [
+   "while",
+   8.119,
+   8.244
+  ],
+  [
+   "you",
+   8.294,
+   8.369
+  ],
+  [
+   "know",
+   8.419,
+   8.594
+  ],
+  [
+   "very",
+   8.644,
+   8.869
+  ],
+  [
+   "little",
+   8.919,
+   9.269
+  ],
+  [
+   "or",
+   9.369,
+   9.469
+  ],
+  [
+   "nothing",
+   9.544,
+   9.869
+  ],
+  [
+   "about",
+   9.919,
+   10.219
+  ],
+  [
+   "theirs.",
+   10.294,
+   10.88
+  ]
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "text": "But I will describe it to you.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6fa96eb52c4e145e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.14148936170212767,
+   0.24787234042553194
+  ],
+  [
+   "I",
+   0.301063829787234,
+   0.38085106382978723
+  ],
+  [
+   "will",
+   0.4074468085106383,
+   0.4872340425531915
+  ],
+  [
+   "describe",
+   0.5404255319148936,
+   1.0723404255319149
+  ],
+  [
+   "it",
+   1.1255319148936171,
+   1.2319148936170212
+  ],
+  [
+   "to",
+   1.3117021276595746,
+   1.3914893617021278
+  ],
+  [
+   "you.",
+   1.44468085106383,
+   2.3755319148936174
+  ]
+ ]
+}

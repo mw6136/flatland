@@ -1,0 +1,149 @@
+{
+ "text": "The Sphere would willingly have continued his lessons by indoctrinating me in the conformation of all regular Solids, Cylinders, Cones, Pyramids, Pentahedrons, Hexahedrons, Dodecahedrons and Spheres:",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "65f8316471fbb357",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.144
+  ],
+  [
+   "Sphere",
+   0.219,
+   0.569
+  ],
+  [
+   "would",
+   0.619,
+   0.744
+  ],
+  [
+   "willingly",
+   0.819,
+   1.219
+  ],
+  [
+   "have",
+   1.269,
+   1.394
+  ],
+  [
+   "continued",
+   1.444,
+   1.969
+  ],
+  [
+   "his",
+   1.994,
+   2.119
+  ],
+  [
+   "lessons",
+   2.169,
+   2.919
+  ],
+  [
+   "by",
+   2.994,
+   3.169
+  ],
+  [
+   "indoctrinating",
+   3.219,
+   4.044
+  ],
+  [
+   "me",
+   4.094,
+   4.219
+  ],
+  [
+   "in",
+   4.344,
+   4.444
+  ],
+  [
+   "the",
+   4.444,
+   4.494
+  ],
+  [
+   "conformation",
+   4.544,
+   5.294
+  ],
+  [
+   "of",
+   5.344,
+   5.444
+  ],
+  [
+   "all",
+   5.594,
+   5.769
+  ],
+  [
+   "regular",
+   5.819,
+   6.169
+  ],
+  [
+   "Solids,",
+   6.244,
+   7.044
+  ],
+  [
+   "Cylinders,",
+   7.244,
+   8.069
+  ],
+  [
+   "Cones,",
+   8.244,
+   9.019
+  ],
+  [
+   "Pyramids,",
+   9.194,
+   9.994
+  ],
+  [
+   "Pentahedrons,",
+   10.119,
+   11.244
+  ],
+  [
+   "Hexahedrons,",
+   11.369,
+   12.394
+  ],
+  [
+   "Dodecahedrons",
+   12.519,
+   13.469
+  ],
+  [
+   "and",
+   13.544,
+   13.644
+  ],
+  [
+   "Spheres:",
+   13.719,
+   14.378666666666666
+  ]
+ ]
+}

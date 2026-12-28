@@ -1,0 +1,99 @@
+{
+ "text": "For from the depths of nowhere came forth a hollow voice\u2014close to my heart it seemed\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "34a0d5a28f7b5241",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "For",
+   0.069,
+   0.144
+  ],
+  [
+   "from",
+   0.194,
+   0.419
+  ],
+  [
+   "the",
+   0.494,
+   0.819
+  ],
+  [
+   "depths",
+   0.844,
+   0.944
+  ],
+  [
+   "of",
+   0.994,
+   1.544
+  ],
+  [
+   "nowhere",
+   1.619,
+   1.819
+  ],
+  [
+   "came",
+   1.919,
+   2.244
+  ],
+  [
+   "forth",
+   2.319,
+   2.369
+  ],
+  [
+   "a",
+   2.444,
+   2.744
+  ],
+  [
+   "hollow",
+   2.819,
+   3.494
+  ],
+  [
+   "voice\u2014close",
+   3.619,
+   3.894
+  ],
+  [
+   "to",
+   3.944,
+   4.019
+  ],
+  [
+   "my",
+   4.069,
+   4.269
+  ],
+  [
+   "heart",
+   4.319,
+   4.569
+  ],
+  [
+   "it",
+   4.619,
+   4.719
+  ],
+  [
+   "seemed\u2014",
+   4.794,
+   5.290666666666667
+  ]
+ ]
+}

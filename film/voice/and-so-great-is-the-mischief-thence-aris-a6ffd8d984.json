@@ -1,0 +1,159 @@
+{
+ "text": "and so great is the mischief thence arising that an increasing minority of our more progressive Statesmen are of opinion that true mercy would dictate their entire suppression,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3cdb5009163d1bc1",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.069,
+   0.169
+  ],
+  [
+   "so",
+   0.244,
+   0.444
+  ],
+  [
+   "great",
+   0.519,
+   1.019
+  ],
+  [
+   "is",
+   1.119,
+   1.219
+  ],
+  [
+   "the",
+   1.269,
+   1.344
+  ],
+  [
+   "mischief",
+   1.394,
+   2.344
+  ],
+  [
+   "thence",
+   2.444,
+   2.794
+  ],
+  [
+   "arising",
+   2.869,
+   3.594
+  ],
+  [
+   "that",
+   3.644,
+   3.769
+  ],
+  [
+   "an",
+   3.819,
+   3.894
+  ],
+  [
+   "increasing",
+   3.944,
+   4.519
+  ],
+  [
+   "minority",
+   4.569,
+   5.519
+  ],
+  [
+   "of",
+   5.619,
+   5.694
+  ],
+  [
+   "our",
+   5.719,
+   5.844
+  ],
+  [
+   "more",
+   5.894,
+   6.069
+  ],
+  [
+   "progressive",
+   6.119,
+   6.619
+  ],
+  [
+   "Statesmen",
+   6.694,
+   7.669
+  ],
+  [
+   "are",
+   7.794,
+   7.919
+  ],
+  [
+   "of",
+   7.969,
+   8.044
+  ],
+  [
+   "opinion",
+   8.094,
+   8.769
+  ],
+  [
+   "that",
+   8.844,
+   8.994
+  ],
+  [
+   "true",
+   9.069,
+   9.269
+  ],
+  [
+   "mercy",
+   9.319,
+   9.994
+  ],
+  [
+   "would",
+   10.069,
+   10.194
+  ],
+  [
+   "dictate",
+   10.244,
+   10.794
+  ],
+  [
+   "their",
+   10.844,
+   11.044
+  ],
+  [
+   "entire",
+   11.119,
+   11.669
+  ],
+  [
+   "suppression,",
+   11.719,
+   12.416
+  ]
+ ]
+}

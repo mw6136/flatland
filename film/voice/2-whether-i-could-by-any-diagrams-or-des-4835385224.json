@@ -1,0 +1,159 @@
+{
+ "text": "2. Whether I could by any diagrams or descriptions (other than the enumeration of imaginary sides and angles) indicate the Figure I was pleased to call a Cube?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "af9d9dac64402a97",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "2.",
+   0.094,
+   0.494
+  ],
+  [
+   "Whether",
+   0.7839999999999999,
+   1.034
+  ],
+  [
+   "I",
+   1.084,
+   1.184
+  ],
+  [
+   "could",
+   1.259,
+   1.4589999999999999
+  ],
+  [
+   "by",
+   1.509,
+   1.684
+  ],
+  [
+   "any",
+   1.734,
+   1.884
+  ],
+  [
+   "diagrams",
+   1.9589999999999999,
+   2.709
+  ],
+  [
+   "or",
+   2.784,
+   2.859
+  ],
+  [
+   "descriptions",
+   2.909,
+   3.984
+  ],
+  [
+   "(other",
+   4.134,
+   4.4590000000000005
+  ],
+  [
+   "than",
+   4.509,
+   4.634
+  ],
+  [
+   "the",
+   4.659000000000001,
+   4.759
+  ],
+  [
+   "enumeration",
+   4.809,
+   5.7090000000000005
+  ],
+  [
+   "of",
+   5.784000000000001,
+   5.859
+  ],
+  [
+   "imaginary",
+   5.909000000000001,
+   6.559
+  ],
+  [
+   "sides",
+   6.659000000000001,
+   7.159000000000001
+  ],
+  [
+   "and",
+   7.234,
+   7.309
+  ],
+  [
+   "angles)",
+   7.384,
+   8.234
+  ],
+  [
+   "indicate",
+   8.384,
+   8.859
+  ],
+  [
+   "the",
+   8.908999999999999,
+   8.984
+  ],
+  [
+   "Figure",
+   9.084,
+   9.684
+  ],
+  [
+   "I",
+   9.783999999999999,
+   9.884
+  ],
+  [
+   "was",
+   9.934,
+   10.059
+  ],
+  [
+   "pleased",
+   10.134,
+   10.434
+  ],
+  [
+   "to",
+   10.484,
+   10.559
+  ],
+  [
+   "call",
+   10.609,
+   10.884
+  ],
+  [
+   "a",
+   10.934,
+   10.984
+  ],
+  [
+   "Cube?",
+   11.084,
+   11.645999999999999
+  ]
+ ]
+}

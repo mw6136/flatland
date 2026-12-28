@@ -1,0 +1,54 @@
+{
+ "text": "\u201cI am the Monarch of the world.",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3f825dda64c0ca71",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cI",
+   0.1519230769230769,
+   0.2721153846153846
+  ],
+  [
+   "am",
+   0.3201923076923077,
+   0.34423076923076923
+  ],
+  [
+   "the",
+   0.36826923076923074,
+   0.4163461538461538
+  ],
+  [
+   "Monarch",
+   0.4644230769230769,
+   0.7288461538461538
+  ],
+  [
+   "of",
+   0.7528846153846154,
+   0.8490384615384615
+  ],
+  [
+   "the",
+   0.8490384615384615,
+   0.8971153846153846
+  ],
+  [
+   "world.",
+   0.9451923076923077,
+   1.558974358974359
+  ]
+ ]
+}

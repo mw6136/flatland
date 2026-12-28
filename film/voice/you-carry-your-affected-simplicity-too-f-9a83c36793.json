@@ -1,0 +1,54 @@
+{
+ "text": "\u201cYou carry your affected simplicity too far,\u201d",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3092064e9125b571",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cYou",
+   0.12788461538461537,
+   0.17596153846153845
+  ],
+  [
+   "carry",
+   0.24807692307692308,
+   0.5125
+  ],
+  [
+   "your",
+   0.560576923076923,
+   0.6567307692307692
+  ],
+  [
+   "affected",
+   0.7048076923076922,
+   1.1375
+  ],
+  [
+   "simplicity",
+   1.185576923076923,
+   1.7384615384615385
+  ],
+  [
+   "too",
+   1.810576923076923,
+   1.9067307692307693
+  ],
+  [
+   "far,\u201d",
+   2.026923076923077,
+   2.7282051282051283
+  ]
+ ]
+}

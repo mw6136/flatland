@@ -1,0 +1,54 @@
+{
+ "text": "Your Lordship is pleased to be merry.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1aacaf3034349304",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Your",
+   0.09033333333333333,
+   0.4414444444444445
+  ],
+  [
+   "Lordship",
+   0.4414444444444445,
+   1.2453333333333334
+  ],
+  [
+   "is",
+   1.2453333333333334,
+   1.3813333333333333
+  ],
+  [
+   "pleased",
+   1.3813333333333333,
+   1.8409583333333333
+  ],
+  [
+   "to",
+   1.8409583333333333,
+   1.9463750000000002
+  ],
+  [
+   "be",
+   1.9463750000000002,
+   2.063763888888889
+  ],
+  [
+   "merry.",
+   2.063763888888889,
+   2.6026666666666665
+  ]
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "section": "s07",
+ "title": "Of Irregular Figures",
+ "parts": [
+  {
+   "scene": "S07A",
+   "first": "s07.000",
+   "last": "s07.022b"
+  },
+  {
+   "scene": "S07B",
+   "first": "s07.023",
+   "last": "s07.046b"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s07.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section seven. Of Irregular Figures."
+  },
+  {
+   "id": "s07.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "Throughout the previous pages I have been assuming—what perhaps should have been laid down at the beginning as a distinct and fundamental proposition—that every human being in Flatland is a Regular Figure, that is to say of regular construction."
+  },
+  {
+   "id": "s07.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "By this I mean that a Woman must not only be a line, but a straight line; that an Artisan or Soldier must have two of his sides equal;"
+  },
+  {
+   "id": "s07.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "that Tradesmen must have three sides equal; Lawyers (of which class I am a humble member), four sides equal, and, generally, that in every Polygon, all the sides must be equal."
+  },
+  {
+   "id": "s07.004",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "The size of the sides would of course depend upon the age of the individual."
+  },
+  {
+   "id": "s07.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "A Female at birth would be about an inch long, while a tall adult Woman might extend to a foot."
+  },
+  {
+   "id": "s07.006",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "As to the Males of every class, it may be roughly said that the length of an adult’s sides, when added together, is three feet or a little more."
+  },
+  {
+   "id": "s07.007",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "But the size of our sides is not under consideration."
+  },
+  {
+   "id": "s07.008",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.2,
+   "text": "I am speaking of the equality of sides, and it does not need much reflection to see that the whole of the social life in Flatland rests upon the fundamental fact that Nature wills all Figures to have their sides equal."
+  },
+  {
+   "id": "s07.009",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "If our sides were unequal our angles would be unequal."
+  },
+  {
+   "id": "s07.010",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Instead of its being sufficient to feel, or estimate by sight, a single angle in order to determine the form of an individual, it would be necessary to ascertain each angle by the experiment of Feeling."
+  },
+  {
+   "id": "s07.011",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "But life would be too short for such a tedious groping."
+  },
+  {
+   "id": "s07.012",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "The whole science and art of Sight Recognition would at once perish; Feeling, so far as it is an art, would not long survive; intercourse would become perilous or impossible;"
+  },
+  {
+   "id": "s07.013",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "there would be an end to all confidence, all forethought; no one would be safe in making the most simple social arrangements; in a word, civilization would relapse into barbarism."
+  },
+  {
+   "id": "s07.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "Am I going too fast to carry my Readers with me to these obvious conclusions?"
+  },
+  {
+   "id": "s07.015",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "Surely a moment’s reflection, and a single instance from common life, must convince every one that our whole social system is based upon Regularity, or Equality of Angles."
+  },
+  {
+   "id": "s07.016",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "You meet, for example, two or three Tradesmen in the street, whom you recognize at once to be Tradesmen by a glance at their angles and rapidly bedimmed sides, and you ask them to step into your house to lunch."
+  },
+  {
+   "id": "s07.017",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "This you do at present with perfect confidence, because every one knows to an inch or two the area occupied by an adult Triangle:"
+  },
+  {
+   "id": "s07.018a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.6,
+   "text": "but imagine that your Tradesman drags behind his regular and respectable vertex, a parallelogram of twelve or thirteen inches in diagonal:—"
+  },
+  {
+   "id": "s07.018b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "what are you to do with such a monster sticking fast in your house door?"
+  },
+  {
+   "id": "s07.019",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "But I am insulting the intelligence of my Readers by accumulating details which must be patent to every one who enjoys the advantages of a Residence in Spaceland."
+  },
+  {
+   "id": "s07.020",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Obviously the measurements of a single angle would no longer be sufficient under such portentous circumstances; one’s whole life would be taken up in feeling or surveying the perimeter of one’s acquaintances."
+  },
+  {
+   "id": "s07.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Already the difficulties of avoiding a collision in a crowd are enough to tax the sagacity of even a well-educated Square;"
+  },
+  {
+   "id": "s07.022a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "but if no one could calculate the Regularity of a single figure in the company, all would be chaos and confusion,"
+  },
+  {
+   "id": "s07.022b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 2.0,
+   "text": "and the slightest panic would cause serious injuries, or—if there happened to be any Women or Soldiers present—perhaps considerable loss of life."
+  },
+  {
+   "id": "s07.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "Expediency therefore concurs with Nature in stamping the seal of its approval upon Regularity of conformation: nor has the Law been backward in seconding their efforts."
+  },
+  {
+   "id": "s07.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "“Irregularity of Figure” means with us the same as, or more than, a combination of moral obliquity and criminality with you, and is treated accordingly."
+  },
+  {
+   "id": "s07.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "There are not wanting, it is true, some promulgators of paradoxes who maintain that there is no necessary connection between geometrical and moral Irregularity."
+  },
+  {
+   "id": "s07.026a",
+   "speaker": "reformer",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.3,
+   "text": "“The Irregular,”"
+  },
+  {
+   "id": "s07.026b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.3,
+   "text": "they say,"
+  },
+  {
+   "id": "s07.026c",
+   "speaker": "reformer",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "“is from his birth scouted by his own parents, derided by his brothers and sisters, neglected by the domestics, scorned and suspected by society, and excluded from all posts of responsibility, trust, and useful activity."
+  },
+  {
+   "id": "s07.027",
+   "speaker": "reformer",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "His every movement is jealously watched by the police till he comes of age and presents himself for inspection;"
+  },
+  {
+   "id": "s07.028",
+   "speaker": "reformer",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "then he is either destroyed, if he is found to exceed the fixed margin of deviation, or else immured in a Government Office as a clerk of the seventh class;"
+  },
+  {
+   "id": "s07.029",
+   "speaker": "reformer",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "prevented from marriage; forced to drudge at an uninteresting occupation for a miserable stipend; obliged to live and board at the office, and to take even his vacation under close supervision;"
+  },
+  {
+   "id": "s07.030",
+   "speaker": "reformer",
+   "kind": "line",
+   "para": 6,
+   "pause": 2.0,
+   "text": "what wonder that human nature, even in the best and purest, is embittered and perverted by such surroundings!”"
+  },
+  {
+   "id": "s07.031a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "All this very plausible reasoning does not convince me, as it has not convinced the wisest of our Statesmen,"
+  },
+  {
+   "id": "s07.031b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "that our ancestors erred in laying it down as an axiom of policy that the toleration of Irregularity is incompatible with the safety of the State."
+  },
+  {
+   "id": "s07.032",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Doubtless, the life of an Irregular is hard; but the interests of the Greater Number require that it shall be hard."
+  },
+  {
+   "id": "s07.033",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "If a man with a triangular front and a polygonal back were allowed to exist and to propagate a still more Irregular posterity, what would become of the arts of life?"
+  },
+  {
+   "id": "s07.034",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Are the houses and doors and churches in Flatland to be altered in order to accommodate such monsters?"
+  },
+  {
+   "id": "s07.035",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Are our ticket-collectors to be required to measure every man’s perimeter before they allow him to enter a theater, or to take his place in a lecture room?"
+  },
+  {
+   "id": "s07.036",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Is an Irregular to be exempted from the militia?"
+  },
+  {
+   "id": "s07.037",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "And if not, how is he to be prevented from carrying desolation into the ranks of his comrades?"
+  },
+  {
+   "id": "s07.038",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Again, what irresistible temptations to fraudulent impostures must needs beset such a creature!"
+  },
+  {
+   "id": "s07.039",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "How easy for him to enter a shop with his polygonal front foremost, and to order goods to any extent from a confiding tradesman!"
+  },
+  {
+   "id": "s07.040",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Let the advocates of a falsely called Philanthropy plead as they may for the abrogation of the Irregular Penal Laws, I for my part have never known an Irregular who was not also what Nature evidently intended him to be—"
+  },
+  {
+   "id": "s07.041",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 1.2,
+   "text": "a hypocrite, a misanthropist, and, up to the limits of his power—a perpetrator of all manner of mischief."
+  },
+  {
+   "id": "s07.042",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Not that I should be disposed to recommend (at present) the extreme measures adopted in some States, where an infant whose angle deviates by half a degree from the correct angularity is summarily destroyed at birth."
+  },
+  {
+   "id": "s07.043a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Some of our highest and ablest men, men of real genius, have during their earliest days labored under deviations as great as, or even greater than, forty-five minutes:"
+  },
+  {
+   "id": "s07.043b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "and the loss of their precious lives would have been an irreparable injury to the State."
+  },
+  {
+   "id": "s07.044",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "The art of healing also has achieved some of its most glorious triumphs in the compressions, extensions, trepannings, colligations, and other surgical or dietetic operations by which Irregularity has been partly or wholly cured."
+  },
+  {
+   "id": "s07.045",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.6,
+   "text": "Advocating therefore a Via Media, I would lay down no fixed or absolute line of demarcation;"
+  },
+  {
+   "id": "s07.046a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.8,
+   "text": "but at the period when the frame is just beginning to set, and when the Medical Board has reported that recovery is improbable,"
+  },
+  {
+   "id": "s07.046b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 3.0,
+   "text": "I would suggest that the Irregular offspring be painlessly and mercifully consumed."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "text": "One year determines success or failure.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "00d00e476792edce",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "One",
+   0.11533333333333333,
+   0.3403333333333333
+  ],
+  [
+   "year",
+   0.41533333333333333,
+   0.6903333333333334
+  ],
+  [
+   "determines",
+   0.7403333333333333,
+   1.2653333333333334
+  ],
+  [
+   "success",
+   1.3153333333333332,
+   2.090333333333333
+  ],
+  [
+   "or",
+   2.215333333333333,
+   2.3153333333333332
+  ],
+  [
+   "failure.",
+   2.4153333333333333,
+   3.029333333333333
+  ]
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "text": "these and a hundred other details of our physical existence I must pass over,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "936df8416b598d1c",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "these",
+   0.069,
+   0.569
+  ],
+  [
+   "and",
+   0.644,
+   0.719
+  ],
+  [
+   "a",
+   0.744,
+   0.769
+  ],
+  [
+   "hundred",
+   0.819,
+   1.194
+  ],
+  [
+   "other",
+   1.269,
+   1.469
+  ],
+  [
+   "details",
+   1.544,
+   2.169
+  ],
+  [
+   "of",
+   2.219,
+   2.269
+  ],
+  [
+   "our",
+   2.294,
+   2.394
+  ],
+  [
+   "physical",
+   2.469,
+   2.869
+  ],
+  [
+   "existence",
+   2.919,
+   3.894
+  ],
+  [
+   "I",
+   4.019,
+   4.119
+  ],
+  [
+   "must",
+   4.169,
+   4.394
+  ],
+  [
+   "pass",
+   4.469,
+   4.794
+  ],
+  [
+   "over,",
+   4.844,
+   5.312
+  ]
+ ]
+}

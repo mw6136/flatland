@@ -1,0 +1,174 @@
+{
+ "text": "If Fog were non-existent, all lines would appear equally and indistinguishably clear; and this is actually the case in those unhappy countries in which the atmosphere is perfectly dry and transparent.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "17853c66a973b630",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "If",
+   0.094,
+   0.219
+  ],
+  [
+   "Fog",
+   0.294,
+   0.569
+  ],
+  [
+   "were",
+   0.619,
+   0.669
+  ],
+  [
+   "non-existent,",
+   0.744,
+   1.819
+  ],
+  [
+   "all",
+   2.019,
+   2.144
+  ],
+  [
+   "lines",
+   2.194,
+   2.619
+  ],
+  [
+   "would",
+   2.669,
+   2.769
+  ],
+  [
+   "appear",
+   2.819,
+   3.119
+  ],
+  [
+   "equally",
+   3.344,
+   3.919
+  ],
+  [
+   "and",
+   4.019,
+   4.144
+  ],
+  [
+   "indistinguishably",
+   4.244,
+   5.194
+  ],
+  [
+   "clear;",
+   5.269,
+   6.194
+  ],
+  [
+   "and",
+   6.369,
+   6.444
+  ],
+  [
+   "this",
+   6.494,
+   6.919
+  ],
+  [
+   "is",
+   7.019,
+   7.119
+  ],
+  [
+   "actually",
+   7.244,
+   7.594
+  ],
+  [
+   "the",
+   7.644,
+   7.719
+  ],
+  [
+   "case",
+   7.794,
+   8.319
+  ],
+  [
+   "in",
+   8.394,
+   8.469
+  ],
+  [
+   "those",
+   8.519,
+   8.744
+  ],
+  [
+   "unhappy",
+   8.844,
+   9.344
+  ],
+  [
+   "countries",
+   9.419,
+   10.344
+  ],
+  [
+   "in",
+   10.444,
+   10.544
+  ],
+  [
+   "which",
+   10.544,
+   10.744
+  ],
+  [
+   "the",
+   10.794,
+   10.844
+  ],
+  [
+   "atmosphere",
+   11.044,
+   11.644
+  ],
+  [
+   "is",
+   11.794,
+   11.894
+  ],
+  [
+   "perfectly",
+   11.969,
+   12.469
+  ],
+  [
+   "dry",
+   12.544,
+   13.269
+  ],
+  [
+   "and",
+   13.369,
+   13.444
+  ],
+  [
+   "transparent.",
+   13.494,
+   14.378666666666666
+  ]
+ ]
+}

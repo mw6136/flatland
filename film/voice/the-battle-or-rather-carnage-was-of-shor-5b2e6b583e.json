@@ -1,0 +1,64 @@
+{
+ "text": "The battle, or rather carnage, was of short duration.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "cff3571f6fac447f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.06533333333333333,
+   0.14033333333333334
+  ],
+  [
+   "battle,",
+   0.19033333333333333,
+   0.7403333333333333
+  ],
+  [
+   "or",
+   0.9103333333333333,
+   1.0353333333333334
+  ],
+  [
+   "rather",
+   1.0853333333333333,
+   1.3853333333333333
+  ],
+  [
+   "carnage,",
+   1.4603333333333333,
+   2.1853333333333333
+  ],
+  [
+   "was",
+   2.3103333333333333,
+   2.4603333333333333
+  ],
+  [
+   "of",
+   2.5103333333333335,
+   2.610333333333333
+  ],
+  [
+   "short",
+   2.7103333333333333,
+   2.985333333333333
+  ],
+  [
+   "duration.",
+   3.0603333333333333,
+   3.9026666666666667
+  ]
+ ]
+}

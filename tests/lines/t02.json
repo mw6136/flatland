@@ -1,0 +1,110 @@
+{
+ "section": "t02",
+ "title": "Of Samples",
+ "note": "The sample scene's lines (film/sample.py): a fake section; every line but the title is a real line of the book (s02.018, s02.019a, s02.019b, s04.010a, s16.088, s16.089, s02.001, s02.007, s02.017, s15.006), so their voices are already in film/voice.",
+ "parts": [
+  {
+   "scene": "SampleA",
+   "first": "t02.000",
+   "last": "t02.006"
+  },
+  {
+   "scene": "SampleB",
+   "first": "t02.007",
+   "last": "t02.010"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "t02.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section two. Of Samples."
+  },
+  {
+   "id": "t02.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "The most common form for the construction of a house is five-sided or pentagonal, as in the annexed figure."
+  },
+  {
+   "id": "t02.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "The two Northern sides RO, OF, constitute the roof, and for the most part have no doors;"
+  },
+  {
+   "id": "t02.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "on the East is a small door for the Women; on the West a much larger one for the Men; the South side or floor is usually doorless."
+  },
+  {
+   "id": "t02.004",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "When her side is turned towards us, we see her as a straight line;"
+  },
+  {
+   "id": "t02.005",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "And a straight Line has how many extremities?",
+   "label": "Sphere."
+  },
+  {
+   "id": "t02.006",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 2.0,
+   "text": "Two.",
+   "label": "I."
+  },
+  {
+   "id": "t02.007",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "As with you, so also with us, there are four points of the compass North, South, East, and West."
+  },
+  {
+   "id": "t02.008",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "In the country, where there are no houses, the trunks of the trees serve as some sort of guide."
+  },
+  {
+   "id": "t02.009",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "But a truce to these painful digressions: let me return to our houses."
+  },
+  {
+   "id": "t02.010",
+   "speaker": "narrator",
+   "kind": "footnote",
+   "para": 5,
+   "pause": 3.0,
+   "text": "But on this, and a thousand other kindred subjects, time forbids me to dwell."
+  }
+ ]
+}

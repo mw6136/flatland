@@ -1,0 +1,149 @@
+{
+ "text": "On the weak and aged, and especially on delicate Females, the force of attraction tells much more heavily than on the robust of the Male Sex,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e2813ac48d805ff1",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "On",
+   0.094,
+   0.219
+  ],
+  [
+   "the",
+   0.219,
+   0.294
+  ],
+  [
+   "weak",
+   0.369,
+   0.644
+  ],
+  [
+   "and",
+   0.694,
+   0.794
+  ],
+  [
+   "aged,",
+   0.919,
+   1.594
+  ],
+  [
+   "and",
+   1.719,
+   1.794
+  ],
+  [
+   "especially",
+   1.819,
+   2.419
+  ],
+  [
+   "on",
+   2.519,
+   2.619
+  ],
+  [
+   "delicate",
+   2.694,
+   3.119
+  ],
+  [
+   "Females,",
+   3.194,
+   4.094
+  ],
+  [
+   "the",
+   4.219,
+   4.294
+  ],
+  [
+   "force",
+   4.369,
+   4.644
+  ],
+  [
+   "of",
+   4.669,
+   4.719
+  ],
+  [
+   "attraction",
+   4.769,
+   5.369
+  ],
+  [
+   "tells",
+   5.444,
+   5.744
+  ],
+  [
+   "much",
+   5.819,
+   6.044
+  ],
+  [
+   "more",
+   6.094,
+   6.219
+  ],
+  [
+   "heavily",
+   6.319,
+   7.044
+  ],
+  [
+   "than",
+   7.144,
+   7.269
+  ],
+  [
+   "on",
+   7.319,
+   7.444
+  ],
+  [
+   "the",
+   7.444,
+   7.519
+  ],
+  [
+   "robust",
+   7.594,
+   8.294
+  ],
+  [
+   "of",
+   8.394,
+   8.494
+  ],
+  [
+   "the",
+   8.494,
+   8.569
+  ],
+  [
+   "Male",
+   8.619,
+   8.894
+  ],
+  [
+   "Sex,",
+   8.994,
+   9.536
+  ]
+ ]
+}

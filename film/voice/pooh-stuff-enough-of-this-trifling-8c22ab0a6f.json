@@ -1,0 +1,49 @@
+{
+ "text": "Pooh! Stuff! Enough of this trifling!",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "40dce9543efcd9a6",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Pooh!",
+   0.1453900709219858,
+   0.35815602836879434
+  ],
+  [
+   "Stuff!",
+   0.8794326241134752,
+   1.3315602836879432
+  ],
+  [
+   "Enough",
+   1.7996453900709222,
+   2.0656028368794326
+  ],
+  [
+   "of",
+   2.0921985815602837,
+   2.145390070921986
+  ],
+  [
+   "this",
+   2.198581560283688,
+   2.3581560283687946
+  ],
+  [
+   "trifling!",
+   2.4113475177304964,
+   3.687943262411348
+  ]
+ ]
+}

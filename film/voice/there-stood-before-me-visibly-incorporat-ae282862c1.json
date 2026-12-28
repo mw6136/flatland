@@ -1,0 +1,109 @@
+{
+ "text": "There stood before me, visibly incorporate, all that I had before inferred, conjectured, dreamed, of perfect Circular beauty.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4f8a848bfaf836c4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "There",
+   0.069,
+   0.219
+  ],
+  [
+   "stood",
+   0.269,
+   0.494
+  ],
+  [
+   "before",
+   0.544,
+   0.919
+  ],
+  [
+   "me,",
+   0.969,
+   1.294
+  ],
+  [
+   "visibly",
+   1.444,
+   1.894
+  ],
+  [
+   "incorporate,",
+   1.969,
+   2.969
+  ],
+  [
+   "all",
+   3.119,
+   3.269
+  ],
+  [
+   "that",
+   3.294,
+   3.369
+  ],
+  [
+   "I",
+   3.419,
+   3.494
+  ],
+  [
+   "had",
+   3.519,
+   3.619
+  ],
+  [
+   "before",
+   3.669,
+   4.094
+  ],
+  [
+   "inferred,",
+   4.144,
+   4.969
+  ],
+  [
+   "conjectured,",
+   5.094,
+   5.844
+  ],
+  [
+   "dreamed,",
+   5.9990000000000006,
+   6.6240000000000006
+  ],
+  [
+   "of",
+   6.724,
+   6.824
+  ],
+  [
+   "perfect",
+   6.899,
+   7.3740000000000006
+  ],
+  [
+   "Circular",
+   7.449,
+   7.849
+  ],
+  [
+   "beauty.",
+   7.899,
+   8.414
+  ]
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "text": "and I rejoiced to think that so insignificant a Creature as I could in some sense be called the Progenitor of so illustrious an offspring.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9e6f6d8f365c0dbc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.069,
+   0.169
+  ],
+  [
+   "I",
+   0.244,
+   0.344
+  ],
+  [
+   "rejoiced",
+   0.394,
+   0.919
+  ],
+  [
+   "to",
+   0.969,
+   0.994
+  ],
+  [
+   "think",
+   1.119,
+   1.644
+  ],
+  [
+   "that",
+   1.744,
+   1.894
+  ],
+  [
+   "so",
+   1.969,
+   2.194
+  ],
+  [
+   "insignificant",
+   2.294,
+   3.044
+  ],
+  [
+   "a",
+   3.044,
+   3.194
+  ],
+  [
+   "Creature",
+   3.194,
+   3.594
+  ],
+  [
+   "as",
+   4.044,
+   4.144
+  ],
+  [
+   "I",
+   4.219,
+   4.344
+  ],
+  [
+   "could",
+   4.419,
+   4.644
+  ],
+  [
+   "in",
+   4.694,
+   4.794
+  ],
+  [
+   "some",
+   4.894,
+   5.144
+  ],
+  [
+   "sense",
+   5.244,
+   5.994
+  ],
+  [
+   "be",
+   6.094,
+   6.194
+  ],
+  [
+   "called",
+   6.294,
+   6.544
+  ],
+  [
+   "the",
+   6.594,
+   6.644
+  ],
+  [
+   "Progenitor",
+   6.694,
+   7.419
+  ],
+  [
+   "of",
+   7.844,
+   7.944
+  ],
+  [
+   "so",
+   8.019,
+   8.219
+  ],
+  [
+   "illustrious",
+   8.269,
+   8.994
+  ],
+  [
+   "an",
+   9.119,
+   9.169
+  ],
+  [
+   "offspring.",
+   9.294,
+   9.898666666666667
+  ]
+ ]
+}

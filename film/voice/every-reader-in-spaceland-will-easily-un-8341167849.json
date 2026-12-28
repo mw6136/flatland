@@ -1,0 +1,124 @@
+{
+ "text": "Every reader in Spaceland will easily understand that my mysterious Guest was speaking the language of truth and even of simplicity.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "14c6b03a321e907c",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Every",
+   0.069,
+   0.344
+  ],
+  [
+   "reader",
+   0.419,
+   0.744
+  ],
+  [
+   "in",
+   0.794,
+   0.894
+  ],
+  [
+   "Spaceland",
+   0.944,
+   1.819
+  ],
+  [
+   "will",
+   1.894,
+   2.069
+  ],
+  [
+   "easily",
+   2.169,
+   2.644
+  ],
+  [
+   "understand",
+   2.694,
+   3.744
+  ],
+  [
+   "that",
+   3.844,
+   3.944
+  ],
+  [
+   "my",
+   3.994,
+   4.144
+  ],
+  [
+   "mysterious",
+   4.194,
+   4.894
+  ],
+  [
+   "Guest",
+   4.969,
+   5.619
+  ],
+  [
+   "was",
+   5.719,
+   5.844
+  ],
+  [
+   "speaking",
+   5.894,
+   6.319
+  ],
+  [
+   "the",
+   6.369,
+   6.444
+  ],
+  [
+   "language",
+   6.494,
+   6.944
+  ],
+  [
+   "of",
+   6.994,
+   7.094
+  ],
+  [
+   "truth",
+   7.169,
+   7.869
+  ],
+  [
+   "and",
+   7.969,
+   8.094
+  ],
+  [
+   "even",
+   8.169,
+   8.444
+  ],
+  [
+   "of",
+   8.494,
+   8.594
+  ],
+  [
+   "simplicity.",
+   8.644,
+   9.450666666666667
+  ]
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "text": "My Lord, your own wisdom has taught me to aspire to One even more great, more beautiful, and more closely approximate to Perfection than yourself.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "de57813039471085",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "My",
+   0.069,
+   0.244
+  ],
+  [
+   "Lord,",
+   0.294,
+   0.719
+  ],
+  [
+   "your",
+   0.819,
+   0.869
+  ],
+  [
+   "own",
+   1.019,
+   1.194
+  ],
+  [
+   "wisdom",
+   1.244,
+   1.669
+  ],
+  [
+   "has",
+   1.719,
+   1.869
+  ],
+  [
+   "taught",
+   1.919,
+   2.094
+  ],
+  [
+   "me",
+   2.119,
+   2.194
+  ],
+  [
+   "to",
+   2.269,
+   2.319
+  ],
+  [
+   "aspire",
+   2.419,
+   3.069
+  ],
+  [
+   "to",
+   3.144,
+   3.169
+  ],
+  [
+   "One",
+   3.269,
+   3.569
+  ],
+  [
+   "even",
+   3.694,
+   3.919
+  ],
+  [
+   "more",
+   3.969,
+   4.094
+  ],
+  [
+   "great,",
+   4.219,
+   4.919
+  ],
+  [
+   "more",
+   5.044,
+   5.169
+  ],
+  [
+   "beautiful,",
+   5.294,
+   6.194
+  ],
+  [
+   "and",
+   6.319,
+   6.394
+  ],
+  [
+   "more",
+   6.444,
+   6.569
+  ],
+  [
+   "closely",
+   6.669,
+   7.069
+  ],
+  [
+   "approximate",
+   7.119,
+   7.819
+  ],
+  [
+   "to",
+   7.894,
+   7.919
+  ],
+  [
+   "Perfection",
+   8.019,
+   8.769
+  ],
+  [
+   "than",
+   8.844,
+   8.969
+  ],
+  [
+   "yourself.",
+   9.019,
+   9.749333333333333
+  ]
+ ]
+}

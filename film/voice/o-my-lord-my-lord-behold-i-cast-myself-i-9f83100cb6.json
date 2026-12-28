@@ -1,0 +1,169 @@
+{
+ "text": "O, my Lord, my Lord, behold, I cast myself in faith upon conjecture, not knowing the facts; and I appeal to your Lordship to confirm or deny my logical anticipations.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e0ffb19366b8f122",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "O,",
+   0.144,
+   0.294
+  ],
+  [
+   "my",
+   0.344,
+   0.494
+  ],
+  [
+   "Lord,",
+   0.544,
+   0.919
+  ],
+  [
+   "my",
+   0.994,
+   1.144
+  ],
+  [
+   "Lord,",
+   1.194,
+   1.444
+  ],
+  [
+   "behold,",
+   1.519,
+   2.269
+  ],
+  [
+   "I",
+   2.419,
+   2.519
+  ],
+  [
+   "cast",
+   2.594,
+   2.869
+  ],
+  [
+   "myself",
+   2.894,
+   3.319
+  ],
+  [
+   "in",
+   3.369,
+   3.469
+  ],
+  [
+   "faith",
+   3.569,
+   3.944
+  ],
+  [
+   "upon",
+   4.019,
+   4.269
+  ],
+  [
+   "conjecture,",
+   4.319,
+   5.294
+  ],
+  [
+   "not",
+   5.444,
+   5.619
+  ],
+  [
+   "knowing",
+   5.669,
+   5.944
+  ],
+  [
+   "the",
+   5.994,
+   6.069
+  ],
+  [
+   "facts;",
+   6.144,
+   6.994
+  ],
+  [
+   "and",
+   7.119,
+   7.194
+  ],
+  [
+   "I",
+   7.244,
+   7.344
+  ],
+  [
+   "appeal",
+   7.394,
+   7.744
+  ],
+  [
+   "to",
+   7.794,
+   7.819
+  ],
+  [
+   "your",
+   7.919,
+   8.019
+  ],
+  [
+   "Lordship",
+   8.119,
+   8.744
+  ],
+  [
+   "to",
+   8.819,
+   8.844
+  ],
+  [
+   "confirm",
+   8.944,
+   9.794
+  ],
+  [
+   "or",
+   9.894,
+   9.944
+  ],
+  [
+   "deny",
+   10.044,
+   10.494
+  ],
+  [
+   "my",
+   10.544,
+   10.694
+  ],
+  [
+   "logical",
+   10.744,
+   11.169
+  ],
+  [
+   "anticipations.",
+   11.244,
+   12.373333333333333
+  ]
+ ]
+}

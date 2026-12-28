@@ -1,0 +1,49 @@
+{
+ "text": "\u201chow little your words have done.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9f8498608a38e596",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201chow",
+   0.1946808510638298,
+   0.3542553191489362
+  ],
+  [
+   "little",
+   0.4074468085106383,
+   0.6734042553191489
+  ],
+  [
+   "your",
+   0.7265957446808512,
+   0.8861702127659574
+  ],
+  [
+   "words",
+   0.9393617021276597,
+   1.2053191489361703
+  ],
+  [
+   "have",
+   1.2319148936170212,
+   1.3382978723404255
+  ],
+  [
+   "done.",
+   1.3914893617021278,
+   2.295744680851064
+  ]
+ ]
+}

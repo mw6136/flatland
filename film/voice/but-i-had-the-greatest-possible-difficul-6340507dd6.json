@@ -1,0 +1,104 @@
+{
+ "text": "But I had the greatest possible difficulty in obtaining any information on points that really interested me;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7e1267db6e22d869",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "I",
+   0.194,
+   0.269
+  ],
+  [
+   "had",
+   0.319,
+   0.444
+  ],
+  [
+   "the",
+   0.469,
+   0.544
+  ],
+  [
+   "greatest",
+   0.619,
+   1.094
+  ],
+  [
+   "possible",
+   1.169,
+   1.619
+  ],
+  [
+   "difficulty",
+   1.669,
+   2.669
+  ],
+  [
+   "in",
+   2.769,
+   2.844
+  ],
+  [
+   "obtaining",
+   2.894,
+   3.369
+  ],
+  [
+   "any",
+   3.444,
+   3.644
+  ],
+  [
+   "information",
+   3.669,
+   4.344
+  ],
+  [
+   "on",
+   4.394,
+   4.544
+  ],
+  [
+   "points",
+   4.619,
+   5.344
+  ],
+  [
+   "that",
+   5.444,
+   5.594
+  ],
+  [
+   "really",
+   5.694,
+   6.094
+  ],
+  [
+   "interested",
+   6.169,
+   6.719
+  ],
+  [
+   "me;",
+   6.769,
+   7.04
+  ]
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "text": "\u201cOf Length,\u201d I ventured to suggest.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9af177281d3291a8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cOf",
+   0.14033333333333334,
+   0.2653333333333333
+  ],
+  [
+   "Length,\u201d",
+   0.3403333333333333,
+   0.8653333333333333
+  ],
+  [
+   "I",
+   1.0153333333333334,
+   1.1153333333333333
+  ],
+  [
+   "ventured",
+   1.1653333333333333,
+   1.5153333333333334
+  ],
+  [
+   "to",
+   1.5653333333333332,
+   1.6403333333333334
+  ],
+  [
+   "suggest.",
+   1.6903333333333332,
+   2.432
+  ]
+ ]
+}

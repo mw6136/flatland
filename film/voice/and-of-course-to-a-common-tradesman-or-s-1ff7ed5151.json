@@ -1,0 +1,174 @@
+{
+ "text": "And of course to a common Tradesman, or Serf, such a sight is almost as unintelligible as it would be to you, my Reader, were you suddenly transported into our country.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d9cea8c4f06006f6",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "And",
+   0.069,
+   0.144
+  ],
+  [
+   "of",
+   0.169,
+   0.244
+  ],
+  [
+   "course",
+   0.319,
+   0.644
+  ],
+  [
+   "to",
+   0.694,
+   0.794
+  ],
+  [
+   "a",
+   0.844,
+   0.894
+  ],
+  [
+   "common",
+   0.969,
+   1.269
+  ],
+  [
+   "Tradesman,",
+   1.344,
+   2.044
+  ],
+  [
+   "or",
+   2.194,
+   2.294
+  ],
+  [
+   "Serf,",
+   2.419,
+   3.119
+  ],
+  [
+   "such",
+   3.294,
+   3.519
+  ],
+  [
+   "a",
+   3.569,
+   3.619
+  ],
+  [
+   "sight",
+   3.719,
+   4.044
+  ],
+  [
+   "is",
+   4.119,
+   4.219
+  ],
+  [
+   "almost",
+   4.294,
+   4.669
+  ],
+  [
+   "as",
+   4.719,
+   4.819
+  ],
+  [
+   "unintelligible",
+   4.894,
+   6.119
+  ],
+  [
+   "as",
+   6.219,
+   6.294
+  ],
+  [
+   "it",
+   6.344,
+   6.394
+  ],
+  [
+   "would",
+   6.444,
+   6.594
+  ],
+  [
+   "be",
+   6.644,
+   6.819
+  ],
+  [
+   "to",
+   6.894,
+   6.969
+  ],
+  [
+   "you,",
+   7.044,
+   7.419
+  ],
+  [
+   "my",
+   7.519,
+   7.694
+  ],
+  [
+   "Reader,",
+   7.744,
+   8.394
+  ],
+  [
+   "were",
+   8.544,
+   8.619
+  ],
+  [
+   "you",
+   8.669,
+   8.794
+  ],
+  [
+   "suddenly",
+   8.894,
+   9.294
+  ],
+  [
+   "transported",
+   9.344,
+   10.169
+  ],
+  [
+   "into",
+   10.219,
+   10.444
+  ],
+  [
+   "our",
+   10.469,
+   10.569
+  ],
+  [
+   "country.",
+   10.619,
+   11.221333333333334
+  ]
+ ]
+}

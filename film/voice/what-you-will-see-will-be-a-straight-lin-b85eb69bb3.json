@@ -1,0 +1,134 @@
+{
+ "text": "what you will see will be a straight line (CBD), of which one half (CB) will be red, and the other (BD) green.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "57062af4892adbd0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "what",
+   0.069,
+   0.169
+  ],
+  [
+   "you",
+   0.219,
+   0.269
+  ],
+  [
+   "will",
+   0.319,
+   0.444
+  ],
+  [
+   "see",
+   0.519,
+   0.669
+  ],
+  [
+   "will",
+   0.769,
+   0.844
+  ],
+  [
+   "be",
+   0.894,
+   0.969
+  ],
+  [
+   "a",
+   0.969,
+   1.144
+  ],
+  [
+   "straight",
+   1.144,
+   1.444
+  ],
+  [
+   "line",
+   1.494,
+   1.944
+  ],
+  [
+   "(CBD),",
+   2.094,
+   2.819
+  ],
+  [
+   "of",
+   3.344,
+   3.444
+  ],
+  [
+   "which",
+   3.444,
+   3.644
+  ],
+  [
+   "one",
+   3.694,
+   3.869
+  ],
+  [
+   "half",
+   3.919,
+   4.219
+  ],
+  [
+   "(CB)",
+   4.319,
+   4.744
+  ],
+  [
+   "will",
+   4.844,
+   4.919
+  ],
+  [
+   "be",
+   4.969,
+   5.044
+  ],
+  [
+   "red,",
+   5.144,
+   5.694
+  ],
+  [
+   "and",
+   5.819,
+   5.894
+  ],
+  [
+   "the",
+   5.919,
+   5.944
+  ],
+  [
+   "other",
+   6.094,
+   6.294
+  ],
+  [
+   "(BD)",
+   6.394,
+   6.744
+  ],
+  [
+   "green.",
+   6.919,
+   7.445333333333333
+  ]
+ ]
+}

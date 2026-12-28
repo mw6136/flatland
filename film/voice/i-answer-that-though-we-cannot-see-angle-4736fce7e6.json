@@ -1,0 +1,104 @@
+{
+ "text": "I answer that though we cannot see angles, we can infer them, and this with great precision.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "09b9c246c50987a8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.094,
+   0.219
+  ],
+  [
+   "answer",
+   0.294,
+   0.719
+  ],
+  [
+   "that",
+   0.769,
+   0.894
+  ],
+  [
+   "though",
+   0.944,
+   1.069
+  ],
+  [
+   "we",
+   1.119,
+   1.194
+  ],
+  [
+   "cannot",
+   1.244,
+   1.569
+  ],
+  [
+   "see",
+   1.644,
+   1.844
+  ],
+  [
+   "angles,",
+   1.919,
+   2.619
+  ],
+  [
+   "we",
+   2.744,
+   2.844
+  ],
+  [
+   "can",
+   2.894,
+   3.019
+  ],
+  [
+   "infer",
+   3.069,
+   3.469
+  ],
+  [
+   "them,",
+   3.519,
+   3.994
+  ],
+  [
+   "and",
+   4.144,
+   4.244
+  ],
+  [
+   "this",
+   4.294,
+   4.844
+  ],
+  [
+   "with",
+   4.919,
+   5.069
+  ],
+  [
+   "great",
+   5.144,
+   5.419
+  ],
+  [
+   "precision.",
+   5.469,
+   6.1866666666666665
+  ]
+ ]
+}

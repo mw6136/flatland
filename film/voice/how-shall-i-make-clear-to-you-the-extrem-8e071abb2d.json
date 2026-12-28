@@ -1,0 +1,119 @@
+{
+ "text": "how shall I make clear to you the extreme difficulty which we in Flatland experience in recognizing one another\u2019s configurations?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6d4ce5917d516964",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "how",
+   0.069,
+   0.244
+  ],
+  [
+   "shall",
+   0.294,
+   0.394
+  ],
+  [
+   "I",
+   0.444,
+   0.494
+  ],
+  [
+   "make",
+   0.544,
+   0.719
+  ],
+  [
+   "clear",
+   0.794,
+   1.069
+  ],
+  [
+   "to",
+   1.144,
+   1.219
+  ],
+  [
+   "you",
+   1.294,
+   1.519
+  ],
+  [
+   "the",
+   1.569,
+   1.669
+  ],
+  [
+   "extreme",
+   1.744,
+   2.219
+  ],
+  [
+   "difficulty",
+   2.269,
+   3.294
+  ],
+  [
+   "which",
+   3.394,
+   3.594
+  ],
+  [
+   "we",
+   3.669,
+   3.844
+  ],
+  [
+   "in",
+   3.919,
+   4.019
+  ],
+  [
+   "Flatland",
+   4.094,
+   4.569
+  ],
+  [
+   "experience",
+   4.644,
+   5.669
+  ],
+  [
+   "in",
+   5.769,
+   5.869
+  ],
+  [
+   "recognizing",
+   5.919,
+   6.719
+  ],
+  [
+   "one",
+   6.819,
+   7.044
+  ],
+  [
+   "another\u2019s",
+   7.094,
+   7.494
+  ],
+  [
+   "configurations?",
+   7.544,
+   8.768
+  ]
+ ]
+}

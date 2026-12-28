@@ -1,0 +1,49 @@
+{
+ "text": "But not easily proved, you mean.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "81b3f3f4f5662e5a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.14148936170212767,
+   0.24787234042553194
+  ],
+  [
+   "not",
+   0.301063829787234,
+   0.4872340425531915
+  ],
+  [
+   "easily",
+   0.5404255319148936,
+   0.8861702127659574
+  ],
+  [
+   "proved,",
+   0.9393617021276597,
+   1.3914893617021278
+  ],
+  [
+   "you",
+   1.5882978723404257,
+   1.668085106382979
+  ],
+  [
+   "mean.",
+   1.7212765957446812,
+   2.678723404255319
+  ]
+ ]
+}

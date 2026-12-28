@@ -1,0 +1,114 @@
+{
+ "text": "the controllers of our conduct and shapers of our destiny, the objects of universal homage and almost of adoration:",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "966efcbb9a24c82a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "the",
+   0.069,
+   0.119
+  ],
+  [
+   "controllers",
+   0.169,
+   0.819
+  ],
+  [
+   "of",
+   0.869,
+   0.944
+  ],
+  [
+   "our",
+   0.969,
+   1.069
+  ],
+  [
+   "conduct",
+   1.144,
+   1.694
+  ],
+  [
+   "and",
+   1.769,
+   1.869
+  ],
+  [
+   "shapers",
+   1.969,
+   2.494
+  ],
+  [
+   "of",
+   2.544,
+   2.619
+  ],
+  [
+   "our",
+   2.644,
+   2.744
+  ],
+  [
+   "destiny,",
+   2.819,
+   3.669
+  ],
+  [
+   "the",
+   3.819,
+   3.919
+  ],
+  [
+   "objects",
+   3.994,
+   4.494
+  ],
+  [
+   "of",
+   4.544,
+   4.644
+  ],
+  [
+   "universal",
+   4.694,
+   5.319
+  ],
+  [
+   "homage",
+   5.369,
+   6.069
+  ],
+  [
+   "and",
+   6.169,
+   6.269
+  ],
+  [
+   "almost",
+   6.319,
+   6.769
+  ],
+  [
+   "of",
+   6.819,
+   6.919
+  ],
+  [
+   "adoration:",
+   6.994,
+   7.808
+  ]
+ ]
+}

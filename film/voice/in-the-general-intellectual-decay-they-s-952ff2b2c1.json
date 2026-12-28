@@ -1,0 +1,94 @@
+{
+ "text": "In the general intellectual decay they still preserved their pristine clearness and strength of understanding.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c031097bb8bf619a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "In",
+   0.069,
+   0.169
+  ],
+  [
+   "the",
+   0.169,
+   0.244
+  ],
+  [
+   "general",
+   0.319,
+   0.769
+  ],
+  [
+   "intellectual",
+   0.869,
+   1.469
+  ],
+  [
+   "decay",
+   1.519,
+   2.319
+  ],
+  [
+   "they",
+   2.419,
+   2.569
+  ],
+  [
+   "still",
+   2.619,
+   2.869
+  ],
+  [
+   "preserved",
+   2.919,
+   3.494
+  ],
+  [
+   "their",
+   3.544,
+   3.694
+  ],
+  [
+   "pristine",
+   3.769,
+   4.244
+  ],
+  [
+   "clearness",
+   4.319,
+   5.094
+  ],
+  [
+   "and",
+   5.194,
+   5.294
+  ],
+  [
+   "strength",
+   5.394,
+   6.044
+  ],
+  [
+   "of",
+   6.144,
+   6.244
+  ],
+  [
+   "understanding.",
+   6.344,
+   7.232
+  ]
+ ]
+}

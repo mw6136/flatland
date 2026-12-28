@@ -1,0 +1,184 @@
+{
+ "text": "Losing patience at what appeared to me intolerable rudeness, I brought my mouth into a position full in front of her mouth so as to intercept her motion, and loudly repeated my question,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d07ac6efc8a9895b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Losing",
+   0.094,
+   0.494
+  ],
+  [
+   "patience",
+   0.569,
+   1.369
+  ],
+  [
+   "at",
+   1.469,
+   1.544
+  ],
+  [
+   "what",
+   1.594,
+   1.719
+  ],
+  [
+   "appeared",
+   1.769,
+   2.169
+  ],
+  [
+   "to",
+   2.219,
+   2.294
+  ],
+  [
+   "me",
+   2.344,
+   2.594
+  ],
+  [
+   "intolerable",
+   2.669,
+   3.344
+  ],
+  [
+   "rudeness,",
+   3.419,
+   4.344
+  ],
+  [
+   "I",
+   4.494,
+   4.594
+  ],
+  [
+   "brought",
+   4.644,
+   4.869
+  ],
+  [
+   "my",
+   4.919,
+   5.069
+  ],
+  [
+   "mouth",
+   5.119,
+   5.619
+  ],
+  [
+   "into",
+   5.694,
+   5.894
+  ],
+  [
+   "a",
+   5.944,
+   5.969
+  ],
+  [
+   "position",
+   6.019,
+   6.544
+  ],
+  [
+   "full",
+   6.669,
+   6.894
+  ],
+  [
+   "in",
+   6.944,
+   7.044
+  ],
+  [
+   "front",
+   7.094,
+   7.269
+  ],
+  [
+   "of",
+   7.294,
+   7.344
+  ],
+  [
+   "her",
+   7.369,
+   7.469
+  ],
+  [
+   "mouth",
+   7.544,
+   8.219
+  ],
+  [
+   "so",
+   8.344,
+   8.444
+  ],
+  [
+   "as",
+   8.494,
+   8.594
+  ],
+  [
+   "to",
+   8.644,
+   8.719
+  ],
+  [
+   "intercept",
+   8.769,
+   9.269
+  ],
+  [
+   "her",
+   9.319,
+   9.419
+  ],
+  [
+   "motion,",
+   9.469,
+   10.294
+  ],
+  [
+   "and",
+   10.444,
+   10.544
+  ],
+  [
+   "loudly",
+   10.619,
+   11.044
+  ],
+  [
+   "repeated",
+   11.094,
+   11.594
+  ],
+  [
+   "my",
+   11.644,
+   11.819
+  ],
+  [
+   "question,",
+   11.869,
+   12.522666666666666
+  ]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "\u201cI come,\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "bd8ba0829900350d",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cI",
+   0.24397163120567378,
+   0.40354609929078017
+  ],
+  [
+   "come,\u201d",
+   0.48333333333333334,
+   1.0152482269503547
+  ]
+ ]
+}

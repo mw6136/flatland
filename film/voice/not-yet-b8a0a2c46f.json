@@ -1,0 +1,29 @@
+{
+ "text": "\u201cNot yet,\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b42da8abb3c6b4e0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cNot",
+   0.27056737588652485,
+   0.5099290780141844
+  ],
+  [
+   "yet,\u201d",
+   0.5897163120567376,
+   1.0152482269503547
+  ]
+ ]
+}

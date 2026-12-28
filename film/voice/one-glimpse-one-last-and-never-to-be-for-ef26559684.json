@@ -1,0 +1,144 @@
+{
+ "text": "One glimpse, one last and never-to-be-forgotten glimpse I had of that dull level wilderness\u2014which was now to become my Universe again\u2014spread out before my eye.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6c123ff28dc61aca",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "One",
+   0.094,
+   0.369
+  ],
+  [
+   "glimpse,",
+   0.444,
+   1.019
+  ],
+  [
+   "one",
+   1.169,
+   1.344
+  ],
+  [
+   "last",
+   1.394,
+   1.994
+  ],
+  [
+   "and",
+   2.069,
+   2.144
+  ],
+  [
+   "never-to-be-forgotten",
+   2.219,
+   3.094
+  ],
+  [
+   "glimpse",
+   3.169,
+   3.744
+  ],
+  [
+   "I",
+   3.844,
+   3.944
+  ],
+  [
+   "had",
+   3.994,
+   4.244
+  ],
+  [
+   "of",
+   4.294,
+   4.344
+  ],
+  [
+   "that",
+   4.394,
+   4.569
+  ],
+  [
+   "dull",
+   4.669,
+   4.944
+  ],
+  [
+   "level",
+   4.994,
+   5.269
+  ],
+  [
+   "wilderness\u2014which",
+   5.344,
+   6.569
+  ],
+  [
+   "was",
+   6.619,
+   6.744
+  ],
+  [
+   "now",
+   6.794,
+   7.069
+  ],
+  [
+   "to",
+   7.119,
+   7.144
+  ],
+  [
+   "become",
+   7.219,
+   7.544
+  ],
+  [
+   "my",
+   7.594,
+   7.744
+  ],
+  [
+   "Universe",
+   7.794,
+   8.244
+  ],
+  [
+   "again\u2014spread",
+   8.294,
+   9.369
+  ],
+  [
+   "out",
+   9.469,
+   9.644
+  ],
+  [
+   "before",
+   9.694,
+   9.969
+  ],
+  [
+   "my",
+   10.044,
+   10.244
+  ],
+  [
+   "eye.",
+   10.469,
+   10.752
+  ]
+ ]
+}

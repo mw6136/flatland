@@ -1,0 +1,59 @@
+{
+ "text": "Sweet rebellion stirred up to result in triumph!",
+ "voice": "KokoroVoice(name='af_nicole', speed=0.92, pitch=1.08, reverb=0.45, reverb_seconds=3.0, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "247bb135d4a3827b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Sweet",
+   0.17623456790123454,
+   0.6160493827160494
+  ],
+  [
+   "rebellion",
+   0.6854938271604938,
+   1.7734567901234566
+  ],
+  [
+   "stirred",
+   1.958641975308642,
+   2.282716049382716
+  ],
+  [
+   "up",
+   2.329012345679012,
+   2.60679012345679
+  ],
+  [
+   "to",
+   2.6993827160493824,
+   2.768827160493827
+  ],
+  [
+   "result",
+   2.8151234567901233,
+   3.579012345679012
+  ],
+  [
+   "in",
+   3.694753086419753,
+   3.7873456790123456
+  ],
+  [
+   "triumph!",
+   3.833641975308642,
+   4.54320987654321
+  ]
+ ]
+}

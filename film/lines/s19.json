@@ -1,0 +1,1032 @@
+{
+ "section": "s19",
+ "title": "How, though the Sphere showed me other mysteries of Spaceland, I still desired more; and what came of it",
+ "parts": [
+  {
+   "scene": "S19A",
+   "first": "s19.000",
+   "last": "s19.030"
+  },
+  {
+   "scene": "S19B",
+   "first": "s19.031a",
+   "last": "s19.074"
+  },
+  {
+   "scene": "S19C",
+   "first": "s19.075a",
+   "last": "s19.112b"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s19.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section nineteen. How, though the Sphere showed me other mysteries of Spaceland, I still desired more; and what came of it."
+  },
+  {
+   "id": "s19.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "When I saw my poor brother led away to imprisonment, I attempted to leap down into the Council Chamber, desiring to intercede on his behalf, or at least bid him farewell."
+  },
+  {
+   "id": "s19.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "But I found that I had no motion of my own."
+  },
+  {
+   "id": "s19.003a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.3,
+   "text": "I absolutely depended on the volition of my Guide, who said in gloomy tones,"
+  },
+  {
+   "id": "s19.003b",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.6,
+   "text": "“Heed not thy brother; haply thou shalt have ample time hereafter to condole with him."
+  },
+  {
+   "id": "s19.004",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "Follow me.”"
+  },
+  {
+   "id": "s19.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.0,
+   "text": "Once more we ascended into space."
+  },
+  {
+   "id": "s19.006a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.2,
+   "text": "“Hitherto,”"
+  },
+  {
+   "id": "s19.006b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.2,
+   "text": "said the Sphere,"
+  },
+  {
+   "id": "s19.006c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "“I have shown you naught save Plane Figures and their interiors."
+  },
+  {
+   "id": "s19.007",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "Now I must introduce you to Solids, and reveal to you the plan upon which they are constructed."
+  },
+  {
+   "id": "s19.008",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "Behold this multitude of movable square cards."
+  },
+  {
+   "id": "s19.009",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "See, I put one on another, not, as you supposed, Northward of the other, but on the other."
+  },
+  {
+   "id": "s19.010",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "Now a second, now a third."
+  },
+  {
+   "id": "s19.011",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "See, I am building up a Solid by a multitude of Squares parallel to one another."
+  },
+  {
+   "id": "s19.012",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.2,
+   "text": "Now the Solid is complete, being as high as it is long and broad, and we call it a Cube.”"
+  },
+  {
+   "id": "s19.013",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "“Pardon me, my Lord,” replied I; “but to my eye the appearance is as of an Irregular Figure whose inside is laid open to the view;"
+  },
+  {
+   "id": "s19.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "in other words, methinks I see no Solid, but a Plane such as we infer in Flatland; only of an Irregularity which betokens some monstrous criminal, so that the very sight of it is painful to my eyes.”"
+  },
+  {
+   "id": "s19.015a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.2,
+   "text": "“True,”"
+  },
+  {
+   "id": "s19.015b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.2,
+   "text": "said the Sphere;"
+  },
+  {
+   "id": "s19.015c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "“it appears to you a Plane, because you are not accustomed to light and shade and perspective;"
+  },
+  {
+   "id": "s19.015d",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "just as in Flatland a Hexagon would appear a Straight Line to one who has not the Art of Sight Recognition."
+  },
+  {
+   "id": "s19.016",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "But in reality it is a Solid, as you shall learn by the sense of Feeling.”"
+  },
+  {
+   "id": "s19.017a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "He then introduced me to the Cube, and I found that this marvelous Being was indeed no Plane, but a Solid;"
+  },
+  {
+   "id": "s19.017b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "and that he was endowed with six plane sides and eight terminal points called solid angles;"
+  },
+  {
+   "id": "s19.018",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "and I remembered the saying of the Sphere that just such a Creature as this would be formed by a Square moving, in Space, parallel to himself:"
+  },
+  {
+   "id": "s19.019",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "and I rejoiced to think that so insignificant a Creature as I could in some sense be called the Progenitor of so illustrious an offspring."
+  },
+  {
+   "id": "s19.020",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 1.2,
+   "text": "But still I could not fully understand the meaning of what my Teacher had told me concerning “light” and “shade” and “perspective”; and I did not hesitate to put my difficulties before him."
+  },
+  {
+   "id": "s19.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Were I to give the Sphere’s explanation of these matters, succinct and clear though it was, it would be tedious to an inhabitant of Space, who knows these things already."
+  },
+  {
+   "id": "s19.022a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.3,
+   "text": "Suffice it, that by his lucid statements, and by changing the position of objects and lights, and by allowing me to feel the several objects and even his own sacred Person,"
+  },
+  {
+   "id": "s19.022b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 1.2,
+   "text": "he at last made all things clear to me, so that I could now readily distinguish between a Circle and a Sphere, a Plane Figure and a Solid."
+  },
+  {
+   "id": "s19.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 1.5,
+   "text": "This was the Climax, the Paradise, of my strange eventful History."
+  },
+  {
+   "id": "s19.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Henceforth I have to relate the story of my miserable Fall:—most miserable, yet surely most undeserved!"
+  },
+  {
+   "id": "s19.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "For why should the thirst for knowledge be aroused, only to be disappointed and punished!"
+  },
+  {
+   "id": "s19.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "My volition shrinks from the painful task of recalling my humiliation;"
+  },
+  {
+   "id": "s19.027a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.3,
+   "text": "yet, like a second Prometheus, I will endure this and worse,"
+  },
+  {
+   "id": "s19.027b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "if by any means I may arouse in the interiors of Plane and Solid Humanity a spirit of rebellion against the Conceit which would limit our Dimensions to Two or Three or any number short of Infinity."
+  },
+  {
+   "id": "s19.028",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Away then with all personal considerations!"
+  },
+  {
+   "id": "s19.029",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Let me continue to the end, as I began, without further digressions or anticipations, pursuing the plain path of dispassionate History."
+  },
+  {
+   "id": "s19.030",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 2.0,
+   "text": "The exact facts, the exact words,—and they are burned in upon my brain,—shall be set down without alteration of an iota; and let my Readers judge between me and Destiny."
+  },
+  {
+   "id": "s19.031a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "The Sphere would willingly have continued his lessons by indoctrinating me in the conformation of all regular Solids, Cylinders, Cones, Pyramids, Pentahedrons, Hexahedrons, Dodecahedrons and Spheres:"
+  },
+  {
+   "id": "s19.031b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "but I ventured to interrupt him."
+  },
+  {
+   "id": "s19.032",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Not that I was wearied of knowledge."
+  },
+  {
+   "id": "s19.033",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 1.2,
+   "text": "On the contrary, I thirsted for yet deeper and fuller drafts than he was offering to me."
+  },
+  {
+   "id": "s19.034",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.8,
+   "text": "“Pardon me,” said I, “O Thou Whom I must no longer address as the Perfection of all Beauty; but let me beg thee to vouchsafe thy servant a sight of thine interior.”"
+  },
+  {
+   "id": "s19.035",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.3,
+   "text": "“My what?”",
+   "label": "Sphere."
+  },
+  {
+   "id": "s19.036",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.5,
+   "text": "“Thine interior: thy stomach, thy intestines.”",
+   "label": "I."
+  },
+  {
+   "id": "s19.037",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "“Whence this ill-timed impertinent request?",
+   "label": "Sphere."
+  },
+  {
+   "id": "s19.038",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.8,
+   "text": "And what mean you by saying that I am no longer the Perfection of all Beauty?”"
+  },
+  {
+   "id": "s19.039",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "My Lord, your own wisdom has taught me to aspire to One even more great, more beautiful, and more closely approximate to Perfection than yourself.",
+   "label": "I."
+  },
+  {
+   "id": "s19.040",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "As you yourself, superior to all Flatland forms, combine many Circles in One, so doubtless there is One above you who combines many Spheres in One Supreme Existence, surpassing even the Solids of Spaceland."
+  },
+  {
+   "id": "s19.041",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "And even as we, who are now in Space, look down on Flatland and see the insides of all things, so of a certainty there is yet above us some higher, purer region, whither thou dost surely purpose to lead me—"
+  },
+  {
+   "id": "s19.042",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "O Thou Whom I shall always call, everywhere and in all Dimensions, my Priest, Philosopher, and Friend—"
+  },
+  {
+   "id": "s19.043a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "some yet more spacious Space, some more dimensionable Dimensionality, from the vantage-ground of which we shall look down together upon the revealed insides of Solid things,"
+  },
+  {
+   "id": "s19.043b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.8,
+   "text": "and where thine own intestines, and those of thy kindred Spheres, will lie exposed to the view of the poor wandering exile from Flatland, to whom so much has already been vouchsafed."
+  },
+  {
+   "id": "s19.044",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "Pooh! Stuff! Enough of this trifling!",
+   "label": "Sphere."
+  },
+  {
+   "id": "s19.047",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.8,
+   "text": "The time is short, and much remains to be done before you are fit to proclaim the Gospel of Three Dimensions to your blind benighted countrymen in Flatland."
+  },
+  {
+   "id": "s19.048",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.45,
+   "text": "Nay, gracious Teacher, deny me not what I know it is in thy power to perform.",
+   "label": "I."
+  },
+  {
+   "id": "s19.049",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.8,
+   "text": "Grant me but one glimpse of thine interior, and I am satisfied forever, remaining henceforth thy docile pupil, thy unemancipable slave, ready to receive all thy teachings and to feed upon the words that fall from thy lips."
+  },
+  {
+   "id": "s19.050",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "Well, then, to content and silence you, let me say at once, I would show you what you wish if I could; but I cannot.",
+   "label": "Sphere."
+  },
+  {
+   "id": "s19.051",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.8,
+   "text": "Would you have me turn my stomach inside out to oblige you?"
+  },
+  {
+   "id": "s19.052",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "But my Lord has shown me the intestines of all my countrymen in the Land of Two Dimensions by taking me with him into the Land of Three.",
+   "label": "I."
+  },
+  {
+   "id": "s19.053a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.3,
+   "text": "What therefore more easy than now to take his servant on a second journey into the blessed region of the Fourth Dimension,"
+  },
+  {
+   "id": "s19.053b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.3,
+   "text": "where I shall look down with him once more upon this land of Three Dimensions,"
+  },
+  {
+   "id": "s19.053c",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.8,
+   "text": "and see the inside of every three-dimensioned house, the secrets of the solid earth, the treasures of the mines in Spaceland, and the intestines of every solid living creature, even of the noble and adorable Spheres."
+  },
+  {
+   "id": "s19.054",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 19,
+   "pause": 0.4,
+   "text": "But where is this land of Four Dimensions?",
+   "label": "Sphere."
+  },
+  {
+   "id": "s19.055",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 20,
+   "pause": 0.6,
+   "text": "I know not: but doubtless my Teacher knows.",
+   "label": "I."
+  },
+  {
+   "id": "s19.056",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 21,
+   "pause": 0.6,
+   "text": "Not I. There is no such land.",
+   "label": "Sphere."
+  },
+  {
+   "id": "s19.057",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 21,
+   "pause": 1.2,
+   "text": "The very idea of it is utterly inconceivable."
+  },
+  {
+   "id": "s19.058",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 22,
+   "pause": 0.45,
+   "text": "Your Lordship tempts his servant to see whether he remembers the revelations imparted to him.",
+   "label": "I."
+  },
+  {
+   "id": "s19.059",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 22,
+   "pause": 0.45,
+   "text": "Trifle not with me, my Lord; I crave, I thirst, for more knowledge."
+  },
+  {
+   "id": "s19.060",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 22,
+   "pause": 0.45,
+   "text": "Doubtless we cannot see that other higher Spaceland now, because we have no eye in our stomachs."
+  },
+  {
+   "id": "s19.061a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 22,
+   "pause": 0.3,
+   "text": "But, just as there was the realm of Flatland, though that poor puny Lineland Monarch could neither turn to left nor right to discern it,"
+  },
+  {
+   "id": "s19.061b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 22,
+   "pause": 0.3,
+   "text": "and just as there was close at hand, and touching my frame, the land of Three Dimensions, though I, blind senseless wretch, had no power to touch it, no eye in my interior to discern it,"
+  },
+  {
+   "id": "s19.061c",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 22,
+   "pause": 0.45,
+   "text": "so of a surety there is a Fourth Dimension, which my Lord perceives with the inner eye of thought."
+  },
+  {
+   "id": "s19.062",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 22,
+   "pause": 0.45,
+   "text": "And that it must exist my Lord himself has taught me."
+  },
+  {
+   "id": "s19.063",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 22,
+   "pause": 1.2,
+   "text": "Or can he have forgotten what he himself imparted to his servant?"
+  },
+  {
+   "id": "s19.064",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 23,
+   "pause": 1.2,
+   "text": "In One Dimension, did not a moving Point produce a Line with two terminal points?"
+  },
+  {
+   "id": "s19.065",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 24,
+   "pause": 1.2,
+   "text": "In Two Dimensions, did not a moving Line produce a Square with four terminal points?"
+  },
+  {
+   "id": "s19.066",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 25,
+   "pause": 1.2,
+   "text": "In Three Dimensions, did not a moving Square produce—did not this eye of mine behold it—that blessed Being, a Cube, with eight terminal points?"
+  },
+  {
+   "id": "s19.067a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 26,
+   "pause": 0.3,
+   "text": "And in Four Dimensions shall not a moving Cube—alas, for Analogy, and alas for the Progress of Truth, if it be not so—"
+  },
+  {
+   "id": "s19.067b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 26,
+   "pause": 1.2,
+   "text": "shall not, I say, the motion of a divine Cube result in a still more divine Organization with sixteen terminal points?"
+  },
+  {
+   "id": "s19.068",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 27,
+   "pause": 0.45,
+   "text": "Behold the infallible confirmation of the Series, 2, 4, 8, 16: is not this a Geometrical Progression?"
+  },
+  {
+   "id": "s19.069",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 27,
+   "pause": 1.2,
+   "text": "Is not this—if I might quote my Lord’s own words—“strictly according to Analogy”?"
+  },
+  {
+   "id": "s19.070",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 28,
+   "pause": 0.45,
+   "text": "Again, was I not taught by my Lord that as in a Line there are two bounding Points, and in a Square there are four bounding Lines, so in a Cube there must be six bounding Squares?"
+  },
+  {
+   "id": "s19.071",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 28,
+   "pause": 0.45,
+   "text": "Behold once more the confirming Series, 2, 4, 6: is not this an Arithmetical Progression?"
+  },
+  {
+   "id": "s19.072a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 28,
+   "pause": 0.3,
+   "text": "And consequently does it not of necessity follow that the more divine offspring of the divine Cube in the Land of Four Dimensions, must have 8 bounding Cubes:"
+  },
+  {
+   "id": "s19.072b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 28,
+   "pause": 1.2,
+   "text": "and is not this also, as my Lord has taught me to believe, “strictly according to Analogy”?"
+  },
+  {
+   "id": "s19.073",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 29,
+   "pause": 0.45,
+   "text": "O, my Lord, my Lord, behold, I cast myself in faith upon conjecture, not knowing the facts; and I appeal to your Lordship to confirm or deny my logical anticipations."
+  },
+  {
+   "id": "s19.074",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 29,
+   "pause": 2.0,
+   "text": "If I am wrong, I yield, and will no longer demand a Fourth Dimension; but, if I am right, my Lord will listen to reason."
+  },
+  {
+   "id": "s19.075a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 30,
+   "pause": 0.3,
+   "text": "I ask therefore, is it, or is it not, the fact, that ere now your countrymen also have witnessed the descent of Beings of a higher order than their own,"
+  },
+  {
+   "id": "s19.075b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 30,
+   "pause": 0.45,
+   "text": "entering closed rooms, even as your Lordship entered mine, without the opening of doors or windows, and appearing and vanishing at will?"
+  },
+  {
+   "id": "s19.076",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 30,
+   "pause": 0.45,
+   "text": "On the reply to this question I am ready to stake everything."
+  },
+  {
+   "id": "s19.077",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 30,
+   "pause": 2.5,
+   "text": "Deny it, and I am henceforth silent. Only vouchsafe an answer."
+  },
+  {
+   "id": "s19.079",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 31,
+   "pause": 0.45,
+   "text": "It is reported so.",
+   "label": "Sphere (after a pause)."
+  },
+  {
+   "id": "s19.081",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 31,
+   "pause": 0.45,
+   "text": "But men are divided in opinion as to the facts."
+  },
+  {
+   "id": "s19.082",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 31,
+   "pause": 0.45,
+   "text": "And even granting the facts, they explain them in different ways."
+  },
+  {
+   "id": "s19.083",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 31,
+   "pause": 0.45,
+   "text": "And in any case, however great may be the number of different explanations, no one has adopted or suggested the theory of a Fourth Dimension."
+  },
+  {
+   "id": "s19.084",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 31,
+   "pause": 0.8,
+   "text": "Therefore, pray have done with this trifling, and let us return to business."
+  },
+  {
+   "id": "s19.085",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 32,
+   "pause": 0.45,
+   "text": "I was certain of it. I was certain that my anticipations would be fulfilled.",
+   "label": "I."
+  },
+  {
+   "id": "s19.087",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 32,
+   "pause": 0.45,
+   "text": "And now have patience with me and answer me yet one more question, best of Teachers!"
+  },
+  {
+   "id": "s19.088",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 32,
+   "pause": 1.0,
+   "text": "Those who have thus appeared—no one knows whence—and have returned—no one knows whither—have they also contracted their sections and vanished somehow into that more Spacious Space, whither I now entreat you to conduct me?"
+  },
+  {
+   "id": "s19.089",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 33,
+   "pause": 0.45,
+   "text": "They have vanished, certainly—if they ever appeared.",
+   "label": "Sphere (moodily)."
+  },
+  {
+   "id": "s19.091",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 33,
+   "pause": 1.0,
+   "text": "But most people say that these visions arose from the thought—you will not understand me—from the brain; from the perturbed angularity of the Seer."
+  },
+  {
+   "id": "s19.092",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 34,
+   "pause": 0.45,
+   "text": "Say they so? Oh, believe them not.",
+   "label": "I."
+  },
+  {
+   "id": "s19.094",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 34,
+   "pause": 0.45,
+   "text": "Or if it indeed be so, that this other Space is really Thoughtland, then take me to that blessed Region where I in Thought shall see the insides of all solid things."
+  },
+  {
+   "id": "s19.095",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 34,
+   "pause": 0.3,
+   "text": "There, before my ravished eye, a Cube, moving in some altogether new direction, but strictly according to Analogy, so as to make every particle of his interior pass through a new kind of Space with a wake of its own—"
+  },
+  {
+   "id": "s19.096",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 34,
+   "pause": 0.45,
+   "text": "shall create a still more perfect perfection than himself, with sixteen terminal Extra-solid angles, and Eight solid Cubes for his Perimeter."
+  },
+  {
+   "id": "s19.097",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 34,
+   "pause": 0.45,
+   "text": "And once there, shall we stay our upward course?"
+  },
+  {
+   "id": "s19.098",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 34,
+   "pause": 0.45,
+   "text": "In that blessed region of Four Dimensions, shall we linger on the threshold of the Fifth, and not enter therein?"
+  },
+  {
+   "id": "s19.099",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 34,
+   "pause": 0.45,
+   "text": "Ah, no! Let us rather resolve that our ambition shall soar with our corporal ascent."
+  },
+  {
+   "id": "s19.101",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 34,
+   "pause": 1.5,
+   "text": "Then, yielding to our intellectual onset, the gates of the Sixth Dimension shall fly open; after that a Seventh, and then an Eighth——"
+  },
+  {
+   "id": "s19.102",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 0.45,
+   "text": "How long I should have continued I know not."
+  },
+  {
+   "id": "s19.103",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 0.45,
+   "text": "In vain did the Sphere, in his voice of thunder, reiterate his commands of silence, and threaten me with the direst penalties if I persisted."
+  },
+  {
+   "id": "s19.104",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 0.45,
+   "text": "Nothing could stem the flood of my ecstatic aspirations."
+  },
+  {
+   "id": "s19.105",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 0.45,
+   "text": "Perhaps I was to blame; but indeed I was intoxicated with the recent drafts of Truth to which he himself had introduced me."
+  },
+  {
+   "id": "s19.106",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 0.6,
+   "text": "However, the end was not long in coming."
+  },
+  {
+   "id": "s19.107",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 0.45,
+   "text": "My words were cut short by a crash outside, and a simultaneous crash inside me, which impelled me through Space with a velocity that precluded speech."
+  },
+  {
+   "id": "s19.108",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 0.45,
+   "text": "Down! down! down!"
+  },
+  {
+   "id": "s19.109",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 0.45,
+   "text": "I was rapidly descending; and I knew that return to Flatland was my doom."
+  },
+  {
+   "id": "s19.110",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 0.6,
+   "text": "One glimpse, one last and never-to-be-forgotten glimpse I had of that dull level wilderness—which was now to become my Universe again—spread out before my eye."
+  },
+  {
+   "id": "s19.111",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 1.5,
+   "text": "Then a darkness."
+  },
+  {
+   "id": "s19.112a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 1.5,
+   "text": "Then a final, all-consummating thunder-peal;"
+  },
+  {
+   "id": "s19.112b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 35,
+   "pause": 3.0,
+   "text": "and, when I came to myself, I was once more a common creeping Square, in my Study at home, listening to the Peace-Cry of my approaching Wife."
+  }
+ ]
+}

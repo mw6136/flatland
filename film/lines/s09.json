@@ -1,0 +1,419 @@
+{
+ "section": "s09",
+ "title": "Of the Universal Color Bill",
+ "parts": [
+  {
+   "scene": "S09A",
+   "first": "s09.000",
+   "last": "s09.017"
+  },
+  {
+   "scene": "S09B",
+   "first": "s09.018",
+   "last": "s09.041"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s09.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section nine. Of the Universal Color Bill."
+  },
+  {
+   "id": "s09.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "But meanwhile the intellectual Arts were fast decaying."
+  },
+  {
+   "id": "s09.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "The Art of Sight Recognition, being no longer needed, was no longer practiced; and the studies of Geometry, Statics, Kinetics, and other kindred subjects, came soon to be considered superfluous, and fell into disrepute and neglect even at our University."
+  },
+  {
+   "id": "s09.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "The inferior Art of Feeling speedily experienced the same fate at our Elementary Schools."
+  },
+  {
+   "id": "s09.004a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "Then the Isosceles classes, asserting that the Specimens were no longer used nor needed, and refusing to pay the customary tribute from the Criminal classes to the service of Education,"
+  },
+  {
+   "id": "s09.004b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.2,
+   "text": "waxed daily more numerous and more insolent on the strength of their immunity from the old burden which had formerly exercised the twofold wholesome effect of at once taming their brutal nature and thinning their excessive numbers."
+  },
+  {
+   "id": "s09.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Year by year the Soldiers and Artisans began more vehemently to assert—and with increasing truth—that there was no great difference between them and the very highest class of Polygons,"
+  },
+  {
+   "id": "s09.006",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "now that they were raised to an equality with the latter, and enabled to grapple with all the difficulties and solve all the problems of life, whether Statical and Kinetical, by the simple process of Color Recognition."
+  },
+  {
+   "id": "s09.007a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.3,
+   "text": "Not content with the natural neglect into which Sight Recognition was falling, they began boldly to demand the legal prohibition of all"
+  },
+  {
+   "id": "s09.007b",
+   "speaker": "crowd",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.3,
+   "text": "“monopolizing and aristocratic Arts”"
+  },
+  {
+   "id": "s09.007c",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "and the consequent abolition of all endowments for the studies of Sight Recognition, Mathematics, and Feeling."
+  },
+  {
+   "id": "s09.008a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Soon, they began to insist that inasmuch as Color, which was a second Nature, had destroyed the need of aristocratic distinctions, the Law should follow in the same path,"
+  },
+  {
+   "id": "s09.008b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "and that henceforth all individuals and all classes should be recognized as absolutely equal and entitled to equal rights."
+  },
+  {
+   "id": "s09.009",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "Finding the higher Orders wavering and undecided, the leaders of the Revolution advanced still further in their requirements, and at last demanded that all classes alike, the Priests and the Women not excepted, should do homage to Color by submitting to be painted."
+  },
+  {
+   "id": "s09.010a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "When it was objected that Priests and Women had no sides,"
+  },
+  {
+   "id": "s09.010b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "they retorted that Nature and Expediency concurred in dictating that the front half of every human being (that is to say, the half containing his eye and mouth) should be distinguishable from his hinder half."
+  },
+  {
+   "id": "s09.011",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "They therefore brought before a general and extraordinary Assembly of all the States of Flatland a Bill proposing that in every Woman the half containing the eye and mouth should be colored red, and the other half green."
+  },
+  {
+   "id": "s09.012",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "The Priests were to be painted in the same way, red being applied to that semicircle in which the eye and mouth formed the middle point; while the other or hinder semicircle was to be colored green."
+  },
+  {
+   "id": "s09.013",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "There was no little cunning in this proposal, which indeed emanated, not from any Isosceles—for no being so degraded would have had angularity enough to appreciate, much less to devise, such a model of state-craft—"
+  },
+  {
+   "id": "s09.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "but from an Irregular Circle who, instead of being destroyed in his childhood, was reserved by a foolish indulgence to bring desolation on his country and destruction on myriads of his followers."
+  },
+  {
+   "id": "s09.015",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "On the one hand the proposition was calculated to bring the Women in all classes over to the side of the Chromatic Innovation."
+  },
+  {
+   "id": "s09.016",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "For by assigning to the Women the same two colors as were assigned to the Priests, the Revolutionists thereby ensured that, in certain positions, every Woman would appear like a Priest, and be treated with corresponding respect and deference—"
+  },
+  {
+   "id": "s09.017",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 2.0,
+   "text": "a prospect that could not fail to attract the Female Sex in a mass."
+  },
+  {
+   "id": "s09.018",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 1.2,
+   "text": "But by some of my Readers the possibility of the identical appearance of Priests and Women, under the new Legislation, may not be recognized; if so, a word or two will make it obvious."
+  },
+  {
+   "id": "s09.019",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Imagine a woman duly decorated, according to the new Code; with the front half (i.e. the half containing eye and mouth) red, and with the hinder half green."
+  },
+  {
+   "id": "s09.020",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Look at her from one side."
+  },
+  {
+   "id": "s09.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 1.2,
+   "text": "Obviously you will see a straight line, half red, half green."
+  },
+  {
+   "id": "s09.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Now imagine a Priest, whose mouth is at M, and whose front semicircle (AMB) is consequently colored red, while his hinder semicircle is green; so that the diameter AB divides the green from the red."
+  },
+  {
+   "id": "s09.023a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "If you contemplate the Great Man so as to have your eye in the same straight line as his dividing diameter (AB),"
+  },
+  {
+   "id": "s09.023b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "what you will see will be a straight line (CBD), of which one half (CB) will be red, and the other (BD) green."
+  },
+  {
+   "id": "s09.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "The whole line (CD) will be rather shorter perhaps than that of a full-sized Woman, and will shade off more rapidly towards its extremities;"
+  },
+  {
+   "id": "s09.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "but the identity of the colors would give you an immediate impression of identity if not Class, making you neglectful of other details."
+  },
+  {
+   "id": "s09.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Bear in mind the decay of Sight Recognition which threatened society at the time of the Color Revolt; add too the certainty that Women would speedily learn to shade off their extremities so as to imitate the Circles;"
+  },
+  {
+   "id": "s09.027",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 1.2,
+   "text": "it must then be surely obvious to you, my dear Reader, that the Color Bill placed us under a great danger of confounding a Priest with a young Woman."
+  },
+  {
+   "id": "s09.028",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "How attractive this prospect must have been to the Frail Sex may readily be imagined."
+  },
+  {
+   "id": "s09.029",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "They anticipated with delight the confusion that would ensue."
+  },
+  {
+   "id": "s09.030",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "At home they might hear political and ecclesiastical secrets intended not for them but for their husbands and brothers, and might even issue commands in the name of a priestly Circle;"
+  },
+  {
+   "id": "s09.031",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "out of doors the striking combination of red and green, without addition of any other colors, would be sure to lead the common people into endless mistakes, and the Women would gain whatever the Circles lost, in the deference of the passers by."
+  },
+  {
+   "id": "s09.032a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "As for the scandal that would befall the Circular Class if the frivolous and unseemly conduct of the Women were imputed to them,"
+  },
+  {
+   "id": "s09.032b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "and as to the consequent subversion of the Constitution, the Female Sex could not be expected to give a thought to these considerations."
+  },
+  {
+   "id": "s09.033",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 1.2,
+   "text": "Even in the households of the Circles, the Women were all in favor of the Universal Color Bill."
+  },
+  {
+   "id": "s09.034",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "The second object aimed at by the Bill was the gradual demoralization of the Circles themselves."
+  },
+  {
+   "id": "s09.035",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "In the general intellectual decay they still preserved their pristine clearness and strength of understanding."
+  },
+  {
+   "id": "s09.036",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "From their earliest childhood, familiarized in their Circular households with the total absence of Color, the Nobles alone preserved the Sacred Art of Sight Recognition, with all the advantages that result from that admirable training of the intellect."
+  },
+  {
+   "id": "s09.037",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 1.2,
+   "text": "Hence, up to the date of the introduction of the Universal Color Bill, the Circles had not only held their own, but even increased their lead of other classes by abstinence from the popular fashion."
+  },
+  {
+   "id": "s09.038a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "Now therefore the artful Irregular whom I described above as the real author of this diabolical Bill, determined at one blow to lower the status of the Hierarchy by forcing them to submit to the pollution of Color,"
+  },
+  {
+   "id": "s09.038b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "and at the same time to destroy their domestic opportunities of training in the Art of Sight Recognition, so as to enfeeble their intellects by depriving them of their pure and colorless homes."
+  },
+  {
+   "id": "s09.039",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "Once subjected to the chromatic taint, every parental and every childish Circle would demoralize each other."
+  },
+  {
+   "id": "s09.040",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "Only in discerning between the Father and the Mother would the Circular infant find problems for the exercise of its understanding—problems too often likely to be corrupted by maternal impostures with the result of shaking the child’s faith in all logical conclusions."
+  },
+  {
+   "id": "s09.041",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 3.0,
+   "text": "Thus by degrees the intellectual luster of the Priestly Order would wane, and the road would then lie open for a total destruction of all Aristocratic Legislature and for the subversion of our Privileged Classes."
+  }
+ ]
+}

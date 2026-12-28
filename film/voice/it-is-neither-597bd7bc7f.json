@@ -1,0 +1,34 @@
+{
+ "text": "\u201cIt is neither,\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6f2bd83bcb644137",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cIt",
+   0.24397163120567378,
+   0.350354609929078
+  ],
+  [
+   "is",
+   0.43014184397163124,
+   0.6163120567375887
+  ],
+  [
+   "neither,\u201d",
+   0.6960992907801419,
+   1.3343971631205673
+  ]
+ ]
+}

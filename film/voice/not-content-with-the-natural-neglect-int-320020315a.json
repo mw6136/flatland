@@ -1,0 +1,129 @@
+{
+ "text": "Not content with the natural neglect into which Sight Recognition was falling, they began boldly to demand the legal prohibition of all",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "fffd86b6eac95942",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Not",
+   0.094,
+   0.294
+  ],
+  [
+   "content",
+   0.344,
+   1.019
+  ],
+  [
+   "with",
+   1.094,
+   1.269
+  ],
+  [
+   "the",
+   1.269,
+   1.344
+  ],
+  [
+   "natural",
+   1.419,
+   1.844
+  ],
+  [
+   "neglect",
+   1.894,
+   2.669
+  ],
+  [
+   "into",
+   2.769,
+   2.944
+  ],
+  [
+   "which",
+   2.994,
+   3.194
+  ],
+  [
+   "Sight",
+   3.269,
+   3.519
+  ],
+  [
+   "Recognition",
+   3.569,
+   4.244
+  ],
+  [
+   "was",
+   4.294,
+   4.469
+  ],
+  [
+   "falling,",
+   4.544,
+   5.344
+  ],
+  [
+   "they",
+   5.469,
+   5.544
+  ],
+  [
+   "began",
+   5.594,
+   5.944
+  ],
+  [
+   "boldly",
+   6.019,
+   6.744
+  ],
+  [
+   "to",
+   6.819,
+   6.844
+  ],
+  [
+   "demand",
+   6.944,
+   7.469
+  ],
+  [
+   "the",
+   7.519,
+   7.594
+  ],
+  [
+   "legal",
+   7.669,
+   7.969
+  ],
+  [
+   "prohibition",
+   8.019,
+   8.744
+  ],
+  [
+   "of",
+   8.819,
+   8.919
+  ],
+  [
+   "all",
+   9.094,
+   9.386666666666667
+  ]
+ ]
+}

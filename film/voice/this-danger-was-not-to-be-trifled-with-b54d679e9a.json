@@ -1,0 +1,59 @@
+{
+ "text": "This danger was not to be trifled with.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "bb8bc0e8f14a73c6",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "This",
+   0.09033333333333333,
+   0.4867619047619048
+  ],
+  [
+   "danger",
+   0.4867619047619048,
+   1.2153333333333334
+  ],
+  [
+   "was",
+   1.2153333333333334,
+   1.4403333333333332
+  ],
+  [
+   "not",
+   1.4403333333333332,
+   1.6903333333333332
+  ],
+  [
+   "to",
+   1.6903333333333332,
+   1.8403333333333334
+  ],
+  [
+   "be",
+   1.8403333333333334,
+   1.9903333333333333
+  ],
+  [
+   "trifled",
+   1.9903333333333333,
+   2.4934583333333333
+  ],
+  [
+   "with.",
+   2.4934583333333333,
+   2.986666666666667
+  ]
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "text": "\u201cDistinction of sides is intended by Nature to imply distinction of colors\u201d",
+ "voice": "KokoroVoice(name='am_michael*0.5+bm_lewis*0.5', speed=1.0, pitch=1.0, reverb=0.3, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "a56b5effa8f0be2e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cDistinction",
+   0.066,
+   0.616
+  ],
+  [
+   "of",
+   0.641,
+   0.716
+  ],
+  [
+   "sides",
+   0.791,
+   1.441
+  ],
+  [
+   "is",
+   1.541,
+   1.641
+  ],
+  [
+   "intended",
+   1.691,
+   2.216
+  ],
+  [
+   "by",
+   2.266,
+   2.441
+  ],
+  [
+   "Nature",
+   2.491,
+   3.216
+  ],
+  [
+   "to",
+   3.316,
+   3.416
+  ],
+  [
+   "imply",
+   3.466,
+   3.941
+  ],
+  [
+   "distinction",
+   3.991,
+   4.516
+  ],
+  [
+   "of",
+   4.541,
+   4.641
+  ],
+  [
+   "colors\u201d",
+   4.716,
+   5.205333333333333
+  ]
+ ]
+}

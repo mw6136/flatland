@@ -1,0 +1,39 @@
+{
+ "text": "cried he in horror,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "06ddb3059e08823e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "cried",
+   0.09033333333333333,
+   0.41533333333333333
+  ],
+  [
+   "he",
+   0.4653333333333333,
+   0.7403333333333333
+  ],
+  [
+   "in",
+   0.8153333333333334,
+   0.9153333333333333
+  ],
+  [
+   "horror,",
+   0.9903333333333333,
+   1.5573333333333332
+  ]
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "text": "Section ten. Of the Suppression of the Chromatic Sedition.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "913f15aa8aa73047",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Section",
+   0.11533333333333333,
+   0.6634236111111111
+  ],
+  [
+   "ten.",
+   0.6634236111111111,
+   1.3770000000000002
+  ],
+  [
+   "Of",
+   1.3770000000000002,
+   1.5834583333333334
+  ],
+  [
+   "the",
+   1.5834583333333334,
+   1.7436145833333334
+  ],
+  [
+   "Suppression",
+   1.7436145833333334,
+   2.7233020833333335
+  ],
+  [
+   "of",
+   2.7233020833333335,
+   2.8193958333333335
+  ],
+  [
+   "the",
+   2.8193958333333335,
+   2.9789444444444446
+  ],
+  [
+   "Chromatic",
+   2.9789444444444446,
+   3.4969603174603177
+  ],
+  [
+   "Sedition.",
+   3.4969603174603177,
+   4.1786666666666665
+  ]
+ ]
+}

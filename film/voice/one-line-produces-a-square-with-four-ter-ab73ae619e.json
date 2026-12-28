@@ -1,0 +1,64 @@
+{
+ "text": "One Line produces a Square with four terminal Points.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "121efa71c54183b0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "One",
+   0.17198581560283688,
+   0.3847517730496454
+  ],
+  [
+   "Line",
+   0.43794326241134757,
+   0.7570921985815603
+  ],
+  [
+   "produces",
+   0.8102836879432626,
+   1.2358156028368794
+  ],
+  [
+   "a",
+   1.2624113475177308,
+   1.2890070921985817
+  ],
+  [
+   "Square",
+   1.3687943262411348,
+   1.8475177304964538
+  ],
+  [
+   "with",
+   1.9273049645390072,
+   2.0602836879432624
+  ],
+  [
+   "four",
+   2.140070921985816,
+   2.352836879432624
+  ],
+  [
+   "terminal",
+   2.4060283687943262,
+   2.8581560283687946
+  ],
+  [
+   "Points.",
+   2.911347517730497,
+   4.028368794326242
+  ]
+ ]
+}

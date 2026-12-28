@@ -1,0 +1,149 @@
+{
+ "text": "the nature of our hills and mines, our trees and vegetables, our seasons and harvests; our Alphabet, and method of writing, adapted to our linear tablets;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "69ccceb5c1525874",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "the",
+   0.069,
+   0.144
+  ],
+  [
+   "nature",
+   0.194,
+   0.569
+  ],
+  [
+   "of",
+   0.619,
+   0.694
+  ],
+  [
+   "our",
+   0.719,
+   0.844
+  ],
+  [
+   "hills",
+   0.894,
+   1.269
+  ],
+  [
+   "and",
+   1.319,
+   1.394
+  ],
+  [
+   "mines,",
+   1.444,
+   2.194
+  ],
+  [
+   "our",
+   2.319,
+   2.469
+  ],
+  [
+   "trees",
+   2.569,
+   3.044
+  ],
+  [
+   "and",
+   3.094,
+   3.169
+  ],
+  [
+   "vegetables,",
+   3.219,
+   4.069
+  ],
+  [
+   "our",
+   4.194,
+   4.344
+  ],
+  [
+   "seasons",
+   4.469,
+   5.044
+  ],
+  [
+   "and",
+   5.094,
+   5.169
+  ],
+  [
+   "harvests;",
+   5.244,
+   6.219
+  ],
+  [
+   "our",
+   6.344,
+   6.494
+  ],
+  [
+   "Alphabet,",
+   6.569,
+   7.269
+  ],
+  [
+   "and",
+   7.369,
+   7.444
+  ],
+  [
+   "method",
+   7.494,
+   7.794
+  ],
+  [
+   "of",
+   7.819,
+   7.894
+  ],
+  [
+   "writing,",
+   7.944,
+   8.669
+  ],
+  [
+   "adapted",
+   8.819,
+   9.294
+  ],
+  [
+   "to",
+   9.344,
+   9.444
+  ],
+  [
+   "our",
+   9.469,
+   9.569
+  ],
+  [
+   "linear",
+   9.619,
+   9.919
+  ],
+  [
+   "tablets;",
+   9.994,
+   10.624
+  ]
+ ]
+}

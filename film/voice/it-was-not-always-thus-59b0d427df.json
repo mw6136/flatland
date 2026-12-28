@@ -1,0 +1,44 @@
+{
+ "text": "It was not always thus.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "57e73fca62c62502",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "It",
+   0.09033333333333333,
+   0.16533333333333333
+  ],
+  [
+   "was",
+   0.19033333333333333,
+   0.31533333333333335
+  ],
+  [
+   "not",
+   0.36533333333333334,
+   0.5903333333333334
+  ],
+  [
+   "always",
+   0.6653333333333333,
+   1.1153333333333333
+  ],
+  [
+   "thus.",
+   1.1903333333333332,
+   1.7706666666666666
+  ]
+ ]
+}

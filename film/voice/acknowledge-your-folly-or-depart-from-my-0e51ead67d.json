@@ -1,0 +1,59 @@
+{
+ "text": "Acknowledge your folly or depart from my dominions.\u201d",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8f76f89c29982ed1",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Acknowledge",
+   0.10384615384615384,
+   0.6086538461538461
+  ],
+  [
+   "your",
+   0.6326923076923077,
+   0.7288461538461538
+  ],
+  [
+   "folly",
+   0.825,
+   1.3057692307692308
+  ],
+  [
+   "or",
+   1.4019230769230768,
+   1.498076923076923
+  ],
+  [
+   "depart",
+   1.5461538461538462,
+   1.9307692307692308
+  ],
+  [
+   "from",
+   1.9788461538461537,
+   2.0749999999999997
+  ],
+  [
+   "my",
+   2.0990384615384614,
+   2.243269230769231
+  ],
+  [
+   "dominions.\u201d",
+   2.291346153846154,
+   3.2205128205128206
+  ]
+ ]
+}

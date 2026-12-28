@@ -1,0 +1,29 @@
+{
+ "text": "\u201cCome death.\u201d",
+ "voice": "KokoroVoice(name='am_fenrir', speed=0.9, pitch=0.9, reverb=0.12, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7f9f9a0fbf285f79",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cCome",
+   0.09222222222222222,
+   0.3144444444444444
+  ],
+  [
+   "death.\u201d",
+   0.37,
+   0.8533333333333333
+  ]
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "text": "But I still heard the Intruder\u2019s voice.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "060d2ab6d81dd38b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "I",
+   0.194,
+   0.294
+  ],
+  [
+   "still",
+   0.369,
+   0.669
+  ],
+  [
+   "heard",
+   0.744,
+   1.219
+  ],
+  [
+   "the",
+   1.294,
+   1.394
+  ],
+  [
+   "Intruder\u2019s",
+   1.444,
+   2.019
+  ],
+  [
+   "voice.",
+   2.094,
+   2.6666666666666665
+  ]
+ ]
+}

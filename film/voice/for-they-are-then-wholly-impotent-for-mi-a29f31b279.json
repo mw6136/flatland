@@ -1,0 +1,169 @@
+{
+ "text": "for they are then wholly impotent for mischief, and will not remember a few minutes hence the incident for which they may be at this moment threatening you with death,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3d4948b4cc7e08ac",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "for",
+   0.069,
+   0.144
+  ],
+  [
+   "they",
+   0.194,
+   0.344
+  ],
+  [
+   "are",
+   0.394,
+   0.444
+  ],
+  [
+   "then",
+   0.494,
+   0.694
+  ],
+  [
+   "wholly",
+   0.794,
+   1.169
+  ],
+  [
+   "impotent",
+   1.244,
+   1.619
+  ],
+  [
+   "for",
+   1.669,
+   1.744
+  ],
+  [
+   "mischief,",
+   1.794,
+   2.694
+  ],
+  [
+   "and",
+   2.819,
+   2.894
+  ],
+  [
+   "will",
+   2.919,
+   2.994
+  ],
+  [
+   "not",
+   3.044,
+   3.244
+  ],
+  [
+   "remember",
+   3.294,
+   3.769
+  ],
+  [
+   "a",
+   3.819,
+   3.869
+  ],
+  [
+   "few",
+   3.944,
+   4.094
+  ],
+  [
+   "minutes",
+   4.119,
+   4.394
+  ],
+  [
+   "hence",
+   4.444,
+   5.119
+  ],
+  [
+   "the",
+   5.219,
+   5.319
+  ],
+  [
+   "incident",
+   5.394,
+   6.094
+  ],
+  [
+   "for",
+   6.169,
+   6.244
+  ],
+  [
+   "which",
+   6.294,
+   6.519
+  ],
+  [
+   "they",
+   6.569,
+   6.719
+  ],
+  [
+   "may",
+   6.769,
+   6.944
+  ],
+  [
+   "be",
+   6.994,
+   7.194
+  ],
+  [
+   "at",
+   7.244,
+   7.294
+  ],
+  [
+   "this",
+   7.344,
+   7.544
+  ],
+  [
+   "moment",
+   7.619,
+   8.144
+  ],
+  [
+   "threatening",
+   8.269,
+   8.719
+  ],
+  [
+   "you",
+   8.769,
+   8.944
+  ],
+  [
+   "with",
+   8.994,
+   9.169
+  ],
+  [
+   "death,",
+   9.244,
+   9.728
+  ]
+ ]
+}

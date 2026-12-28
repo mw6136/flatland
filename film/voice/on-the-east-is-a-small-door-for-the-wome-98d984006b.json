@@ -1,0 +1,159 @@
+{
+ "text": "on the East is a small door for the Women; on the West a much larger one for the Men; the South side or floor is usually doorless.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "2950fcc9e1f728e8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "on",
+   0.094,
+   0.194
+  ],
+  [
+   "the",
+   0.194,
+   0.244
+  ],
+  [
+   "East",
+   0.444,
+   0.769
+  ],
+  [
+   "is",
+   0.844,
+   0.919
+  ],
+  [
+   "a",
+   0.919,
+   1.119
+  ],
+  [
+   "small",
+   1.119,
+   1.444
+  ],
+  [
+   "door",
+   1.519,
+   1.744
+  ],
+  [
+   "for",
+   1.844,
+   1.894
+  ],
+  [
+   "the",
+   1.944,
+   2.019
+  ],
+  [
+   "Women;",
+   2.069,
+   2.719
+  ],
+  [
+   "on",
+   2.894,
+   2.994
+  ],
+  [
+   "the",
+   2.994,
+   3.069
+  ],
+  [
+   "West",
+   3.144,
+   3.694
+  ],
+  [
+   "a",
+   3.694,
+   3.894
+  ],
+  [
+   "much",
+   3.894,
+   4.119
+  ],
+  [
+   "larger",
+   4.169,
+   4.544
+  ],
+  [
+   "one",
+   4.594,
+   4.769
+  ],
+  [
+   "for",
+   4.819,
+   4.869
+  ],
+  [
+   "the",
+   4.919,
+   4.994
+  ],
+  [
+   "Men;",
+   5.044,
+   5.694
+  ],
+  [
+   "the",
+   5.819,
+   5.894
+  ],
+  [
+   "South",
+   5.969,
+   6.244
+  ],
+  [
+   "side",
+   6.319,
+   6.669
+  ],
+  [
+   "or",
+   6.744,
+   6.794
+  ],
+  [
+   "floor",
+   6.944,
+   7.194
+  ],
+  [
+   "is",
+   7.619,
+   7.719
+  ],
+  [
+   "usually",
+   7.794,
+   8.244
+  ],
+  [
+   "doorless.",
+   8.319,
+   8.96
+  ]
+ ]
+}

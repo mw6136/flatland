@@ -1,0 +1,479 @@
+{
+ "section": "s17",
+ "title": "How the Sphere, having in vain tried words, resorted to deeds",
+ "parts": [
+  {
+   "scene": "S17",
+   "first": "s17.000",
+   "last": "s17.061"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s17.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section seventeen. How the Sphere, having in vain tried words, resorted to deeds."
+  },
+  {
+   "id": "s17.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "It was in vain."
+  },
+  {
+   "id": "s17.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "I brought my hardest right angle into violent collision with the Stranger, pressing on him with a force sufficient to have destroyed any ordinary Circle:"
+  },
+  {
+   "id": "s17.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "but I could feel him slowly and unarrestably slipping from my contact; not edging to the right nor to the left, but moving somehow out of the world and vanishing to nothing."
+  },
+  {
+   "id": "s17.004",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.0,
+   "text": "Soon there was a blank."
+  },
+  {
+   "id": "s17.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "But I still heard the Intruder’s voice."
+  },
+  {
+   "id": "s17.006",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "Why will you refuse to listen to reason?",
+   "label": "Sphere."
+  },
+  {
+   "id": "s17.007",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "I had hoped to find in you—as being a man of sense and an accomplished mathematician—a fit apostle for the Gospel of the Three Dimensions, which I am allowed to preach once only in a thousand years:"
+  },
+  {
+   "id": "s17.008b",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "but now I know not how to convince you."
+  },
+  {
+   "id": "s17.009",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.2,
+   "text": "Stay, I have it. Deeds, and not words, shall proclaim the truth. Listen, my friend."
+  },
+  {
+   "id": "s17.012",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "I have told you I can see from my position in Space the inside of all things that you consider closed."
+  },
+  {
+   "id": "s17.013",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "For example, I see in yonder cupboard near which you are standing, several of what you call boxes (but like everything else in Flatland, they have no tops nor bottoms) full of money; I see also two tablets of accounts."
+  },
+  {
+   "id": "s17.014",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "I am about to descend into that cupboard and to bring you one of those tablets."
+  },
+  {
+   "id": "s17.015",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "I saw you lock the cupboard half an hour ago, and I know you have the key in your possession."
+  },
+  {
+   "id": "s17.016",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "But I descend from Space; the doors, you see, remain unmoved."
+  },
+  {
+   "id": "s17.017",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Now I am in the cupboard and am taking the tablet."
+  },
+  {
+   "id": "s17.018",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Now I have it."
+  },
+  {
+   "id": "s17.019",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "Now I ascend with it."
+  },
+  {
+   "id": "s17.020",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "I rushed to the closet and dashed the door open."
+  },
+  {
+   "id": "s17.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "One of the tablets was gone."
+  },
+  {
+   "id": "s17.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "With a mocking laugh, the Stranger appeared in the other corner of the room, and at the same time the tablet appeared upon the floor."
+  },
+  {
+   "id": "s17.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "I took it up. There could be no doubt—it was the missing tablet."
+  },
+  {
+   "id": "s17.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.3,
+   "text": "I groaned with horror, doubting whether I was not out of my senses; but the Stranger continued:"
+  },
+  {
+   "id": "s17.026a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "“Surely you must now see that my explanation, and no other, suits the phenomena"
+  },
+  {
+   "id": "s17.026b",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "What you call Solid things are really superficial; what you call Space is really nothing but a great Plane."
+  },
+  {
+   "id": "s17.027",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "I am in Space, and look down upon the insides of the things of which you only see the outsides."
+  },
+  {
+   "id": "s17.028",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "You could leave this Plane yourself, if you could but summon up the necessary volition."
+  },
+  {
+   "id": "s17.029",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "A slight upward or downward motion would enable you to see all that I can see."
+  },
+  {
+   "id": "s17.030",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "“The higher I mount, and the further I go from your Plane, the more I can see, though of course I see it on a smaller scale."
+  },
+  {
+   "id": "s17.031",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "For example, I am ascending; now I can see your neighbor the Hexagon and his family in their several apartments;"
+  },
+  {
+   "id": "s17.032",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "now I see the inside of the Theater, ten doors off, from which the audience is only just departing; and on the other side a Circle in his study, sitting at his books."
+  },
+  {
+   "id": "s17.033",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "Now I shall come back to you."
+  },
+  {
+   "id": "s17.034",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "And, as a crowning proof, what do you say to my giving you a touch, just the least touch, in your stomach?"
+  },
+  {
+   "id": "s17.035",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 6,
+   "pause": 1.2,
+   "text": "It will not seriously injure you, and the slight pain you may suffer cannot be compared with the mental benefit you will receive.”"
+  },
+  {
+   "id": "s17.036",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Before I could utter a word of remonstrance, I felt a shooting pain in my inside, and a demoniacal laugh seemed to issue from within me."
+  },
+  {
+   "id": "s17.037a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.3,
+   "text": "A moment afterwards the sharp agony had ceased, leaving nothing but a dull ache behind, and the Stranger began to reappear, saying, as he gradually increased in size,"
+  },
+  {
+   "id": "s17.037b",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "“There, I have not hurt you much, have I?"
+  },
+  {
+   "id": "s17.038",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 7,
+   "pause": 1.2,
+   "text": "If you are not convinced now, I don’t know what will convince you. What say you?”"
+  },
+  {
+   "id": "s17.040",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "My resolution was taken. It seemed intolerable that I should endure existence subject to the arbitrary visitations of a Magician who could thus play tricks with one’s very stomach."
+  },
+  {
+   "id": "s17.042",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 1.2,
+   "text": "If only I could in any way manage to pin him against the wall till help came!"
+  },
+  {
+   "id": "s17.043",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Once more I dashed my hardest angle against him, at the same time alarming the whole household by my cries for aid."
+  },
+  {
+   "id": "s17.044",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "I believe, at the moment of my onset, the Stranger had sunk below our Plane, and really found difficulty in rising."
+  },
+  {
+   "id": "s17.045",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 1.2,
+   "text": "In any case he remained motionless, while I, hearing, as I thought, the sound of some help approaching, pressed against him with redoubled vigor, and continued to shout for assistance."
+  },
+  {
+   "id": "s17.046",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "A convulsive shudder ran through the Sphere."
+  },
+  {
+   "id": "s17.047a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.3,
+   "text": "“This must not be,”"
+  },
+  {
+   "id": "s17.047b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.3,
+   "text": "I thought I heard him say;"
+  },
+  {
+   "id": "s17.047c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "“either he must listen to reason, or I must have recourse to the last resource of civilization.”"
+  },
+  {
+   "id": "s17.048a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.3,
+   "text": "Then, addressing me in a louder tone, he hurriedly exclaimed,"
+  },
+  {
+   "id": "s17.048b",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "“Listen: no stranger must witness what you have witnessed."
+  },
+  {
+   "id": "s17.049",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "Send your Wife back at once, before she enters the apartment."
+  },
+  {
+   "id": "s17.050",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "The Gospel of Three Dimensions must not be thus frustrated."
+  },
+  {
+   "id": "s17.051",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "Not thus must the fruits of one thousand years of waiting be thrown away. I hear her coming."
+  },
+  {
+   "id": "s17.053",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.6,
+   "text": "Back! back! Away from me, or you must go with me—whither you know not—into the Land of Three Dimensions!”"
+  },
+  {
+   "id": "s17.055",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.5,
+   "text": "“Fool! Madman! Irregular!” I exclaimed; “never will I release thee; thou shalt pay the penalty of thine impostures.”"
+  },
+  {
+   "id": "s17.059",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.3,
+   "text": "“Ha! Is it come to this?”"
+  },
+  {
+   "id": "s17.060b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.3,
+   "text": "thundered the Stranger:"
+  },
+  {
+   "id": "s17.060c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "“then meet your fate: out of your Plane you go."
+  },
+  {
+   "id": "s17.061",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 12,
+   "pause": 3.0,
+   "text": "Once, twice, thrice! ’Tis done!”"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "text": "\u201cHe is no such thing,\u201d",
+ "voice": "KokoroVoice(name='bf_emma', speed=0.88, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "af4bbb9b326060cd",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cHe",
+   0.16166666666666665,
+   0.26166666666666666
+  ],
+  [
+   "is",
+   0.33666666666666667,
+   0.43666666666666665
+  ],
+  [
+   "no",
+   0.4866666666666667,
+   0.6616666666666666
+  ],
+  [
+   "such",
+   0.7116666666666667,
+   0.9616666666666667
+  ],
+  [
+   "thing,\u201d",
+   1.0116666666666667,
+   1.664
+  ]
+ ]
+}

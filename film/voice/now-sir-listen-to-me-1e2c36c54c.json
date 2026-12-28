@@ -1,0 +1,44 @@
+{
+ "text": "Now, Sir; listen to me.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "945b99d4abbbdaf8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Now,",
+   0.22127659574468087,
+   0.5404255319148936
+  ],
+  [
+   "Sir;",
+   0.6468085106382979,
+   0.8861702127659574
+  ],
+  [
+   "listen",
+   0.9659574468085107,
+   1.2585106382978726
+  ],
+  [
+   "to",
+   1.3117021276595746,
+   1.3914893617021278
+  ],
+  [
+   "me.",
+   1.44468085106383,
+   2.295744680851064
+  ]
+ ]
+}

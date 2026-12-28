@@ -1,0 +1,242 @@
+{
+ "section": "s01",
+ "title": "Of the Nature of Flatland",
+ "parts": [
+  {
+   "scene": "S01",
+   "first": "s01.000",
+   "last": "s01.030"
+  }
+ ],
+ "unspoken": [
+  "FLATLAND",
+  "PART I",
+  "THIS WORLD"
+ ],
+ "lines": [
+  {
+   "id": "s01.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section one. Of the Nature of Flatland."
+  },
+  {
+   "id": "s01.004",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "I CALL our world Flatland, not because we call it so, but to make its nature clearer to you, my happy readers, who are privileged to live in Space."
+  },
+  {
+   "id": "s01.005a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Imagine a vast sheet of paper on which straight Lines, Triangles, Squares, Pentagons, Hexagons, and other figures, instead of remaining fixed in their places, move freely about, on or in the surface,"
+  },
+  {
+   "id": "s01.005b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "but without the power of rising above or sinking below it, very much like shadows—only hard and with luminous edges—and you will then have a pretty correct notion of my country and countrymen."
+  },
+  {
+   "id": "s01.007",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "Alas, a few years ago, I should have said “my universe”: but now my mind has been opened to higher views of things."
+  },
+  {
+   "id": "s01.008",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "In such a country, you will perceive at once that it is impossible that there should be anything of what you call a “solid” kind;"
+  },
+  {
+   "id": "s01.009",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "but I dare say you will suppose that we could at least distinguish by sight the Triangles Squares and other figures moving about as I have described them."
+  },
+  {
+   "id": "s01.010",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "On the contrary, we could see nothing of the kind, not at least so as to distinguish one figure from another."
+  },
+  {
+   "id": "s01.011",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 1.2,
+   "text": "Nothing was visible, nor could be visible, to us, except straight Lines; and the necessity of this I will speedily demonstrate."
+  },
+  {
+   "id": "s01.012",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 1.2,
+   "text": "Place a penny on the middle of one of your tables in Space; and leaning over it, look down upon it. It will appear a circle."
+  },
+  {
+   "id": "s01.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "But now, drawing back to the edge of the table, gradually lower your eye (thus bringing yourself more and more into the condition of the inhabitants of Flatland), and you will find the penny becoming more and more oval to your view;"
+  },
+  {
+   "id": "s01.015a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "and at last when you have placed your eye exactly on the edge of the table (so that you are, as it were, actually a Flatland citizen)"
+  },
+  {
+   "id": "s01.015b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 1.2,
+   "text": "the penny will then have ceased to appear oval at all, and will have become, so far as you can see, a straight line."
+  },
+  {
+   "id": "s01.016",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "The same thing would happen if you were to treat in the same way a Triangle, or Square, or any other figure cut out of pasteboard."
+  },
+  {
+   "id": "s01.017",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "As soon as you look at it with your eye on the edge of the table, you will find that it ceases to appear to you a figure, and that it becomes in appearance a straight line."
+  },
+  {
+   "id": "s01.018",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Take for example an equilateral Triangle—who represents with us a Tradesman of the respectable class."
+  },
+  {
+   "id": "s01.019",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "Fig. 1 represents the Tradesman as you would see him while you were bending over him from above;"
+  },
+  {
+   "id": "s01.020",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "figs. 2 and 3 represent the Tradesman, as you would see him if your eye were close to the level, or all but on the level of the table;"
+  },
+  {
+   "id": "s01.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 1.2,
+   "text": "and if your eye were quite on the level of the table (and that is how we see him in Flatland) you would see nothing but a straight line."
+  },
+  {
+   "id": "s01.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "When I was in Spaceland I heard that your sailors have very similar experiences while they traverse your seas and discern some distant island or coast lying on the horizon."
+  },
+  {
+   "id": "s01.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "The far-off land may have bays, forelands, angles in and out to any number and extent;"
+  },
+  {
+   "id": "s01.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 1.2,
+   "text": "yet at a distance you see none of these (unless indeed your sun shines bright upon them revealing the projections and retirements by means of light and shade), nothing but a gray unbroken line upon the water."
+  },
+  {
+   "id": "s01.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "Well, that is just what we see when one of our triangular or other acquaintances comes towards us in Flatland."
+  },
+  {
+   "id": "s01.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "As there is neither sun with us, nor any light of such a kind as to make shadows, we have none of the helps to the sight that you have in Spaceland."
+  },
+  {
+   "id": "s01.027",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "If our friend comes close to us we see his line becomes larger; if he leaves us it becomes smaller:"
+  },
+  {
+   "id": "s01.028",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 1.2,
+   "text": "but still he looks like a straight line; be he a Triangle, Square, Pentagon, Hexagon, Circle, what you will—a straight Line he looks and nothing else."
+  },
+  {
+   "id": "s01.029",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "You may perhaps ask how under these disadvantageous circumstances we are able to distinguish our friends from one another: but the answer to this very natural question will be more fitly and easily given when I come to describe the inhabitants of Flatland."
+  },
+  {
+   "id": "s01.030",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 3.0,
+   "text": "For the present let me defer this subject, and say a word or two about the climate and houses in our country."
+  }
+ ]
+}

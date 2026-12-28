@@ -1,0 +1,114 @@
+{
+ "text": "The most common form for the construction of a house is five-sided or pentagonal, as in the annexed figure.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f6a6ce0ab6a7fc27",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.119
+  ],
+  [
+   "most",
+   0.169,
+   0.419
+  ],
+  [
+   "common",
+   0.494,
+   0.794
+  ],
+  [
+   "form",
+   0.894,
+   1.269
+  ],
+  [
+   "for",
+   1.319,
+   1.369
+  ],
+  [
+   "the",
+   1.419,
+   1.494
+  ],
+  [
+   "construction",
+   1.544,
+   2.144
+  ],
+  [
+   "of",
+   2.244,
+   2.294
+  ],
+  [
+   "a",
+   2.294,
+   2.394
+  ],
+  [
+   "house",
+   2.394,
+   3.069
+  ],
+  [
+   "is",
+   3.194,
+   3.319
+  ],
+  [
+   "five-sided",
+   3.419,
+   4.269
+  ],
+  [
+   "or",
+   4.369,
+   4.419
+  ],
+  [
+   "pentagonal,",
+   4.519,
+   5.569
+  ],
+  [
+   "as",
+   5.744,
+   5.869
+  ],
+  [
+   "in",
+   5.919,
+   6.019
+  ],
+  [
+   "the",
+   6.019,
+   6.069
+  ],
+  [
+   "annexed",
+   6.269,
+   6.794
+  ],
+  [
+   "figure.",
+   6.869,
+   7.296
+  ]
+ ]
+}

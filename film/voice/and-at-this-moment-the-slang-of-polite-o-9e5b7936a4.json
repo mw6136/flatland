@@ -1,0 +1,119 @@
+{
+ "text": "and at this moment the \u201cslang\u201d of polite or fast society in the upper classes sanctions such a barbarism as",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ab2a34e2f3238797",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.069,
+   0.144
+  ],
+  [
+   "at",
+   0.169,
+   0.219
+  ],
+  [
+   "this",
+   0.269,
+   0.444
+  ],
+  [
+   "moment",
+   0.494,
+   1.144
+  ],
+  [
+   "the",
+   1.244,
+   1.319
+  ],
+  [
+   "\u201cslang\u201d",
+   1.444,
+   1.969
+  ],
+  [
+   "of",
+   2.069,
+   2.169
+  ],
+  [
+   "polite",
+   2.219,
+   2.694
+  ],
+  [
+   "or",
+   2.769,
+   2.819
+  ],
+  [
+   "fast",
+   2.969,
+   3.269
+  ],
+  [
+   "society",
+   3.319,
+   4.194
+  ],
+  [
+   "in",
+   4.294,
+   4.394
+  ],
+  [
+   "the",
+   4.394,
+   4.444
+  ],
+  [
+   "upper",
+   4.594,
+   4.744
+  ],
+  [
+   "classes",
+   4.794,
+   5.344
+  ],
+  [
+   "sanctions",
+   5.444,
+   6.094
+  ],
+  [
+   "such",
+   6.169,
+   6.394
+  ],
+  [
+   "a",
+   6.394,
+   6.544
+  ],
+  [
+   "barbarism",
+   6.544,
+   7.244
+  ],
+  [
+   "as",
+   7.369,
+   7.722666666666667
+  ]
+ ]
+}

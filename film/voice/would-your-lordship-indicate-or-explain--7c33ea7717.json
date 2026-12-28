@@ -1,0 +1,109 @@
+{
+ "text": "Would your Lordship indicate or explain to me in what direction is the Third Dimension, unknown to me?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b603f31d98713b9e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Would",
+   0.069,
+   0.194
+  ],
+  [
+   "your",
+   0.244,
+   0.394
+  ],
+  [
+   "Lordship",
+   0.444,
+   0.919
+  ],
+  [
+   "indicate",
+   0.969,
+   1.544
+  ],
+  [
+   "or",
+   1.644,
+   1.794
+  ],
+  [
+   "explain",
+   1.869,
+   2.344
+  ],
+  [
+   "to",
+   2.394,
+   2.469
+  ],
+  [
+   "me",
+   2.519,
+   2.994
+  ],
+  [
+   "in",
+   3.094,
+   3.169
+  ],
+  [
+   "what",
+   3.219,
+   3.344
+  ],
+  [
+   "direction",
+   3.394,
+   4.094
+  ],
+  [
+   "is",
+   4.169,
+   4.269
+  ],
+  [
+   "the",
+   4.319,
+   4.394
+  ],
+  [
+   "Third",
+   4.519,
+   4.819
+  ],
+  [
+   "Dimension,",
+   4.869,
+   5.794
+  ],
+  [
+   "unknown",
+   5.994,
+   6.519
+  ],
+  [
+   "to",
+   6.569,
+   6.644
+  ],
+  [
+   "me?",
+   6.694,
+   7.04
+  ]
+ ]
+}

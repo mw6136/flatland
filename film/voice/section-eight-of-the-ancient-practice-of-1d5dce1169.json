@@ -1,0 +1,59 @@
+{
+ "text": "Section eight. Of the Ancient Practice of Painting.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "32b52343182d0c55",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Section",
+   0.11166666666666666,
+   0.6116666666666667
+  ],
+  [
+   "eight.",
+   0.6116666666666667,
+   1.4350595238095238
+  ],
+  [
+   "Of",
+   1.4350595238095238,
+   1.5529166666666667
+  ],
+  [
+   "the",
+   1.5529166666666667,
+   1.722687074829932
+  ],
+  [
+   "Ancient",
+   1.722687074829932,
+   2.112482993197279
+  ],
+  [
+   "Practice",
+   2.112482993197279,
+   2.6091666666666664
+  ],
+  [
+   "of",
+   2.6091666666666664,
+   2.761061224489796
+  ],
+  [
+   "Painting.",
+   2.761061224489796,
+   3.452
+  ]
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "text": "That honorable ambition would now have to be sacrificed.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "484fa4ccafd7e176",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "That",
+   0.069,
+   0.40111436170212766
+  ],
+  [
+   "honorable",
+   0.40111436170212766,
+   0.9426322188449848
+  ],
+  [
+   "ambition",
+   0.9426322188449848,
+   1.9152765957446807
+  ],
+  [
+   "would",
+   1.9152765957446807,
+   2.3181134751773054
+  ],
+  [
+   "now",
+   2.3181134751773054,
+   2.591340425531915
+  ],
+  [
+   "have",
+   2.591340425531915,
+   2.875382978723404
+  ],
+  [
+   "to",
+   2.875382978723404,
+   3.028042553191489
+  ],
+  [
+   "be",
+   3.028042553191489,
+   3.191936170212766
+  ],
+  [
+   "sacrificed.",
+   3.191936170212766,
+   4.032
+  ]
+ ]
+}

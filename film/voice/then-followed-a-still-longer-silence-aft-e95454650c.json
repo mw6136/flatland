@@ -1,0 +1,79 @@
+{
+ "text": "Then followed a still longer silence, after which he continued our dialogue.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6ec0ced06eb734f1",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Then",
+   0.069,
+   0.269
+  ],
+  [
+   "followed",
+   0.369,
+   0.819
+  ],
+  [
+   "a",
+   0.894,
+   0.944
+  ],
+  [
+   "still",
+   1.044,
+   1.369
+  ],
+  [
+   "longer",
+   1.444,
+   1.719
+  ],
+  [
+   "silence,",
+   1.819,
+   2.619
+  ],
+  [
+   "after",
+   2.744,
+   2.994
+  ],
+  [
+   "which",
+   3.044,
+   3.219
+  ],
+  [
+   "he",
+   3.269,
+   3.344
+  ],
+  [
+   "continued",
+   3.394,
+   4.044
+  ],
+  [
+   "our",
+   4.094,
+   4.194
+  ],
+  [
+   "dialogue.",
+   4.244,
+   4.928
+  ]
+ ]
+}

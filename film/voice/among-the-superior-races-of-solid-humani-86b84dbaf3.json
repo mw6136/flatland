@@ -1,0 +1,54 @@
+{
+ "text": "Among the Superior Races Of SOLID HUMANITY",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c2d788e2a8bb3f1d",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Among",
+   0.09033333333333333,
+   0.31533333333333335
+  ],
+  [
+   "the",
+   0.3403333333333333,
+   0.3903333333333333
+  ],
+  [
+   "Superior",
+   0.4653333333333333,
+   1.1153333333333333
+  ],
+  [
+   "Races",
+   1.1653333333333333,
+   1.9653333333333334
+  ],
+  [
+   "Of",
+   2.0653333333333332,
+   2.1653333333333333
+  ],
+  [
+   "SOLID",
+   2.2653333333333334,
+   2.590333333333333
+  ],
+  [
+   "HUMANITY",
+   2.6653333333333333,
+   3.498666666666667
+  ]
+ ]
+}

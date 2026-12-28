@@ -1,0 +1,149 @@
+{
+ "text": "With them therefore the Law of Nature does not hold; and the son of an Isosceles (i.e. a Triangle with two sides equal) remains Isosceles still.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e27c96022cffe190",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "With",
+   0.069,
+   0.194
+  ],
+  [
+   "them",
+   0.244,
+   0.444
+  ],
+  [
+   "therefore",
+   0.494,
+   0.869
+  ],
+  [
+   "the",
+   0.969,
+   1.044
+  ],
+  [
+   "Law",
+   1.094,
+   1.269
+  ],
+  [
+   "of",
+   1.344,
+   1.419
+  ],
+  [
+   "Nature",
+   1.469,
+   2.019
+  ],
+  [
+   "does",
+   2.119,
+   2.294
+  ],
+  [
+   "not",
+   2.294,
+   2.519
+  ],
+  [
+   "hold;",
+   2.594,
+   3.394
+  ],
+  [
+   "and",
+   3.519,
+   3.594
+  ],
+  [
+   "the",
+   3.619,
+   3.669
+  ],
+  [
+   "son",
+   3.769,
+   3.994
+  ],
+  [
+   "of",
+   4.094,
+   4.144
+  ],
+  [
+   "an",
+   4.194,
+   4.244
+  ],
+  [
+   "Isosceles",
+   4.319,
+   5.444
+  ],
+  [
+   "(i.e.",
+   5.519,
+   5.769
+  ],
+  [
+   "a",
+   5.769,
+   5.944
+  ],
+  [
+   "Triangle",
+   5.944,
+   6.569
+  ],
+  [
+   "with",
+   6.619,
+   6.744
+  ],
+  [
+   "two",
+   6.819,
+   6.944
+  ],
+  [
+   "sides",
+   7.069,
+   7.444
+  ],
+  [
+   "equal)",
+   7.569,
+   8.219
+  ],
+  [
+   "remains",
+   8.344,
+   8.869
+  ],
+  [
+   "Isosceles",
+   8.969,
+   9.694
+  ],
+  [
+   "still.",
+   9.794,
+   10.282666666666668
+  ]
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "text": "And has this Creature sides, as well as angles or what you call \u201cterminal Points?\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d7331164f7c8ec12",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "And",
+   0.069,
+   0.169
+  ],
+  [
+   "has",
+   0.219,
+   0.419
+  ],
+  [
+   "this",
+   0.469,
+   0.669
+  ],
+  [
+   "Creature",
+   0.744,
+   1.094
+  ],
+  [
+   "sides,",
+   1.169,
+   1.869
+  ],
+  [
+   "as",
+   1.994,
+   2.094
+  ],
+  [
+   "well",
+   2.144,
+   2.294
+  ],
+  [
+   "as",
+   2.319,
+   2.419
+  ],
+  [
+   "angles",
+   2.494,
+   3.069
+  ],
+  [
+   "or",
+   3.144,
+   3.244
+  ],
+  [
+   "what",
+   3.294,
+   3.419
+  ],
+  [
+   "you",
+   3.469,
+   3.569
+  ],
+  [
+   "call",
+   3.644,
+   4.094
+  ],
+  [
+   "\u201cterminal",
+   4.219,
+   4.669
+  ],
+  [
+   "Points?\u201d",
+   4.744,
+   5.269333333333333
+  ]
+ ]
+}

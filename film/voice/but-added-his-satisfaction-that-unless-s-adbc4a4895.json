@@ -1,0 +1,124 @@
+{
+ "text": "but added his satisfaction that, unless some mention were made by him of that day\u2019s incident, his life would be spared.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c36bee08546fde7e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "but",
+   0.044,
+   0.144
+  ],
+  [
+   "added",
+   0.219,
+   0.494
+  ],
+  [
+   "his",
+   0.544,
+   0.669
+  ],
+  [
+   "satisfaction",
+   0.719,
+   1.719
+  ],
+  [
+   "that,",
+   1.794,
+   2.344
+  ],
+  [
+   "unless",
+   2.519,
+   2.769
+  ],
+  [
+   "some",
+   2.844,
+   3.044
+  ],
+  [
+   "mention",
+   3.094,
+   3.494
+  ],
+  [
+   "were",
+   3.544,
+   3.619
+  ],
+  [
+   "made",
+   3.669,
+   3.919
+  ],
+  [
+   "by",
+   3.969,
+   4.169
+  ],
+  [
+   "him",
+   4.219,
+   4.419
+  ],
+  [
+   "of",
+   4.469,
+   4.519
+  ],
+  [
+   "that",
+   4.569,
+   4.744
+  ],
+  [
+   "day\u2019s",
+   4.794,
+   5.069
+  ],
+  [
+   "incident,",
+   5.119,
+   5.944
+  ],
+  [
+   "his",
+   6.069,
+   6.244
+  ],
+  [
+   "life",
+   6.319,
+   6.819
+  ],
+  [
+   "would",
+   6.894,
+   6.994
+  ],
+  [
+   "be",
+   7.044,
+   7.169
+  ],
+  [
+   "spared.",
+   7.269,
+   7.850666666666666
+  ]
+ ]
+}

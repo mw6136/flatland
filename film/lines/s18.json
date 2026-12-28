@@ -1,0 +1,775 @@
+{
+ "section": "s18",
+ "title": "How I came to Spaceland, and what I saw there",
+ "parts": [
+  {
+   "scene": "S18A",
+   "first": "s18.000",
+   "last": "s18.050"
+  },
+  {
+   "scene": "S18B",
+   "first": "s18.053",
+   "last": "s18.080b"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s18.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section eighteen. How I came to Spaceland, and what I saw there."
+  },
+  {
+   "id": "s18.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.8,
+   "text": "An unspeakable horror seized me."
+  },
+  {
+   "id": "s18.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "There was a darkness; then a dizzy, sickening sensation of sight that was not like seeing; I saw a Line that was no Line; Space that was not Space; I was myself, and not myself."
+  },
+  {
+   "id": "s18.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.6,
+   "text": "When I could find voice, I shrieked aloud in agony, “Either this is madness or it is Hell.”"
+  },
+  {
+   "id": "s18.004a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.3,
+   "text": "“It is neither,”"
+  },
+  {
+   "id": "s18.004b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.3,
+   "text": "calmly replied the voice of the Sphere,"
+  },
+  {
+   "id": "s18.004c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "“it is Knowledge; it is Three Dimensions: open your eye once again and try to look steadily.”"
+  },
+  {
+   "id": "s18.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 2.0,
+   "text": "I looked, and, behold, a new world!"
+  },
+  {
+   "id": "s18.006",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "There stood before me, visibly incorporate, all that I had before inferred, conjectured, dreamed, of perfect Circular beauty."
+  },
+  {
+   "id": "s18.007a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "What seemed the center of the Stranger’s form lay open to my view:"
+  },
+  {
+   "id": "s18.007b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.2,
+   "text": "yet I could see no heart, nor lungs, nor arteries, only a beautiful harmonious Something—for which I had no words; but you, my Readers in Spaceland, would call it the surface of the Sphere."
+  },
+  {
+   "id": "s18.009",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.3,
+   "text": "Prostrating myself mentally before my Guide, I cried, “How is it, O divine ideal of consummate loveliness and wisdom, that I see thy inside, and yet cannot discern thy heart, thy lungs, thy arteries, thy liver?”"
+  },
+  {
+   "id": "s18.010a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.3,
+   "text": "“What you think you see, you see not,”"
+  },
+  {
+   "id": "s18.010b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.3,
+   "text": "he replied;"
+  },
+  {
+   "id": "s18.010c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "“it is not given to you, nor to any other Being, to behold my internal parts."
+  },
+  {
+   "id": "s18.011",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "I am of a different order of Beings from those in Flatland."
+  },
+  {
+   "id": "s18.012",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Were I a Circle, you could discern my intestines, but I am a Being composed, as I told you before, of many Circles, the Many in the One, called in this country a Sphere."
+  },
+  {
+   "id": "s18.013",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "And, just as the outside of a Cube is a Square, so the outside of a Sphere presents the appearance of a Circle.”"
+  },
+  {
+   "id": "s18.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "Bewildered though I was by my Teacher’s enigmatic utterance, I no longer chafed against it, but worshiped him in silent adoration."
+  },
+  {
+   "id": "s18.015a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.3,
+   "text": "He continued, with more mildness in his voice:"
+  },
+  {
+   "id": "s18.015b",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "“Distress not yourself if you cannot at first understand the deeper mysteries of Spaceland."
+  },
+  {
+   "id": "s18.016",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "By degrees they will dawn upon you."
+  },
+  {
+   "id": "s18.017",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "Let us begin by casting back a glance at the region whence you came."
+  },
+  {
+   "id": "s18.018",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.3,
+   "text": "Return with me a while to the plains of Flatland, and I will show you that which you have so often reasoned and thought about, but never seen with the sense of sight—a visible angle.”"
+  },
+  {
+   "id": "s18.019",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.6,
+   "text": "“Impossible!” I cried; but, the Sphere leading the way, I followed as if in a dream, till once more his voice arrested me:"
+  },
+  {
+   "id": "s18.020b",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "“Look yonder, and behold your own Pentagonal house and all its inmates.”"
+  },
+  {
+   "id": "s18.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "I looked below, and saw with my physical eye all that domestic individuality which I had hitherto merely inferred with the understanding."
+  },
+  {
+   "id": "s18.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "And how poor and shadowy was the inferred conjecture in comparison with the reality which I now beheld!"
+  },
+  {
+   "id": "s18.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "My four Sons calmly asleep in the North-Western rooms, my two orphan Grandsons to the South; the Servants, the Butler, my Daughter, all in their several apartments."
+  },
+  {
+   "id": "s18.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Only my affectionate Wife, alarmed by my continued absence, had quitted her room and was roving up and down in the Hall, anxiously awaiting my return."
+  },
+  {
+   "id": "s18.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Also the Page, aroused by my cries, had left his room, and under pretext of ascertaining whether I had fallen somewhere in a faint, was prying into the cabinet in my study."
+  },
+  {
+   "id": "s18.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "All this I could now see, not merely infer; and as we came nearer and nearer, I could discern even the contents of my cabinet, and the two chests of gold, and the tablets of which the Sphere had made mention."
+  },
+  {
+   "id": "s18.027",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "Touched by my Wife’s distress, I would have sprung downward to reassure her, but I found myself incapable of motion."
+  },
+  {
+   "id": "s18.028a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.3,
+   "text": "“Trouble not yourself about your Wife,”"
+  },
+  {
+   "id": "s18.028b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.3,
+   "text": "said my Guide;"
+  },
+  {
+   "id": "s18.028c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 6,
+   "pause": 1.2,
+   "text": "“she will not be long left in anxiety; meantime, let us take a survey of Flatland.”"
+  },
+  {
+   "id": "s18.029",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Once more I felt myself rising through space."
+  },
+  {
+   "id": "s18.030",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "It was even as the Sphere had said."
+  },
+  {
+   "id": "s18.031",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "The further we receded from the object we beheld, the larger became the field of vision."
+  },
+  {
+   "id": "s18.032",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "My native city, with the interior of every house and every creature therein, lay open to my view in miniature."
+  },
+  {
+   "id": "s18.033",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 1.2,
+   "text": "We mounted higher, and lo, the secrets of the earth, the depths of mines and inmost caverns of the hills, were bared before me."
+  },
+  {
+   "id": "s18.034",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Awestruck at the sight of the mysteries of the earth, thus unveiled before my unworthy eye, I said to my Companion, “Behold, I am become as a God."
+  },
+  {
+   "id": "s18.035",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "For the wise men in our country say that to see all things, or as they express it, omnividence, is the attribute of God alone.”"
+  },
+  {
+   "id": "s18.036a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.3,
+   "text": "There was something of scorn in the voice of my Teacher as he made answer:"
+  },
+  {
+   "id": "s18.036b",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "“Is it so indeed? Then the very pickpockets and cut-throats of my country are to be worshiped by your wise men as being Gods: for there is not one of them that does not see as much as you see now."
+  },
+  {
+   "id": "s18.038",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.8,
+   "text": "But trust me, your wise men are wrong.”"
+  },
+  {
+   "id": "s18.039",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.5,
+   "text": "Then is omnividence the attribute of others beside Gods?",
+   "label": "I."
+  },
+  {
+   "id": "s18.040",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "I do not know. But, if a pick-pocket or a cut-throat of our country can see everything that is in your country, surely that is no reason why the pick-pocket or cut-throat should be accepted by you as a God.",
+   "label": "Sphere."
+  },
+  {
+   "id": "s18.042",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "This omnividence, as you call it—it is not a common word in Spaceland—does it make you more just, more merciful, less selfish, more loving?"
+  },
+  {
+   "id": "s18.043",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.6,
+   "text": "Not in the least. Then how does it make you more divine?"
+  },
+  {
+   "id": "s18.045",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "“More merciful, more loving!” But these are the qualities of women!",
+   "label": "I."
+  },
+  {
+   "id": "s18.047",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.8,
+   "text": "And we know that a Circle is a higher Being than a Straight Line, in so far as knowledge and wisdom are more to be esteemed than mere affection."
+  },
+  {
+   "id": "s18.048",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "It is not for me to classify human faculties according to merit.",
+   "label": "Sphere."
+  },
+  {
+   "id": "s18.049",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "Yet many of the best and wisest in Spaceland think more of the affections than of the understanding, more of your despised Straight Lines than of your belauded Circles."
+  },
+  {
+   "id": "s18.050",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 12,
+   "pause": 2.0,
+   "text": "But enough of this. Look yonder. Do you know that building?"
+  },
+  {
+   "id": "s18.053",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "I looked, and afar off I saw an immense Polygonal structure, in which I recognized the General Assembly Hall of the States of Flatland, surrounded by dense lines of Pentagonal buildings at right angles to each other, which I knew to be streets;"
+  },
+  {
+   "id": "s18.054",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 1.2,
+   "text": "and I perceived that I was approaching the great Metropolis."
+  },
+  {
+   "id": "s18.055a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "“Here we descend,”"
+  },
+  {
+   "id": "s18.055b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "said my Guide. It was now morning, the first hour of the first day of the two thousandth year of our era."
+  },
+  {
+   "id": "s18.057a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "Acting, as was their wont, in strict accordance with precedent, the highest Circles of the realm were meeting in solemn conclave,"
+  },
+  {
+   "id": "s18.057b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 1.2,
+   "text": "as they had met on the first hour of the first day of the year 1000, and also on the first hour of the first day of the year 0."
+  },
+  {
+   "id": "s18.058",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "The minutes of the previous meetings were now read by one whom I at once recognized as my brother, a perfectly Symmetrical Square, and the Chief Clerk of the High Council."
+  },
+  {
+   "id": "s18.059",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.3,
+   "text": "It was found recorded on each occasion that:"
+  },
+  {
+   "id": "s18.060a",
+   "speaker": "clerk",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "“Whereas the States had been troubled by divers ill-intentioned persons pretending to have received revelations from another World, and professing to produce demonstrations whereby they had instigated to frenzy both themselves and others,"
+  },
+  {
+   "id": "s18.060b",
+   "speaker": "clerk",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "it had been for this cause unanimously resolved by the Grand Council that on the first day of each millenary, special injunctions be sent to the Prefects in the several districts of Flatland, to make strict search for such misguided persons,"
+  },
+  {
+   "id": "s18.060c",
+   "speaker": "clerk",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "and without formality of mathematical examination, to destroy all such as were Isosceles of any degree, to scourge and imprison any regular Triangle,"
+  },
+  {
+   "id": "s18.060d",
+   "speaker": "clerk",
+   "kind": "line",
+   "para": 15,
+   "pause": 1.2,
+   "text": "to cause any Square or Pentagon to be sent to the district Asylum, and to arrest any one of higher rank, sending him straightway to the Capital to be examined and judged by the Council.”"
+  },
+  {
+   "id": "s18.061a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "“You hear your fate,”"
+  },
+  {
+   "id": "s18.061b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "said the Sphere to me, while the Council was passing for the third time the formal resolution."
+  },
+  {
+   "id": "s18.062",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.4,
+   "text": "“Death or imprisonment awaits the Apostle of the Gospel of Three Dimensions.”"
+  },
+  {
+   "id": "s18.063",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.45,
+   "text": "“Not so,” replied I, “the matter is now so clear to me, the nature of real space so palpable, that methinks I could make a child understand it."
+  },
+  {
+   "id": "s18.064",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "Permit me but to descend at this moment and enlighten them.”"
+  },
+  {
+   "id": "s18.065a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "“Not yet,”"
+  },
+  {
+   "id": "s18.065b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "said my Guide,"
+  },
+  {
+   "id": "s18.065c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.6,
+   "text": "“the time will come for that. Meantime I must perform my mission. Stay thou there in thy place.”"
+  },
+  {
+   "id": "s18.068",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.45,
+   "text": "Saying these words, he leaped with great dexterity into the sea (if I may so call it) of Flatland, right in the midst of the ring of Counselors."
+  },
+  {
+   "id": "s18.069a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "“I come,”"
+  },
+  {
+   "id": "s18.069b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "cried he,"
+  },
+  {
+   "id": "s18.069c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 16,
+   "pause": 1.2,
+   "text": "“to proclaim that there is a land of Three Dimensions.”"
+  },
+  {
+   "id": "s18.070",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "I could see many of the younger Counselors start back in manifest horror, as the Sphere’s circular section widened before them."
+  },
+  {
+   "id": "s18.071",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "But on a sign from the presiding Circle,—who showed not the slightest alarm or surprise—six Isosceles of a low type from six different quarters rushed upon the Sphere."
+  },
+  {
+   "id": "s18.072a",
+   "speaker": "isosceles",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.3,
+   "text": "“We have him,”"
+  },
+  {
+   "id": "s18.072b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.3,
+   "text": "they cried;"
+  },
+  {
+   "id": "s18.072c",
+   "speaker": "isosceles",
+   "kind": "line",
+   "para": 17,
+   "pause": 1.2,
+   "text": "“No; yes; we have him still! he’s going! he’s gone!”"
+  },
+  {
+   "id": "s18.073a",
+   "speaker": "president",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.3,
+   "text": "“My Lords,”"
+  },
+  {
+   "id": "s18.073b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.3,
+   "text": "said the President to the Junior Circles of the Council,"
+  },
+  {
+   "id": "s18.073c",
+   "speaker": "president",
+   "kind": "line",
+   "para": 18,
+   "pause": 0.45,
+   "text": "“there is not the slightest need for surprise; the secret archives, to which I alone have access, tell me that a similar occurrence happened on the last two millennial commencements."
+  },
+  {
+   "id": "s18.074",
+   "speaker": "president",
+   "kind": "line",
+   "para": 18,
+   "pause": 1.2,
+   "text": "You will, of course, say nothing of these trifles outside the Cabinet.”"
+  },
+  {
+   "id": "s18.075",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 19,
+   "pause": 0.3,
+   "text": "Raising his voice, he now summoned the guard."
+  },
+  {
+   "id": "s18.076",
+   "speaker": "president",
+   "kind": "line",
+   "para": 19,
+   "pause": 0.45,
+   "text": "“Arrest the policemen; gag them. You know your duty.”"
+  },
+  {
+   "id": "s18.078",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 19,
+   "pause": 0.3,
+   "text": "After he had consigned to their fate the wretched policemen—ill-fated and unwilling witnesses of a State-secret which they were not to be permitted to reveal—he again addressed the Counselors."
+  },
+  {
+   "id": "s18.079",
+   "speaker": "president",
+   "kind": "line",
+   "para": 19,
+   "pause": 0.6,
+   "text": "“My Lords, the business of the Council being concluded, I have only to wish you a happy New Year.”"
+  },
+  {
+   "id": "s18.080a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 19,
+   "pause": 0.45,
+   "text": "Before departing, he expressed, at some length, to the Clerk, my excellent but most unfortunate brother, his sincere regret that, in accordance with precedent and for the sake of secrecy, he must condemn him to perpetual imprisonment,"
+  },
+  {
+   "id": "s18.080b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 19,
+   "pause": 3.0,
+   "text": "but added his satisfaction that, unless some mention were made by him of that day’s incident, his life would be spared."
+  }
+ ]
+}

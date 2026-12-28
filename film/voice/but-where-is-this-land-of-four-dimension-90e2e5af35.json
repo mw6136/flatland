@@ -1,0 +1,59 @@
+{
+ "text": "But where is this land of Four Dimensions?",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "54a7b5eab85a795e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.14148936170212767,
+   0.24787234042553194
+  ],
+  [
+   "where",
+   0.301063829787234,
+   0.4872340425531915
+  ],
+  [
+   "is",
+   0.5670212765957447,
+   0.6734042553191489
+  ],
+  [
+   "this",
+   0.7265957446808512,
+   0.9393617021276597
+  ],
+  [
+   "land",
+   0.9925531914893618,
+   1.3382978723404255
+  ],
+  [
+   "of",
+   1.3914893617021278,
+   1.4978723404255319
+  ],
+  [
+   "Four",
+   1.6042553191489364,
+   1.7638297872340425
+  ],
+  [
+   "Dimensions?",
+   1.8436170212765959,
+   3.3063829787234047
+  ]
+ ]
+}

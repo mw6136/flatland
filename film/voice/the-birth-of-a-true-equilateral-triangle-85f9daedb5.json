@@ -1,0 +1,129 @@
+{
+ "text": "The birth of a True Equilateral Triangle from Isosceles parents is the subject of rejoicing in our country for many furlongs round.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d5aaa932b1832029",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.144
+  ],
+  [
+   "birth",
+   0.219,
+   0.569
+  ],
+  [
+   "of",
+   0.694,
+   0.744
+  ],
+  [
+   "a",
+   0.744,
+   0.894
+  ],
+  [
+   "True",
+   0.894,
+   1.194
+  ],
+  [
+   "Equilateral",
+   1.419,
+   2.069
+  ],
+  [
+   "Triangle",
+   2.144,
+   2.844
+  ],
+  [
+   "from",
+   2.919,
+   3.069
+  ],
+  [
+   "Isosceles",
+   3.144,
+   3.894
+  ],
+  [
+   "parents",
+   3.969,
+   4.844
+  ],
+  [
+   "is",
+   4.944,
+   5.044
+  ],
+  [
+   "the",
+   5.094,
+   5.169
+  ],
+  [
+   "subject",
+   5.244,
+   5.744
+  ],
+  [
+   "of",
+   5.794,
+   5.894
+  ],
+  [
+   "rejoicing",
+   5.944,
+   6.619
+  ],
+  [
+   "in",
+   6.669,
+   6.719
+  ],
+  [
+   "our",
+   6.794,
+   6.894
+  ],
+  [
+   "country",
+   6.969,
+   7.694
+  ],
+  [
+   "for",
+   7.794,
+   7.844
+  ],
+  [
+   "many",
+   7.919,
+   8.144
+  ],
+  [
+   "furlongs",
+   8.244,
+   8.794
+  ],
+  [
+   "round.",
+   8.869,
+   9.344
+  ]
+ ]
+}

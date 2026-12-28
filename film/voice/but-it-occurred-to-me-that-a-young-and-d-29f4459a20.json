@@ -1,0 +1,124 @@
+{
+ "text": "But it occurred to me that a young and docile Hexagon, with a mathematical turn, would be a most suitable pupil.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4bac84f45db2980f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "it",
+   0.169,
+   0.244
+  ],
+  [
+   "occurred",
+   0.294,
+   0.669
+  ],
+  [
+   "to",
+   0.719,
+   0.744
+  ],
+  [
+   "me",
+   0.844,
+   1.019
+  ],
+  [
+   "that",
+   1.369,
+   1.519
+  ],
+  [
+   "a",
+   1.519,
+   1.694
+  ],
+  [
+   "young",
+   1.694,
+   2.019
+  ],
+  [
+   "and",
+   2.069,
+   2.144
+  ],
+  [
+   "docile",
+   2.194,
+   2.694
+  ],
+  [
+   "Hexagon,",
+   2.744,
+   3.619
+  ],
+  [
+   "with",
+   3.744,
+   3.869
+  ],
+  [
+   "a",
+   3.869,
+   3.994
+  ],
+  [
+   "mathematical",
+   3.994,
+   4.694
+  ],
+  [
+   "turn,",
+   4.769,
+   5.444
+  ],
+  [
+   "would",
+   5.569,
+   5.644
+  ],
+  [
+   "be",
+   5.694,
+   5.769
+  ],
+  [
+   "a",
+   5.769,
+   5.894
+  ],
+  [
+   "most",
+   5.894,
+   6.169
+  ],
+  [
+   "suitable",
+   6.269,
+   6.694
+  ],
+  [
+   "pupil.",
+   6.769,
+   7.274666666666667
+  ]
+ ]
+}

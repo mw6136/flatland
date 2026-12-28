@@ -1,0 +1,49 @@
+{
+ "text": "He chirruped, and then complacently continued:",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "95d22aad58c1807b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "He",
+   0.09033333333333333,
+   0.19033333333333333
+  ],
+  [
+   "chirruped,",
+   0.31533333333333335,
+   1.0403333333333333
+  ],
+  [
+   "and",
+   1.1653333333333333,
+   1.2403333333333333
+  ],
+  [
+   "then",
+   1.2653333333333334,
+   1.4403333333333332
+  ],
+  [
+   "complacently",
+   1.4903333333333333,
+   2.2653333333333334
+  ],
+  [
+   "continued:",
+   2.3153333333333332,
+   3.136
+  ]
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "text": "I thought I was once more by the side of the Sphere, whose lustrous hue betokened that he had exchanged his wrath against me for perfect placability.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f250106278d87d06",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.069,
+   0.169
+  ],
+  [
+   "thought",
+   0.244,
+   0.419
+  ],
+  [
+   "I",
+   0.469,
+   0.544
+  ],
+  [
+   "was",
+   0.594,
+   0.719
+  ],
+  [
+   "once",
+   0.769,
+   1.044
+  ],
+  [
+   "more",
+   1.094,
+   1.319
+  ],
+  [
+   "by",
+   1.519,
+   1.644
+  ],
+  [
+   "the",
+   1.694,
+   1.769
+  ],
+  [
+   "side",
+   1.844,
+   2.144
+  ],
+  [
+   "of",
+   2.169,
+   2.269
+  ],
+  [
+   "the",
+   2.269,
+   2.344
+  ],
+  [
+   "Sphere,",
+   2.419,
+   3.219
+  ],
+  [
+   "whose",
+   3.369,
+   3.544
+  ],
+  [
+   "lustrous",
+   3.619,
+   4.144
+  ],
+  [
+   "hue",
+   4.219,
+   4.394
+  ],
+  [
+   "betokened",
+   4.494,
+   5.394
+  ],
+  [
+   "that",
+   5.494,
+   5.594
+  ],
+  [
+   "he",
+   5.644,
+   5.694
+  ],
+  [
+   "had",
+   5.744,
+   5.819
+  ],
+  [
+   "exchanged",
+   5.894,
+   6.594
+  ],
+  [
+   "his",
+   6.619,
+   6.744
+  ],
+  [
+   "wrath",
+   6.819,
+   7.094
+  ],
+  [
+   "against",
+   7.144,
+   7.494
+  ],
+  [
+   "me",
+   7.544,
+   7.694
+  ],
+  [
+   "for",
+   8.019,
+   8.069
+  ],
+  [
+   "perfect",
+   8.194,
+   8.644
+  ],
+  [
+   "placability.",
+   8.694,
+   9.536
+  ]
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "text": "Then, yielding to our intellectual onset, the gates of the Sixth Dimension shall fly open; after that a Seventh, and then an Eighth\u2014\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "2d502b2572d161ed",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Then,",
+   0.069,
+   0.344
+  ],
+  [
+   "yielding",
+   0.444,
+   0.894
+  ],
+  [
+   "to",
+   0.944,
+   0.994
+  ],
+  [
+   "our",
+   1.094,
+   1.169
+  ],
+  [
+   "intellectual",
+   1.269,
+   1.894
+  ],
+  [
+   "onset,",
+   2.044,
+   2.744
+  ],
+  [
+   "the",
+   2.869,
+   2.944
+  ],
+  [
+   "gates",
+   3.019,
+   3.369
+  ],
+  [
+   "of",
+   3.419,
+   3.519
+  ],
+  [
+   "the",
+   3.519,
+   3.594
+  ],
+  [
+   "Sixth",
+   3.694,
+   3.994
+  ],
+  [
+   "Dimension",
+   4.044,
+   4.669
+  ],
+  [
+   "shall",
+   4.744,
+   4.894
+  ],
+  [
+   "fly",
+   4.969,
+   5.269
+  ],
+  [
+   "open;",
+   5.369,
+   6.094
+  ],
+  [
+   "after",
+   6.294,
+   6.494
+  ],
+  [
+   "that",
+   6.544,
+   6.719
+  ],
+  [
+   "a",
+   6.719,
+   6.869
+  ],
+  [
+   "Seventh,",
+   6.869,
+   7.519
+  ],
+  [
+   "and",
+   7.644,
+   7.719
+  ],
+  [
+   "then",
+   7.744,
+   7.919
+  ],
+  [
+   "an",
+   8.019,
+   8.069
+  ],
+  [
+   "Eighth\u2014\u2014",
+   8.219,
+   8.661333333333333
+  ]
+ ]
+}

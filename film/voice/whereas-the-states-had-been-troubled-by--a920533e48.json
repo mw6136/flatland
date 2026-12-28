@@ -1,0 +1,184 @@
+{
+ "text": "\u201cWhereas the States had been troubled by divers ill-intentioned persons pretending to have received revelations from another World, and professing to produce demonstrations whereby they had instigated to frenzy both themselves and others,",
+ "voice": "KokoroVoice(name='bm_lewis', speed=1.04, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "5725dd32cd349d69",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cWhereas",
+   0.066,
+   0.591
+  ],
+  [
+   "the",
+   0.641,
+   0.691
+  ],
+  [
+   "States",
+   0.741,
+   1.066
+  ],
+  [
+   "had",
+   1.091,
+   1.191
+  ],
+  [
+   "been",
+   1.191,
+   1.341
+  ],
+  [
+   "troubled",
+   1.416,
+   1.791
+  ],
+  [
+   "by",
+   1.841,
+   1.991
+  ],
+  [
+   "divers",
+   2.066,
+   2.541
+  ],
+  [
+   "ill-intentioned",
+   2.641,
+   3.266
+  ],
+  [
+   "persons",
+   3.341,
+   4.141
+  ],
+  [
+   "pretending",
+   4.241,
+   4.741
+  ],
+  [
+   "to",
+   4.791,
+   4.816
+  ],
+  [
+   "have",
+   4.866,
+   4.941
+  ],
+  [
+   "received",
+   4.991,
+   5.416
+  ],
+  [
+   "revelations",
+   5.466,
+   6.216
+  ],
+  [
+   "from",
+   6.266,
+   6.366
+  ],
+  [
+   "another",
+   6.391,
+   6.691
+  ],
+  [
+   "World,",
+   6.741,
+   7.441
+  ],
+  [
+   "and",
+   7.591,
+   7.666
+  ],
+  [
+   "professing",
+   7.716,
+   8.166
+  ],
+  [
+   "to",
+   8.216,
+   8.241
+  ],
+  [
+   "produce",
+   8.341,
+   8.741
+  ],
+  [
+   "demonstrations",
+   8.791,
+   9.841
+  ],
+  [
+   "whereby",
+   9.941,
+   10.616
+  ],
+  [
+   "they",
+   10.666,
+   10.766
+  ],
+  [
+   "had",
+   10.791,
+   10.916
+  ],
+  [
+   "instigated",
+   11.016,
+   11.666
+  ],
+  [
+   "to",
+   11.716,
+   11.741
+  ],
+  [
+   "frenzy",
+   11.866,
+   12.291
+  ],
+  [
+   "both",
+   12.366,
+   12.616
+  ],
+  [
+   "themselves",
+   12.666,
+   13.341
+  ],
+  [
+   "and",
+   13.391,
+   13.466
+  ],
+  [
+   "others,",
+   13.566,
+   13.888
+  ]
+ ]
+}

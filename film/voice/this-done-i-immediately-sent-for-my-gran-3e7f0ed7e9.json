@@ -1,0 +1,59 @@
+{
+ "text": "This done, I immediately sent for my Grandson;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9c442f3caa6cd88b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "This",
+   0.09033333333333333,
+   0.29033333333333333
+  ],
+  [
+   "done,",
+   0.36533333333333334,
+   0.7903333333333333
+  ],
+  [
+   "I",
+   0.9153333333333333,
+   1.0153333333333334
+  ],
+  [
+   "immediately",
+   1.0653333333333332,
+   1.6153333333333333
+  ],
+  [
+   "sent",
+   1.6903333333333332,
+   1.9403333333333332
+  ],
+  [
+   "for",
+   1.9903333333333333,
+   2.0653333333333332
+  ],
+  [
+   "my",
+   2.1153333333333335,
+   2.2903333333333333
+  ],
+  [
+   "Grandson;",
+   2.340333333333333,
+   3.029333333333333
+  ]
+ ]
+}

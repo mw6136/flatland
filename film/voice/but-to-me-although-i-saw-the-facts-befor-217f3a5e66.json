@@ -1,0 +1,104 @@
+{
+ "text": "But to me, although I saw the facts before me, the causes were as dark as ever.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4bf12323a3e044ca",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "to",
+   0.194,
+   0.269
+  ],
+  [
+   "me,",
+   0.319,
+   0.744
+  ],
+  [
+   "although",
+   0.869,
+   1.194
+  ],
+  [
+   "I",
+   1.244,
+   1.344
+  ],
+  [
+   "saw",
+   1.419,
+   1.569
+  ],
+  [
+   "the",
+   1.619,
+   1.694
+  ],
+  [
+   "facts",
+   1.769,
+   2.094
+  ],
+  [
+   "before",
+   2.144,
+   2.519
+  ],
+  [
+   "me,",
+   2.569,
+   3.019
+  ],
+  [
+   "the",
+   3.144,
+   3.219
+  ],
+  [
+   "causes",
+   3.294,
+   3.819
+  ],
+  [
+   "were",
+   3.869,
+   3.969
+  ],
+  [
+   "as",
+   4.019,
+   4.119
+  ],
+  [
+   "dark",
+   4.194,
+   4.519
+  ],
+  [
+   "as",
+   4.569,
+   4.669
+  ],
+  [
+   "ever.",
+   4.719,
+   5.12
+  ]
+ ]
+}

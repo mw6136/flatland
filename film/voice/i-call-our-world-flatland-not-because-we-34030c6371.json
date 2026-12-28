@@ -1,0 +1,164 @@
+{
+ "text": "I CALL our world Flatland, not because we call it so, but to make its nature clearer to you, my happy readers, who are privileged to live in Space.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "146618f33a234608",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.094,
+   0.194
+  ],
+  [
+   "CALL",
+   0.244,
+   0.444
+  ],
+  [
+   "our",
+   0.469,
+   0.569
+  ],
+  [
+   "world",
+   0.619,
+   0.919
+  ],
+  [
+   "Flatland,",
+   0.994,
+   1.744
+  ],
+  [
+   "not",
+   1.869,
+   2.019
+  ],
+  [
+   "because",
+   2.069,
+   2.394
+  ],
+  [
+   "we",
+   2.444,
+   2.544
+  ],
+  [
+   "call",
+   2.594,
+   2.794
+  ],
+  [
+   "it",
+   2.819,
+   2.919
+  ],
+  [
+   "so,",
+   2.994,
+   3.569
+  ],
+  [
+   "but",
+   3.694,
+   3.794
+  ],
+  [
+   "to",
+   3.844,
+   3.919
+  ],
+  [
+   "make",
+   3.969,
+   4.194
+  ],
+  [
+   "its",
+   4.244,
+   4.394
+  ],
+  [
+   "nature",
+   4.444,
+   4.819
+  ],
+  [
+   "clearer",
+   4.894,
+   5.244
+  ],
+  [
+   "to",
+   5.294,
+   5.369
+  ],
+  [
+   "you,",
+   5.444,
+   5.969
+  ],
+  [
+   "my",
+   6.094,
+   6.244
+  ],
+  [
+   "happy",
+   6.294,
+   6.594
+  ],
+  [
+   "readers,",
+   6.669,
+   7.344
+  ],
+  [
+   "who",
+   7.469,
+   7.569
+  ],
+  [
+   "are",
+   7.619,
+   7.694
+  ],
+  [
+   "privileged",
+   7.769,
+   8.294
+  ],
+  [
+   "to",
+   8.344,
+   8.419
+  ],
+  [
+   "live",
+   8.469,
+   8.694
+  ],
+  [
+   "in",
+   8.744,
+   8.844
+  ],
+  [
+   "Space.",
+   8.919,
+   9.578666666666667
+  ]
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "text": "He is then immediately taken from his proud yet sorrowing parents and adopted by some childless Equilateral,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3c8ac7959bb15a23",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "He",
+   0.069,
+   0.144
+  ],
+  [
+   "is",
+   0.219,
+   0.319
+  ],
+  [
+   "then",
+   0.369,
+   0.544
+  ],
+  [
+   "immediately",
+   0.619,
+   1.169
+  ],
+  [
+   "taken",
+   1.244,
+   1.619
+  ],
+  [
+   "from",
+   1.669,
+   1.794
+  ],
+  [
+   "his",
+   1.819,
+   1.944
+  ],
+  [
+   "proud",
+   2.019,
+   2.819
+  ],
+  [
+   "yet",
+   2.919,
+   3.119
+  ],
+  [
+   "sorrowing",
+   3.219,
+   3.669
+  ],
+  [
+   "parents",
+   3.744,
+   4.569
+  ],
+  [
+   "and",
+   4.669,
+   4.744
+  ],
+  [
+   "adopted",
+   4.794,
+   5.294
+  ],
+  [
+   "by",
+   5.344,
+   5.544
+  ],
+  [
+   "some",
+   5.619,
+   5.844
+  ],
+  [
+   "childless",
+   5.944,
+   6.669
+  ],
+  [
+   "Equilateral,",
+   6.794,
+   7.573333333333333
+  ]
+ ]
+}

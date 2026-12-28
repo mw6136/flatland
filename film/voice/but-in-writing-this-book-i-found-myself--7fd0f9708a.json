@@ -1,0 +1,134 @@
+{
+ "text": "But in writing this book I found myself sadly hampered by the impossibility of drawing such diagrams as were necessary for my purpose;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "2bc9de9863ad5570",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "in",
+   0.194,
+   0.294
+  ],
+  [
+   "writing",
+   0.344,
+   0.769
+  ],
+  [
+   "this",
+   0.819,
+   1.019
+  ],
+  [
+   "book",
+   1.094,
+   1.644
+  ],
+  [
+   "I",
+   1.744,
+   1.844
+  ],
+  [
+   "found",
+   1.919,
+   2.144
+  ],
+  [
+   "myself",
+   2.169,
+   2.594
+  ],
+  [
+   "sadly",
+   2.719,
+   3.119
+  ],
+  [
+   "hampered",
+   3.194,
+   3.944
+  ],
+  [
+   "by",
+   4.044,
+   4.194
+  ],
+  [
+   "the",
+   4.219,
+   4.319
+  ],
+  [
+   "impossibility",
+   4.369,
+   5.194
+  ],
+  [
+   "of",
+   5.244,
+   5.344
+  ],
+  [
+   "drawing",
+   5.419,
+   5.819
+  ],
+  [
+   "such",
+   5.894,
+   6.144
+  ],
+  [
+   "diagrams",
+   6.194,
+   7.219
+  ],
+  [
+   "as",
+   7.319,
+   7.419
+  ],
+  [
+   "were",
+   7.469,
+   7.544
+  ],
+  [
+   "necessary",
+   7.594,
+   8.219
+  ],
+  [
+   "for",
+   8.269,
+   8.344
+  ],
+  [
+   "my",
+   8.394,
+   8.569
+  ],
+  [
+   "purpose;",
+   8.619,
+   9.237333333333334
+  ]
+ ]
+}

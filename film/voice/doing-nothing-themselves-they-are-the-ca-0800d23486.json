@@ -1,0 +1,99 @@
+{
+ "text": "doing nothing themselves, they are the Causes of everything, worth doing, that is done by others.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "dbc30453283ef5bc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "doing",
+   0.069,
+   0.294
+  ],
+  [
+   "nothing",
+   0.344,
+   0.669
+  ],
+  [
+   "themselves,",
+   0.719,
+   1.644
+  ],
+  [
+   "they",
+   1.769,
+   1.919
+  ],
+  [
+   "are",
+   1.969,
+   2.019
+  ],
+  [
+   "the",
+   2.069,
+   2.144
+  ],
+  [
+   "Causes",
+   2.219,
+   2.669
+  ],
+  [
+   "of",
+   2.719,
+   2.819
+  ],
+  [
+   "everything,",
+   2.894,
+   3.594
+  ],
+  [
+   "worth",
+   3.744,
+   4.019
+  ],
+  [
+   "doing,",
+   4.094,
+   4.719
+  ],
+  [
+   "that",
+   4.819,
+   4.944
+  ],
+  [
+   "is",
+   4.994,
+   5.094
+  ],
+  [
+   "done",
+   5.144,
+   5.369
+  ],
+  [
+   "by",
+   5.419,
+   5.619
+  ],
+  [
+   "others.",
+   5.669,
+   6.165333333333334
+  ]
+ ]
+}

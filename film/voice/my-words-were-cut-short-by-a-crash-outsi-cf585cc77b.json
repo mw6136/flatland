@@ -1,0 +1,149 @@
+{
+ "text": "My words were cut short by a crash outside, and a simultaneous crash inside me, which impelled me through Space with a velocity that precluded speech.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ac0fec717364c305",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "My",
+   0.069,
+   0.219
+  ],
+  [
+   "words",
+   0.269,
+   0.594
+  ],
+  [
+   "were",
+   0.644,
+   0.694
+  ],
+  [
+   "cut",
+   0.794,
+   0.994
+  ],
+  [
+   "short",
+   1.094,
+   1.369
+  ],
+  [
+   "by",
+   1.419,
+   1.544
+  ],
+  [
+   "a",
+   1.544,
+   1.719
+  ],
+  [
+   "crash",
+   1.719,
+   2.069
+  ],
+  [
+   "outside,",
+   2.144,
+   3.094
+  ],
+  [
+   "and",
+   3.219,
+   3.294
+  ],
+  [
+   "a",
+   3.294,
+   3.444
+  ],
+  [
+   "simultaneous",
+   3.444,
+   4.219
+  ],
+  [
+   "crash",
+   4.294,
+   4.719
+  ],
+  [
+   "inside",
+   4.794,
+   5.319
+  ],
+  [
+   "me,",
+   5.369,
+   5.494
+  ],
+  [
+   "which",
+   5.969,
+   6.119
+  ],
+  [
+   "impelled",
+   6.169,
+   6.594
+  ],
+  [
+   "me",
+   6.619,
+   6.694
+  ],
+  [
+   "through",
+   6.819,
+   6.969
+  ],
+  [
+   "Space",
+   7.119,
+   7.819
+  ],
+  [
+   "with",
+   7.894,
+   8.019
+  ],
+  [
+   "a",
+   8.019,
+   8.119
+  ],
+  [
+   "velocity",
+   8.119,
+   8.969
+  ],
+  [
+   "that",
+   9.044,
+   9.169
+  ],
+  [
+   "precluded",
+   9.219,
+   9.744
+  ],
+  [
+   "speech.",
+   9.819,
+   10.410666666666666
+  ]
+ ]
+}

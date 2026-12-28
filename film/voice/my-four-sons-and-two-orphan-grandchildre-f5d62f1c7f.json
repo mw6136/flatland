@@ -1,0 +1,174 @@
+{
+ "text": "My four Sons and two orphan Grandchildren had retired to their several apartments; and my Wife alone remained with me to see the old Millennium out and the new one in.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "92709c3a88329e2c",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "My",
+   0.069,
+   0.219
+  ],
+  [
+   "four",
+   0.294,
+   0.494
+  ],
+  [
+   "Sons",
+   0.569,
+   1.119
+  ],
+  [
+   "and",
+   1.194,
+   1.294
+  ],
+  [
+   "two",
+   1.394,
+   1.619
+  ],
+  [
+   "orphan",
+   1.694,
+   2.044
+  ],
+  [
+   "Grandchildren",
+   2.094,
+   3.044
+  ],
+  [
+   "had",
+   3.119,
+   3.269
+  ],
+  [
+   "retired",
+   3.319,
+   3.869
+  ],
+  [
+   "to",
+   3.919,
+   3.994
+  ],
+  [
+   "their",
+   4.044,
+   4.194
+  ],
+  [
+   "several",
+   4.319,
+   4.644
+  ],
+  [
+   "apartments;",
+   4.694,
+   5.769
+  ],
+  [
+   "and",
+   5.894,
+   5.969
+  ],
+  [
+   "my",
+   5.994,
+   6.144
+  ],
+  [
+   "Wife",
+   6.194,
+   6.444
+  ],
+  [
+   "alone",
+   6.494,
+   7.094
+  ],
+  [
+   "remained",
+   7.194,
+   7.619
+  ],
+  [
+   "with",
+   7.669,
+   7.819
+  ],
+  [
+   "me",
+   7.869,
+   8.169
+  ],
+  [
+   "to",
+   8.244,
+   8.319
+  ],
+  [
+   "see",
+   8.394,
+   8.544
+  ],
+  [
+   "the",
+   8.569,
+   8.669
+  ],
+  [
+   "old",
+   8.744,
+   8.994
+  ],
+  [
+   "Millennium",
+   9.044,
+   9.569
+  ],
+  [
+   "out",
+   9.644,
+   10.244
+  ],
+  [
+   "and",
+   10.344,
+   10.419
+  ],
+  [
+   "the",
+   10.444,
+   10.494
+  ],
+  [
+   "new",
+   10.544,
+   10.719
+  ],
+  [
+   "one",
+   10.769,
+   10.944
+  ],
+  [
+   "in.",
+   10.994,
+   11.370666666666667
+  ]
+ ]
+}

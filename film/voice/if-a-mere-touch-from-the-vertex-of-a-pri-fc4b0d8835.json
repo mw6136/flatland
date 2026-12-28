@@ -1,0 +1,169 @@
+{
+ "text": "if a mere touch from the vertex of a Private Soldier brings with it danger of death;\u2014what can it be to run against a Woman, except absolute and immediate destruction?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "87f56474ae6908f8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "if",
+   0.094,
+   0.194
+  ],
+  [
+   "a",
+   0.194,
+   0.344
+  ],
+  [
+   "mere",
+   0.344,
+   0.569
+  ],
+  [
+   "touch",
+   0.644,
+   1.069
+  ],
+  [
+   "from",
+   1.144,
+   1.294
+  ],
+  [
+   "the",
+   1.294,
+   1.369
+  ],
+  [
+   "vertex",
+   1.444,
+   1.969
+  ],
+  [
+   "of",
+   2.069,
+   2.119
+  ],
+  [
+   "a",
+   2.119,
+   2.219
+  ],
+  [
+   "Private",
+   2.219,
+   2.594
+  ],
+  [
+   "Soldier",
+   2.669,
+   3.444
+  ],
+  [
+   "brings",
+   3.569,
+   3.919
+  ],
+  [
+   "with",
+   3.969,
+   4.094
+  ],
+  [
+   "it",
+   4.144,
+   4.244
+  ],
+  [
+   "danger",
+   4.319,
+   4.719
+  ],
+  [
+   "of",
+   4.819,
+   4.919
+  ],
+  [
+   "death;\u2014what",
+   4.994,
+   6.069
+  ],
+  [
+   "can",
+   6.119,
+   6.194
+  ],
+  [
+   "it",
+   6.219,
+   6.294
+  ],
+  [
+   "be",
+   6.344,
+   6.444
+  ],
+  [
+   "to",
+   6.544,
+   6.569
+  ],
+  [
+   "run",
+   6.694,
+   6.969
+  ],
+  [
+   "against",
+   7.019,
+   7.344
+  ],
+  [
+   "a",
+   7.344,
+   7.494
+  ],
+  [
+   "Woman,",
+   7.494,
+   8.119
+  ],
+  [
+   "except",
+   8.294,
+   8.694
+  ],
+  [
+   "absolute",
+   8.869,
+   9.594
+  ],
+  [
+   "and",
+   9.694,
+   9.769
+  ],
+  [
+   "immediate",
+   9.819,
+   10.244
+  ],
+  [
+   "destruction?",
+   10.294,
+   11.072
+  ]
+ ]
+}

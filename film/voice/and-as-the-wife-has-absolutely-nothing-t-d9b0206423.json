@@ -1,0 +1,139 @@
+{
+ "text": "and as the wife has absolutely nothing to say, and absolutely no constraint of wit, sense, or conscience to prevent her from saying it,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "55b9cf040e35a1bb",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.094,
+   0.169
+  ],
+  [
+   "as",
+   0.219,
+   0.319
+  ],
+  [
+   "the",
+   0.369,
+   0.444
+  ],
+  [
+   "wife",
+   0.494,
+   0.844
+  ],
+  [
+   "has",
+   0.894,
+   1.044
+  ],
+  [
+   "absolutely",
+   1.119,
+   1.744
+  ],
+  [
+   "nothing",
+   1.794,
+   2.119
+  ],
+  [
+   "to",
+   2.169,
+   2.244
+  ],
+  [
+   "say,",
+   2.319,
+   2.944
+  ],
+  [
+   "and",
+   3.069,
+   3.144
+  ],
+  [
+   "absolutely",
+   3.194,
+   3.819
+  ],
+  [
+   "no",
+   3.894,
+   4.069
+  ],
+  [
+   "constraint",
+   4.119,
+   4.669
+  ],
+  [
+   "of",
+   4.719,
+   4.819
+  ],
+  [
+   "wit,",
+   4.894,
+   5.319
+  ],
+  [
+   "sense,",
+   5.519,
+   6.144
+  ],
+  [
+   "or",
+   6.294,
+   6.394
+  ],
+  [
+   "conscience",
+   6.469,
+   7.269
+  ],
+  [
+   "to",
+   7.369,
+   7.444
+  ],
+  [
+   "prevent",
+   7.494,
+   7.869
+  ],
+  [
+   "her",
+   7.894,
+   8.019
+  ],
+  [
+   "from",
+   8.069,
+   8.219
+  ],
+  [
+   "saying",
+   8.319,
+   8.694
+  ],
+  [
+   "it,",
+   8.744,
+   8.981333333333334
+  ]
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "text": "But a truce to these painful digressions: let me return to our houses.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f7afd9eb99a45315",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "a",
+   0.144,
+   0.319
+  ],
+  [
+   "truce",
+   0.319,
+   0.794
+  ],
+  [
+   "to",
+   0.869,
+   0.894
+  ],
+  [
+   "these",
+   0.994,
+   1.269
+  ],
+  [
+   "painful",
+   1.344,
+   1.769
+  ],
+  [
+   "digressions:",
+   1.819,
+   2.894
+  ],
+  [
+   "let",
+   3.019,
+   3.119
+  ],
+  [
+   "me",
+   3.144,
+   3.219
+  ],
+  [
+   "return",
+   3.294,
+   3.819
+  ],
+  [
+   "to",
+   3.894,
+   3.944
+  ],
+  [
+   "our",
+   4.069,
+   4.144
+  ],
+  [
+   "houses.",
+   4.194,
+   4.906666666666666
+  ]
+ ]
+}

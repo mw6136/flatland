@@ -1,0 +1,144 @@
+{
+ "text": "At last, to complete a series of minor indiscretions, at a meeting of our Local Speculative Society held at the palace of the Prefect himself,\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "0192a51dd8f46f7b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "At",
+   0.094,
+   0.169
+  ],
+  [
+   "last,",
+   0.219,
+   0.694
+  ],
+  [
+   "to",
+   0.804,
+   0.829
+  ],
+  [
+   "complete",
+   0.904,
+   1.304
+  ],
+  [
+   "a",
+   1.304,
+   1.504
+  ],
+  [
+   "series",
+   1.504,
+   2.029
+  ],
+  [
+   "of",
+   2.0789999999999997,
+   2.179
+  ],
+  [
+   "minor",
+   2.254,
+   2.5789999999999997
+  ],
+  [
+   "indiscretions,",
+   2.7039999999999997,
+   3.929
+  ],
+  [
+   "at",
+   4.079,
+   4.178999999999999
+  ],
+  [
+   "a",
+   4.178999999999999,
+   4.303999999999999
+  ],
+  [
+   "meeting",
+   4.303999999999999,
+   4.904
+  ],
+  [
+   "of",
+   4.979,
+   5.053999999999999
+  ],
+  [
+   "our",
+   5.104,
+   5.204
+  ],
+  [
+   "Local",
+   5.279,
+   5.678999999999999
+  ],
+  [
+   "Speculative",
+   5.754,
+   6.428999999999999
+  ],
+  [
+   "Society",
+   6.479,
+   7.454
+  ],
+  [
+   "held",
+   7.579,
+   7.879
+  ],
+  [
+   "at",
+   7.904,
+   7.954
+  ],
+  [
+   "the",
+   7.979,
+   8.029
+  ],
+  [
+   "palace",
+   8.104,
+   8.529
+  ],
+  [
+   "of",
+   8.579,
+   8.679
+  ],
+  [
+   "the",
+   8.679,
+   8.754
+  ],
+  [
+   "Prefect",
+   8.804,
+   9.229
+  ],
+  [
+   "himself,\u2014",
+   9.254,
+   9.951333333333332
+  ]
+ ]
+}

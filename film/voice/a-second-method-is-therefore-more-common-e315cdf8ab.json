@@ -1,0 +1,64 @@
+{
+ "text": "A second method is therefore more commonly resorted to.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "583d20bf62e0ee87",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "A",
+   0.09033333333333333,
+   0.14033333333333334
+  ],
+  [
+   "second",
+   0.21533333333333332,
+   0.5153333333333333
+  ],
+  [
+   "method",
+   0.5653333333333334,
+   1.1653333333333333
+  ],
+  [
+   "is",
+   1.2653333333333334,
+   1.3653333333333333
+  ],
+  [
+   "therefore",
+   1.4403333333333332,
+   2.1153333333333335
+  ],
+  [
+   "more",
+   2.1903333333333332,
+   2.3653333333333335
+  ],
+  [
+   "commonly",
+   2.465333333333333,
+   2.965333333333333
+  ],
+  [
+   "resorted",
+   3.0153333333333334,
+   3.5653333333333332
+  ],
+  [
+   "to.",
+   3.6403333333333334,
+   3.989333333333333
+  ]
+ ]
+}

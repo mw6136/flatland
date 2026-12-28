@@ -1,0 +1,129 @@
+{
+ "text": "\u201cNot so,\u201d replied I; \u201cbesides your motion of Northward and Southward, there is another motion which I call from right to left.\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "25355b442c86e096",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cNot",
+   0.094,
+   0.294
+  ],
+  [
+   "so,\u201d",
+   0.394,
+   0.819
+  ],
+  [
+   "replied",
+   0.944,
+   1.369
+  ],
+  [
+   "I;",
+   1.444,
+   2.069
+  ],
+  [
+   "\u201cbesides",
+   2.219,
+   2.669
+  ],
+  [
+   "your",
+   2.719,
+   2.869
+  ],
+  [
+   "motion",
+   2.919,
+   3.294
+  ],
+  [
+   "of",
+   3.344,
+   3.444
+  ],
+  [
+   "Northward",
+   3.519,
+   3.969
+  ],
+  [
+   "and",
+   4.019,
+   4.119
+  ],
+  [
+   "Southward,",
+   4.194,
+   4.994
+  ],
+  [
+   "there",
+   5.119,
+   5.219
+  ],
+  [
+   "is",
+   5.269,
+   5.344
+  ],
+  [
+   "another",
+   5.394,
+   5.694
+  ],
+  [
+   "motion",
+   5.744,
+   6.269
+  ],
+  [
+   "which",
+   6.319,
+   6.469
+  ],
+  [
+   "I",
+   6.519,
+   6.619
+  ],
+  [
+   "call",
+   6.694,
+   6.969
+  ],
+  [
+   "from",
+   7.019,
+   7.194
+  ],
+  [
+   "right",
+   7.269,
+   7.569
+  ],
+  [
+   "to",
+   7.644,
+   7.719
+  ],
+  [
+   "left.\u201d",
+   7.769,
+   8.298666666666668
+  ]
+ ]
+}

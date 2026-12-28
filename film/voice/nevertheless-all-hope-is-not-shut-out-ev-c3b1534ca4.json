@@ -1,0 +1,124 @@
+{
+ "text": "Nevertheless, all hope is not shut out, even from the Isosceles, that his posterity may ultimately rise above his degraded condition.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e6f2ed9f9e390621",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Nevertheless,",
+   0.094,
+   0.919
+  ],
+  [
+   "all",
+   1.119,
+   1.269
+  ],
+  [
+   "hope",
+   1.319,
+   1.569
+  ],
+  [
+   "is",
+   1.619,
+   1.719
+  ],
+  [
+   "not",
+   1.769,
+   1.969
+  ],
+  [
+   "shut",
+   2.069,
+   2.244
+  ],
+  [
+   "out,",
+   2.369,
+   2.844
+  ],
+  [
+   "even",
+   3.044,
+   3.269
+  ],
+  [
+   "from",
+   3.319,
+   3.469
+  ],
+  [
+   "the",
+   3.469,
+   3.519
+  ],
+  [
+   "Isosceles,",
+   3.644,
+   4.819
+  ],
+  [
+   "that",
+   4.944,
+   5.044
+  ],
+  [
+   "his",
+   5.069,
+   5.194
+  ],
+  [
+   "posterity",
+   5.244,
+   5.944
+  ],
+  [
+   "may",
+   5.994,
+   6.169
+  ],
+  [
+   "ultimately",
+   6.294,
+   6.794
+  ],
+  [
+   "rise",
+   6.869,
+   7.669
+  ],
+  [
+   "above",
+   7.769,
+   7.994
+  ],
+  [
+   "his",
+   8.019,
+   8.169
+  ],
+  [
+   "degraded",
+   8.219,
+   8.769
+  ],
+  [
+   "condition.",
+   8.819,
+   9.536
+  ]
+ ]
+}

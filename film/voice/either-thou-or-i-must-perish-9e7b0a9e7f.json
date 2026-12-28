@@ -1,0 +1,49 @@
+{
+ "text": "Either thou or I must perish.\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "235da7281bdee8e7",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Either",
+   0.09033333333333333,
+   0.3403333333333333
+  ],
+  [
+   "thou",
+   0.41533333333333333,
+   0.9403333333333334
+  ],
+  [
+   "or",
+   1.0403333333333333,
+   1.1903333333333332
+  ],
+  [
+   "I",
+   1.2653333333333334,
+   1.3903333333333334
+  ],
+  [
+   "must",
+   1.4653333333333334,
+   1.6653333333333333
+  ],
+  [
+   "perish.\u201d",
+   1.7403333333333333,
+   2.3893333333333335
+  ]
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "text": "Acting, as was their wont, in strict accordance with precedent, the highest Circles of the realm were meeting in solemn conclave,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ab3623d84097b0fc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Acting,",
+   0.144,
+   0.594
+  ],
+  [
+   "as",
+   0.749,
+   0.874
+  ],
+  [
+   "was",
+   0.924,
+   1.124
+  ],
+  [
+   "their",
+   1.174,
+   1.324
+  ],
+  [
+   "wont,",
+   1.399,
+   2.024
+  ],
+  [
+   "in",
+   2.174,
+   2.274
+  ],
+  [
+   "strict",
+   2.3489999999999998,
+   2.699
+  ],
+  [
+   "accordance",
+   2.7489999999999997,
+   3.2489999999999997
+  ],
+  [
+   "with",
+   3.299,
+   3.424
+  ],
+  [
+   "precedent,",
+   3.4739999999999998,
+   4.349
+  ],
+  [
+   "the",
+   4.474,
+   4.549
+  ],
+  [
+   "highest",
+   4.6240000000000006,
+   5.024
+  ],
+  [
+   "Circles",
+   5.099,
+   5.524
+  ],
+  [
+   "of",
+   5.549,
+   5.649
+  ],
+  [
+   "the",
+   5.649,
+   5.724
+  ],
+  [
+   "realm",
+   5.774,
+   6.174
+  ],
+  [
+   "were",
+   6.224,
+   6.274
+  ],
+  [
+   "meeting",
+   6.399,
+   6.8740000000000006
+  ],
+  [
+   "in",
+   6.949,
+   7.049
+  ],
+  [
+   "solemn",
+   7.149,
+   7.4990000000000006
+  ],
+  [
+   "conclave,",
+   7.574,
+   8.35
+  ]
+ ]
+}

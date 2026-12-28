@@ -1,0 +1,99 @@
+{
+ "text": "And now have patience with me and answer me yet one more question, best of Teachers!",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1d4e3b506f6b45ba",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "And",
+   0.069,
+   0.169
+  ],
+  [
+   "now",
+   0.219,
+   0.494
+  ],
+  [
+   "have",
+   0.544,
+   0.694
+  ],
+  [
+   "patience",
+   0.769,
+   1.269
+  ],
+  [
+   "with",
+   1.319,
+   1.469
+  ],
+  [
+   "me",
+   1.519,
+   1.644
+  ],
+  [
+   "and",
+   1.744,
+   1.844
+  ],
+  [
+   "answer",
+   1.994,
+   2.269
+  ],
+  [
+   "me",
+   2.319,
+   2.469
+  ],
+  [
+   "yet",
+   2.894,
+   3.094
+  ],
+  [
+   "one",
+   3.169,
+   3.369
+  ],
+  [
+   "more",
+   3.419,
+   3.544
+  ],
+  [
+   "question,",
+   3.644,
+   4.344
+  ],
+  [
+   "best",
+   4.519,
+   4.844
+  ],
+  [
+   "of",
+   4.894,
+   4.994
+  ],
+  [
+   "Teachers!",
+   5.069,
+   5.76
+  ]
+ ]
+}

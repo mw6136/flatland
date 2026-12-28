@@ -1,0 +1,59 @@
+{
+ "text": "It was found recorded on each occasion that:",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3d5ee62d46687b83",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "It",
+   0.09033333333333333,
+   0.16533333333333333
+  ],
+  [
+   "was",
+   0.19033333333333333,
+   0.31533333333333335
+  ],
+  [
+   "found",
+   0.36533333333333334,
+   0.6403333333333333
+  ],
+  [
+   "recorded",
+   0.6903333333333334,
+   1.4653333333333334
+  ],
+  [
+   "on",
+   1.5403333333333333,
+   1.6903333333333332
+  ],
+  [
+   "each",
+   1.7653333333333334,
+   1.9903333333333333
+  ],
+  [
+   "occasion",
+   2.0403333333333333,
+   2.5653333333333332
+  ],
+  [
+   "that:",
+   2.6403333333333334,
+   3.0933333333333333
+  ]
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "text": "and in every art, science, and social pursuit they rapidly overtake and distance their Triangular competitors.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6c0cee9fee16ea1b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.069,
+   0.169
+  ],
+  [
+   "in",
+   0.219,
+   0.319
+  ],
+  [
+   "every",
+   0.394,
+   0.669
+  ],
+  [
+   "art,",
+   0.769,
+   1.194
+  ],
+  [
+   "science,",
+   1.394,
+   1.919
+  ],
+  [
+   "and",
+   2.094,
+   2.169
+  ],
+  [
+   "social",
+   2.244,
+   2.5940000000000003
+  ],
+  [
+   "pursuit",
+   2.644,
+   3.444
+  ],
+  [
+   "they",
+   3.544,
+   3.694
+  ],
+  [
+   "rapidly",
+   3.769,
+   4.194
+  ],
+  [
+   "overtake",
+   4.244,
+   4.794
+  ],
+  [
+   "and",
+   4.843999999999999,
+   4.944
+  ],
+  [
+   "distance",
+   4.994,
+   5.794
+  ],
+  [
+   "their",
+   5.869,
+   6.018999999999999
+  ],
+  [
+   "Triangular",
+   6.069,
+   6.718999999999999
+  ],
+  [
+   "competitors.",
+   6.768999999999999,
+   7.673333333333333
+  ]
+ ]
+}

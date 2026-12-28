@@ -1,0 +1,69 @@
+{
+ "text": "Theoretically, this doctrine is unquestionable; but it has practical drawbacks.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3e553f71686b4988",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Theoretically,",
+   0.09033333333333333,
+   0.9403333333333334
+  ],
+  [
+   "this",
+   1.0653333333333332,
+   1.2653333333333334
+  ],
+  [
+   "doctrine",
+   1.3403333333333334,
+   1.7403333333333333
+  ],
+  [
+   "is",
+   1.7903333333333333,
+   1.8903333333333334
+  ],
+  [
+   "unquestionable;",
+   1.9653333333333334,
+   3.1653333333333333
+  ],
+  [
+   "but",
+   3.2903333333333333,
+   3.3903333333333334
+  ],
+  [
+   "it",
+   3.4403333333333332,
+   3.4903333333333335
+  ],
+  [
+   "has",
+   3.5403333333333333,
+   3.7653333333333334
+  ],
+  [
+   "practical",
+   3.840333333333333,
+   4.315333333333333
+  ],
+  [
+   "drawbacks.",
+   4.390333333333333,
+   5.141333333333334
+  ]
+ ]
+}

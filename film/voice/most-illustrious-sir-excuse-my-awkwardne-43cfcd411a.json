@@ -1,0 +1,169 @@
+{
+ "text": "Most illustrious Sir, excuse my awkwardness, which arises not from ignorance of the usages of polite society, but from a little surprise and nervousness, consequent on this somewhat unexpected visit.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4e5a2c818207ca1e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Most",
+   0.094,
+   0.344
+  ],
+  [
+   "illustrious",
+   0.394,
+   0.944
+  ],
+  [
+   "Sir,",
+   1.019,
+   1.219
+  ],
+  [
+   "excuse",
+   1.669,
+   2.044
+  ],
+  [
+   "my",
+   2.219,
+   2.444
+  ],
+  [
+   "awkwardness,",
+   2.569,
+   3.469
+  ],
+  [
+   "which",
+   3.594,
+   3.769
+  ],
+  [
+   "arises",
+   3.819,
+   4.344
+  ],
+  [
+   "not",
+   4.394,
+   4.594
+  ],
+  [
+   "from",
+   4.644,
+   4.794
+  ],
+  [
+   "ignorance",
+   4.919,
+   5.519
+  ],
+  [
+   "of",
+   5.594,
+   5.694
+  ],
+  [
+   "the",
+   5.694,
+   5.769
+  ],
+  [
+   "usages",
+   5.844,
+   6.444
+  ],
+  [
+   "of",
+   6.494,
+   6.594
+  ],
+  [
+   "polite",
+   6.669,
+   7.044
+  ],
+  [
+   "society,",
+   7.094,
+   8.119
+  ],
+  [
+   "but",
+   8.244,
+   8.369
+  ],
+  [
+   "from",
+   8.419,
+   8.544
+  ],
+  [
+   "a",
+   8.544,
+   8.644
+  ],
+  [
+   "little",
+   8.644,
+   8.894
+  ],
+  [
+   "surprise",
+   8.969,
+   9.694
+  ],
+  [
+   "and",
+   9.769,
+   9.869
+  ],
+  [
+   "nervousness,",
+   9.919,
+   10.869
+  ],
+  [
+   "consequent",
+   10.994,
+   11.719
+  ],
+  [
+   "on",
+   11.819,
+   11.894
+  ],
+  [
+   "this",
+   11.944,
+   12.094
+  ],
+  [
+   "somewhat",
+   12.194,
+   12.619
+  ],
+  [
+   "unexpected",
+   12.744,
+   13.469
+  ],
+  [
+   "visit.",
+   13.519,
+   13.973333333333333
+  ]
+ ]
+}

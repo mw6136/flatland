@@ -1,0 +1,49 @@
+{
+ "text": "There the difficulty is much greater.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e6fb961f203fa86e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "There",
+   0.11166666666666666,
+   0.26166666666666666
+  ],
+  [
+   "the",
+   0.31166666666666665,
+   0.38666666666666666
+  ],
+  [
+   "difficulty",
+   0.43666666666666665,
+   1.3616666666666666
+  ],
+  [
+   "is",
+   1.4866666666666666,
+   1.5866666666666667
+  ],
+  [
+   "much",
+   1.6616666666666666,
+   1.9116666666666666
+  ],
+  [
+   "greater.",
+   1.9866666666666666,
+   2.688
+  ]
+ ]
+}

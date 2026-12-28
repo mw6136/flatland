@@ -1,0 +1,74 @@
+{
+ "text": "Otherwise the angles might inflict on the unwary Feeler irreparable injury.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "33c6711a711d45c9",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Otherwise",
+   0.069,
+   0.8324765625
+  ],
+  [
+   "the",
+   0.8324765625,
+   1.07446875
+  ],
+  [
+   "angles",
+   1.07446875,
+   1.5285703125
+  ],
+  [
+   "might",
+   1.5285703125,
+   1.992995535714286
+  ],
+  [
+   "inflict",
+   1.992995535714286,
+   2.7785703125000003
+  ],
+  [
+   "on",
+   2.7785703125000003,
+   2.928375
+  ],
+  [
+   "the",
+   2.928375,
+   3.1793794642857143
+  ],
+  [
+   "unwary",
+   3.1793794642857143,
+   3.7385312500000003
+  ],
+  [
+   "Feeler",
+   3.7385312500000003,
+   4.4520078125
+  ],
+  [
+   "irreparable",
+   4.4520078125,
+   5.11891369047619
+  ],
+  [
+   "injury.",
+   5.11891369047619,
+   5.589333333333333
+  ]
+ ]
+}

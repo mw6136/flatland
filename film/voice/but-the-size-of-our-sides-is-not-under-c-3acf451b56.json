@@ -1,0 +1,69 @@
+{
+ "text": "But the size of our sides is not under consideration.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "319795e82ebe4d57",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "the",
+   0.169,
+   0.244
+  ],
+  [
+   "size",
+   0.344,
+   0.719
+  ],
+  [
+   "of",
+   0.744,
+   0.819
+  ],
+  [
+   "our",
+   0.844,
+   0.994
+  ],
+  [
+   "sides",
+   1.069,
+   1.794
+  ],
+  [
+   "is",
+   1.919,
+   2.044
+  ],
+  [
+   "not",
+   2.119,
+   2.394
+  ],
+  [
+   "under",
+   2.444,
+   2.694
+  ],
+  [
+   "consideration.",
+   2.744,
+   3.8186666666666667
+  ]
+ ]
+}

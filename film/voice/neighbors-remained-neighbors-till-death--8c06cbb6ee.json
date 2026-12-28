@@ -1,0 +1,59 @@
+{
+ "text": "Neighbors remained neighbors till death did them part.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ff2825c07f079a4a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Neighbors",
+   0.11533333333333333,
+   0.5403333333333333
+  ],
+  [
+   "remained",
+   0.5903333333333334,
+   1.0153333333333334
+  ],
+  [
+   "neighbors",
+   1.0903333333333334,
+   1.8153333333333332
+  ],
+  [
+   "till",
+   1.9153333333333333,
+   2.090333333333333
+  ],
+  [
+   "death",
+   2.1653333333333333,
+   2.465333333333333
+  ],
+  [
+   "did",
+   2.5403333333333333,
+   2.715333333333333
+  ],
+  [
+   "them",
+   2.7403333333333335,
+   2.8903333333333334
+  ],
+  [
+   "part.",
+   2.965333333333333,
+   3.477333333333333
+  ]
+ ]
+}

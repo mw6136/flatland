@@ -1,0 +1,164 @@
+{
+ "text": "All beings in Flatland, animate or inanimate, no matter what their form, present to our view the same, or nearly the same, appearance, viz. that of a straight Line.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "90b654ebad9fdf4a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "All",
+   0.119,
+   0.244
+  ],
+  [
+   "beings",
+   0.294,
+   0.694
+  ],
+  [
+   "in",
+   0.744,
+   0.844
+  ],
+  [
+   "Flatland,",
+   0.919,
+   1.644
+  ],
+  [
+   "animate",
+   1.869,
+   2.344
+  ],
+  [
+   "or",
+   2.419,
+   2.469
+  ],
+  [
+   "inanimate,",
+   2.619,
+   3.394
+  ],
+  [
+   "no",
+   3.519,
+   3.694
+  ],
+  [
+   "matter",
+   3.744,
+   4.019
+  ],
+  [
+   "what",
+   4.069,
+   4.194
+  ],
+  [
+   "their",
+   4.244,
+   4.394
+  ],
+  [
+   "form,",
+   4.494,
+   5.119
+  ],
+  [
+   "present",
+   5.244,
+   5.594
+  ],
+  [
+   "to",
+   5.644,
+   5.694
+  ],
+  [
+   "our",
+   5.794,
+   5.869
+  ],
+  [
+   "view",
+   5.919,
+   6.044
+  ],
+  [
+   "the",
+   6.119,
+   6.194
+  ],
+  [
+   "same,",
+   6.294,
+   6.869
+  ],
+  [
+   "or",
+   7.019,
+   7.069
+  ],
+  [
+   "nearly",
+   7.169,
+   7.419
+  ],
+  [
+   "the",
+   7.469,
+   7.544
+  ],
+  [
+   "same,",
+   7.644,
+   8.144
+  ],
+  [
+   "appearance,",
+   8.264,
+   9.089
+  ],
+  [
+   "viz.",
+   9.214,
+   9.589
+  ],
+  [
+   "that",
+   9.639,
+   9.764
+  ],
+  [
+   "of",
+   9.863999999999999,
+   9.914
+  ],
+  [
+   "a",
+   9.914,
+   10.039
+  ],
+  [
+   "straight",
+   10.039,
+   10.389
+  ],
+  [
+   "Line.",
+   10.439,
+   10.964
+  ]
+ ]
+}

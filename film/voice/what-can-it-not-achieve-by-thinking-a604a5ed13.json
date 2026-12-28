@@ -1,0 +1,54 @@
+{
+ "text": "What can It not achieve by thinking!",
+ "voice": "KokoroVoice(name='af_nicole', speed=0.92, pitch=1.08, reverb=0.45, reverb_seconds=3.0, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d0b730fdeadc4a16",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "What",
+   0.1067901234567901,
+   0.2919753086419753
+  ],
+  [
+   "can",
+   0.3382716049382716,
+   0.43086419753086413
+  ],
+  [
+   "It",
+   0.45401234567901233,
+   0.5234567901234568
+  ],
+  [
+   "not",
+   0.569753086419753,
+   0.8012345679012345
+  ],
+  [
+   "achieve",
+   0.8475308641975308,
+   1.4725308641975308
+  ],
+  [
+   "by",
+   1.5419753086419752,
+   1.680864197530864
+  ],
+  [
+   "thinking!",
+   1.7503086419753087,
+   2.271604938271605
+  ]
+ ]
+}

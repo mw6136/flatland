@@ -1,0 +1,44 @@
+{
+ "text": "Once, twice, thrice! \u2019Tis done!\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "df941a1dc8a1a1b1",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Once,",
+   0.16808510638297874,
+   0.46063829787234045
+  ],
+  [
+   "twice,",
+   0.5404255319148936,
+   0.8861702127659574
+  ],
+  [
+   "thrice!",
+   1.1095744680851065,
+   1.5351063829787235
+  ],
+  [
+   "\u2019Tis",
+   2.0031914893617024,
+   2.1893617021276595
+  ],
+  [
+   "done!\u201d",
+   2.2425531914893613,
+   3.1734042553191486
+  ]
+ ]
+}

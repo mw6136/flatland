@@ -1,0 +1,149 @@
+{
+ "text": "Even if you had completed your third year in the Pentagonal and Hexagonal classes in the University, and were perfect in the theory of the subject,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1efd8f7e06ba68ca",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Even",
+   0.119,
+   0.369
+  ],
+  [
+   "if",
+   0.444,
+   0.544
+  ],
+  [
+   "you",
+   0.594,
+   0.644
+  ],
+  [
+   "had",
+   0.694,
+   0.794
+  ],
+  [
+   "completed",
+   0.844,
+   1.394
+  ],
+  [
+   "your",
+   1.444,
+   1.544
+  ],
+  [
+   "third",
+   1.719,
+   2.069
+  ],
+  [
+   "year",
+   2.144,
+   2.419
+  ],
+  [
+   "in",
+   2.819,
+   2.919
+  ],
+  [
+   "the",
+   2.919,
+   2.969
+  ],
+  [
+   "Pentagonal",
+   3.019,
+   3.794
+  ],
+  [
+   "and",
+   3.869,
+   3.944
+  ],
+  [
+   "Hexagonal",
+   3.994,
+   4.644
+  ],
+  [
+   "classes",
+   4.694,
+   5.519
+  ],
+  [
+   "in",
+   5.619,
+   5.719
+  ],
+  [
+   "the",
+   5.719,
+   5.769
+  ],
+  [
+   "University,",
+   5.819,
+   6.994
+  ],
+  [
+   "and",
+   7.144,
+   7.219
+  ],
+  [
+   "were",
+   7.244,
+   7.294
+  ],
+  [
+   "perfect",
+   7.394,
+   8.169
+  ],
+  [
+   "in",
+   8.269,
+   8.369
+  ],
+  [
+   "the",
+   8.369,
+   8.444
+  ],
+  [
+   "theory",
+   8.544,
+   8.944
+  ],
+  [
+   "of",
+   8.994,
+   9.094
+  ],
+  [
+   "the",
+   9.094,
+   9.169
+  ],
+  [
+   "subject,",
+   9.244,
+   9.877333333333333
+  ]
+ ]
+}

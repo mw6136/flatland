@@ -1,0 +1,164 @@
+{
+ "text": "\u201cNot at all silly,\u201d said I, losing my temper; \u201chere for example, I take this Square,\u201d\u2014and, at the word, I grasped a movable Square, which was lying at hand\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3b576091b093eaeb",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cNot",
+   0.094,
+   0.244
+  ],
+  [
+   "at",
+   0.269,
+   0.344
+  ],
+  [
+   "all",
+   0.444,
+   0.569
+  ],
+  [
+   "silly,\u201d",
+   0.669,
+   1.144
+  ],
+  [
+   "said",
+   1.319,
+   1.494
+  ],
+  [
+   "I,",
+   1.644,
+   1.794
+  ],
+  [
+   "losing",
+   1.894,
+   2.194
+  ],
+  [
+   "my",
+   2.244,
+   2.394
+  ],
+  [
+   "temper;",
+   2.444,
+   3.144
+  ],
+  [
+   "\u201chere",
+   3.344,
+   3.519
+  ],
+  [
+   "for",
+   3.569,
+   3.619
+  ],
+  [
+   "example,",
+   3.694,
+   4.169
+  ],
+  [
+   "I",
+   4.244,
+   4.344
+  ],
+  [
+   "take",
+   4.419,
+   4.669
+  ],
+  [
+   "this",
+   4.719,
+   4.844
+  ],
+  [
+   "Square,\u201d\u2014and,",
+   4.919,
+   5.969
+  ],
+  [
+   "at",
+   6.1290000000000004,
+   6.179
+  ],
+  [
+   "the",
+   6.229,
+   6.304
+  ],
+  [
+   "word,",
+   6.3790000000000004,
+   6.829000000000001
+  ],
+  [
+   "I",
+   6.929,
+   7.029
+  ],
+  [
+   "grasped",
+   7.104,
+   7.5040000000000004
+  ],
+  [
+   "a",
+   7.5040000000000004,
+   7.679
+  ],
+  [
+   "movable",
+   7.679,
+   8.079
+  ],
+  [
+   "Square,",
+   8.154,
+   8.754
+  ],
+  [
+   "which",
+   8.879,
+   9.004
+  ],
+  [
+   "was",
+   9.029,
+   9.154
+  ],
+  [
+   "lying",
+   9.203999999999999,
+   9.529
+  ],
+  [
+   "at",
+   9.578999999999999,
+   9.654
+  ],
+  [
+   "hand\u2014",
+   9.729,
+   10.243333333333332
+  ]
+ ]
+}

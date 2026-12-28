@@ -1,0 +1,179 @@
+{
+ "text": "And how many solids or sides will appertain to this Being whom I am to generate by the motion of my inside in an \u201cupward\u201d direction, and whom you call a Cube?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "fa77debcae9c13a5",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "And",
+   0.069,
+   0.144
+  ],
+  [
+   "how",
+   0.194,
+   0.344
+  ],
+  [
+   "many",
+   0.394,
+   0.594
+  ],
+  [
+   "solids",
+   0.694,
+   1.119
+  ],
+  [
+   "or",
+   1.194,
+   1.244
+  ],
+  [
+   "sides",
+   1.394,
+   1.994
+  ],
+  [
+   "will",
+   2.044,
+   2.169
+  ],
+  [
+   "appertain",
+   2.294,
+   2.744
+  ],
+  [
+   "to",
+   2.794,
+   2.819
+  ],
+  [
+   "this",
+   2.919,
+   3.544
+  ],
+  [
+   "Being",
+   3.644,
+   3.894
+  ],
+  [
+   "whom",
+   3.944,
+   4.169
+  ],
+  [
+   "I",
+   4.269,
+   4.444
+  ],
+  [
+   "am",
+   4.519,
+   4.569
+  ],
+  [
+   "to",
+   4.619,
+   4.644
+  ],
+  [
+   "generate",
+   4.769,
+   5.319
+  ],
+  [
+   "by",
+   5.369,
+   5.494
+  ],
+  [
+   "the",
+   5.519,
+   5.569
+  ],
+  [
+   "motion",
+   5.619,
+   5.969
+  ],
+  [
+   "of",
+   5.994,
+   6.069
+  ],
+  [
+   "my",
+   6.119,
+   6.319
+  ],
+  [
+   "inside",
+   6.394,
+   7.369
+  ],
+  [
+   "in",
+   7.469,
+   7.544
+  ],
+  [
+   "an",
+   7.619,
+   7.669
+  ],
+  [
+   "\u201cupward\u201d",
+   7.844,
+   8.144
+  ],
+  [
+   "direction,",
+   8.219,
+   9.219
+  ],
+  [
+   "and",
+   9.344,
+   9.419
+  ],
+  [
+   "whom",
+   9.469,
+   9.644
+  ],
+  [
+   "you",
+   9.694,
+   9.744
+  ],
+  [
+   "call",
+   9.819,
+   10.069
+  ],
+  [
+   "a",
+   10.069,
+   10.269
+  ],
+  [
+   "Cube?",
+   10.269,
+   10.794666666666666
+  ]
+ ]
+}

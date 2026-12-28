@@ -1,0 +1,64 @@
+{
+ "text": "Section two. Of the climate and houses in Flatland.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1f3001e0f65e82a7",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Section",
+   0.11166666666666666,
+   0.5366666666666666
+  ],
+  [
+   "two.",
+   0.6366666666666667,
+   0.9116666666666666
+  ],
+  [
+   "Of",
+   1.4216666666666666,
+   1.5216666666666667
+  ],
+  [
+   "the",
+   1.5216666666666667,
+   1.5966666666666667
+  ],
+  [
+   "climate",
+   1.6716666666666666,
+   2.171666666666667
+  ],
+  [
+   "and",
+   2.2466666666666666,
+   2.3216666666666668
+  ],
+  [
+   "houses",
+   2.3716666666666666,
+   2.9716666666666667
+  ],
+  [
+   "in",
+   3.046666666666667,
+   3.1466666666666665
+  ],
+  [
+   "Flatland.",
+   3.2216666666666667,
+   3.9
+  ]
+ ]
+}

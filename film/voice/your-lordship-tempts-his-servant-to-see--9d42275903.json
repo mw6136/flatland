@@ -1,0 +1,94 @@
+{
+ "text": "Your Lordship tempts his servant to see whether he remembers the revelations imparted to him.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "bbcf9b5597c2a7de",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Your",
+   0.069,
+   0.169
+  ],
+  [
+   "Lordship",
+   0.269,
+   0.969
+  ],
+  [
+   "tempts",
+   1.069,
+   1.394
+  ],
+  [
+   "his",
+   1.444,
+   1.544
+  ],
+  [
+   "servant",
+   1.619,
+   2.094
+  ],
+  [
+   "to",
+   2.169,
+   2.194
+  ],
+  [
+   "see",
+   2.319,
+   2.469
+  ],
+  [
+   "whether",
+   2.594,
+   3.019
+  ],
+  [
+   "he",
+   3.094,
+   3.194
+  ],
+  [
+   "remembers",
+   3.269,
+   3.794
+  ],
+  [
+   "the",
+   3.844,
+   3.919
+  ],
+  [
+   "revelations",
+   3.969,
+   4.969
+  ],
+  [
+   "imparted",
+   5.069,
+   5.644
+  ],
+  [
+   "to",
+   5.694,
+   5.719
+  ],
+  [
+   "him.",
+   5.819,
+   6.1866666666666665
+  ]
+ ]
+}

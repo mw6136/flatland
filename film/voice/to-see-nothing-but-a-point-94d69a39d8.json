@@ -1,0 +1,49 @@
+{
+ "text": "To see nothing but a Point!",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9b851dc5e99ad694",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "To",
+   0.09033333333333333,
+   0.19033333333333333
+  ],
+  [
+   "see",
+   0.2653333333333333,
+   0.44033333333333335
+  ],
+  [
+   "nothing",
+   0.49033333333333334,
+   1.1403333333333334
+  ],
+  [
+   "but",
+   1.2403333333333333,
+   1.3403333333333334
+  ],
+  [
+   "a",
+   1.3903333333333334,
+   1.4403333333333332
+  ],
+  [
+   "Point!",
+   1.5153333333333334,
+   2.1546666666666665
+  ]
+ ]
+}

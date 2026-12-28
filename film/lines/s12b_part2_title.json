@@ -1,0 +1,38 @@
+{
+ "section": "s12b_part2_title",
+ "title": "Part II title page, with epigraph",
+ "parts": [
+  {
+   "scene": "S12B",
+   "first": "s12b.000",
+   "last": "s12b.002"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s12b.000",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 1,
+   "pause": 1.2,
+   "text": "PART II"
+  },
+  {
+   "id": "s12b.001",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 2,
+   "pause": 0.8,
+   "text": "OTHER WORLDS"
+  },
+  {
+   "id": "s12b.002",
+   "speaker": "narrator",
+   "kind": "card",
+   "para": 3,
+   "pause": 3.0,
+   "text": "“O brave new worlds, That have such people in them!”"
+  }
+ ]
+}

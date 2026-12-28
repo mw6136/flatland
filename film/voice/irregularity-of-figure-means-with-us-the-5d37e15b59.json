@@ -1,0 +1,144 @@
+{
+ "text": "\u201cIrregularity of Figure\u201d means with us the same as, or more than, a combination of moral obliquity and criminality with you, and is treated accordingly.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "915a137f058da957",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cIrregularity",
+   0.094,
+   0.894
+  ],
+  [
+   "of",
+   0.944,
+   1.044
+  ],
+  [
+   "Figure\u201d",
+   1.119,
+   1.694
+  ],
+  [
+   "means",
+   1.919,
+   2.294
+  ],
+  [
+   "with",
+   2.344,
+   2.469
+  ],
+  [
+   "us",
+   2.494,
+   2.669
+  ],
+  [
+   "the",
+   2.719,
+   2.794
+  ],
+  [
+   "same",
+   2.869,
+   3.219
+  ],
+  [
+   "as,",
+   3.319,
+   3.744
+  ],
+  [
+   "or",
+   3.919,
+   4.019
+  ],
+  [
+   "more",
+   4.094,
+   4.319
+  ],
+  [
+   "than,",
+   4.369,
+   4.669
+  ],
+  [
+   "a",
+   4.794,
+   4.844
+  ],
+  [
+   "combination",
+   4.894,
+   5.619
+  ],
+  [
+   "of",
+   5.669,
+   5.769
+  ],
+  [
+   "moral",
+   5.844,
+   6.169
+  ],
+  [
+   "obliquity",
+   6.219,
+   6.844
+  ],
+  [
+   "and",
+   6.894,
+   6.969
+  ],
+  [
+   "criminality",
+   7.019,
+   7.669
+  ],
+  [
+   "with",
+   7.719,
+   7.869
+  ],
+  [
+   "you,",
+   7.944,
+   8.519
+  ],
+  [
+   "and",
+   8.644,
+   8.719
+  ],
+  [
+   "is",
+   8.769,
+   8.894
+  ],
+  [
+   "treated",
+   8.969,
+   9.469
+  ],
+  [
+   "accordingly.",
+   9.569,
+   10.432
+  ]
+ ]
+}

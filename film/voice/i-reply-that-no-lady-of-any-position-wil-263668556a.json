@@ -1,0 +1,84 @@
+{
+ "text": "I reply that no Lady of any position will marry an uncertified Triangle.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d670d1b8e1b35528",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.069,
+   0.169
+  ],
+  [
+   "reply",
+   0.219,
+   0.669
+  ],
+  [
+   "that",
+   0.719,
+   0.869
+  ],
+  [
+   "no",
+   0.944,
+   1.144
+  ],
+  [
+   "Lady",
+   1.194,
+   1.494
+  ],
+  [
+   "of",
+   1.544,
+   1.619
+  ],
+  [
+   "any",
+   1.694,
+   1.819
+  ],
+  [
+   "position",
+   1.869,
+   2.619
+  ],
+  [
+   "will",
+   2.694,
+   2.819
+  ],
+  [
+   "marry",
+   2.894,
+   3.519
+  ],
+  [
+   "an",
+   3.669,
+   3.719
+  ],
+  [
+   "uncertified",
+   3.819,
+   4.769
+  ],
+  [
+   "Triangle.",
+   4.844,
+   5.546666666666667
+  ]
+ ]
+}

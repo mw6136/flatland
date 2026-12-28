@@ -1,0 +1,149 @@
+{
+ "text": "who is bound by oath never to permit the child henceforth to enter his former home or so much as to look upon his relations again,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b99b95f88b789fae",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "who",
+   0.069,
+   0.169
+  ],
+  [
+   "is",
+   0.269,
+   0.369
+  ],
+  [
+   "bound",
+   0.444,
+   0.869
+  ],
+  [
+   "by",
+   0.919,
+   1.144
+  ],
+  [
+   "oath",
+   1.319,
+   1.869
+  ],
+  [
+   "never",
+   1.994,
+   2.244
+  ],
+  [
+   "to",
+   2.294,
+   2.319
+  ],
+  [
+   "permit",
+   2.419,
+   2.769
+  ],
+  [
+   "the",
+   2.819,
+   2.894
+  ],
+  [
+   "child",
+   2.944,
+   3.294
+  ],
+  [
+   "henceforth",
+   3.344,
+   4.094
+  ],
+  [
+   "to",
+   4.169,
+   4.194
+  ],
+  [
+   "enter",
+   4.344,
+   4.519
+  ],
+  [
+   "his",
+   4.569,
+   4.719
+  ],
+  [
+   "former",
+   4.794,
+   5.069
+  ],
+  [
+   "home",
+   5.119,
+   5.844
+  ],
+  [
+   "or",
+   5.944,
+   5.994
+  ],
+  [
+   "so",
+   6.144,
+   6.344
+  ],
+  [
+   "much",
+   6.394,
+   6.969
+  ],
+  [
+   "as",
+   7.094,
+   7.244
+  ],
+  [
+   "to",
+   7.294,
+   7.319
+  ],
+  [
+   "look",
+   7.419,
+   7.594
+  ],
+  [
+   "upon",
+   7.644,
+   7.919
+  ],
+  [
+   "his",
+   7.969,
+   8.119
+  ],
+  [
+   "relations",
+   8.169,
+   8.794
+  ],
+  [
+   "again,",
+   8.844,
+   9.344
+  ]
+ ]
+}

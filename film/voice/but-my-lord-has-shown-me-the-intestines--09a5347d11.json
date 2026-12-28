@@ -1,0 +1,159 @@
+{
+ "text": "But my Lord has shown me the intestines of all my countrymen in the Land of Two Dimensions by taking me with him into the Land of Three.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "93c1688fb68701ba",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "my",
+   0.169,
+   0.319
+  ],
+  [
+   "Lord",
+   0.369,
+   0.694
+  ],
+  [
+   "has",
+   0.744,
+   0.869
+  ],
+  [
+   "shown",
+   0.944,
+   1.169
+  ],
+  [
+   "me",
+   1.219,
+   1.344
+  ],
+  [
+   "the",
+   1.469,
+   1.519
+  ],
+  [
+   "intestines",
+   1.619,
+   2.394
+  ],
+  [
+   "of",
+   2.444,
+   2.544
+  ],
+  [
+   "all",
+   2.669,
+   2.794
+  ],
+  [
+   "my",
+   2.844,
+   2.994
+  ],
+  [
+   "countrymen",
+   3.044,
+   3.944
+  ],
+  [
+   "in",
+   4.044,
+   4.144
+  ],
+  [
+   "the",
+   4.144,
+   4.219
+  ],
+  [
+   "Land",
+   4.269,
+   4.594
+  ],
+  [
+   "of",
+   4.644,
+   4.744
+  ],
+  [
+   "Two",
+   4.844,
+   4.994
+  ],
+  [
+   "Dimensions",
+   5.094,
+   6.244
+  ],
+  [
+   "by",
+   6.344,
+   6.494
+  ],
+  [
+   "taking",
+   6.544,
+   6.894
+  ],
+  [
+   "me",
+   6.944,
+   7.019
+  ],
+  [
+   "with",
+   7.094,
+   7.269
+  ],
+  [
+   "him",
+   7.319,
+   7.769
+  ],
+  [
+   "into",
+   7.869,
+   8.069
+  ],
+  [
+   "the",
+   8.119,
+   8.194
+  ],
+  [
+   "Land",
+   8.244,
+   8.594
+  ],
+  [
+   "of",
+   8.644,
+   8.744
+  ],
+  [
+   "Three.",
+   8.844,
+   9.194
+  ]
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "text": "I am many Circles in one.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4e5bbae66321d625",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.22127659574468087,
+   0.38085106382978723
+  ],
+  [
+   "am",
+   0.46063829787234045,
+   0.5138297872340426
+  ],
+  [
+   "many",
+   0.5670212765957447,
+   0.8063829787234043
+  ],
+  [
+   "Circles",
+   0.8861702127659574,
+   1.3914893617021278
+  ],
+  [
+   "in",
+   1.44468085106383,
+   1.5510638297872341
+  ],
+  [
+   "one.",
+   1.6042553191489364,
+   2.5085106382978726
+  ]
+ ]
+}

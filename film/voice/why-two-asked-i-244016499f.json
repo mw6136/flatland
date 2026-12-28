@@ -1,0 +1,39 @@
+{
+ "text": "\u201cWhy two?\u201d asked I.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "628ac2bcf9247565",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cWhy",
+   0.11166666666666666,
+   0.3616666666666667
+  ],
+  [
+   "two?\u201d",
+   0.46166666666666667,
+   0.8866666666666667
+  ],
+  [
+   "asked",
+   1.2966666666666666,
+   1.5716666666666668
+  ],
+  [
+   "I.",
+   1.6216666666666666,
+   2.094666666666667
+  ]
+ ]
+}

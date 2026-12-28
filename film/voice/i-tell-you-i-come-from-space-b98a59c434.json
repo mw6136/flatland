@@ -1,0 +1,54 @@
+{
+ "text": "I tell you I come from Space.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ff459faac2466489",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.1946808510638298,
+   0.301063829787234
+  ],
+  [
+   "tell",
+   0.3542553191489362,
+   0.5670212765957447
+  ],
+  [
+   "you",
+   0.6202127659574468,
+   0.7000000000000001
+  ],
+  [
+   "I",
+   0.7531914893617021,
+   0.8595744680851065
+  ],
+  [
+   "come",
+   0.9127659574468086,
+   1.1255319148936171
+  ],
+  [
+   "from",
+   1.1787234042553194,
+   1.3382978723404255
+  ],
+  [
+   "Space.",
+   1.4180851063829787,
+   2.5882978723404255
+  ]
+ ]
+}

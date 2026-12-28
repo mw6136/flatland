@@ -1,0 +1,124 @@
+{
+ "text": "Nothing was visible, nor could be visible, to us, except straight Lines; and the necessity of this I will speedily demonstrate.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f3e1e7c6f2f96549",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Nothing",
+   0.094,
+   0.469
+  ],
+  [
+   "was",
+   0.519,
+   0.669
+  ],
+  [
+   "visible,",
+   0.719,
+   1.344
+  ],
+  [
+   "nor",
+   1.494,
+   1.694
+  ],
+  [
+   "could",
+   1.744,
+   1.869
+  ],
+  [
+   "be",
+   1.919,
+   2.019
+  ],
+  [
+   "visible,",
+   2.069,
+   2.494
+  ],
+  [
+   "to",
+   2.569,
+   2.669
+  ],
+  [
+   "us,",
+   2.719,
+   3.169
+  ],
+  [
+   "except",
+   3.319,
+   3.669
+  ],
+  [
+   "straight",
+   3.719,
+   4.044
+  ],
+  [
+   "Lines;",
+   4.094,
+   4.994
+  ],
+  [
+   "and",
+   5.119,
+   5.194
+  ],
+  [
+   "the",
+   5.219,
+   5.269
+  ],
+  [
+   "necessity",
+   5.294,
+   5.844
+  ],
+  [
+   "of",
+   5.894,
+   5.969
+  ],
+  [
+   "this",
+   6.019,
+   6.444
+  ],
+  [
+   "I",
+   6.544,
+   6.644
+  ],
+  [
+   "will",
+   6.694,
+   6.819
+  ],
+  [
+   "speedily",
+   6.919,
+   7.444
+  ],
+  [
+   "demonstrate.",
+   7.519,
+   8.298666666666668
+  ]
+ ]
+}

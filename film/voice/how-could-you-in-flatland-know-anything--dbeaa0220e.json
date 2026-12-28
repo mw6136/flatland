@@ -1,0 +1,84 @@
+{
+ "text": "\u201cHow could you in Flatland know anything about angles and degrees, or minutes?",
+ "voice": "KokoroVoice(name='am_fenrir', speed=1.0, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "780a8a1ca5510b6f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cHow",
+   0.108,
+   0.283
+  ],
+  [
+   "could",
+   0.333,
+   0.458
+  ],
+  [
+   "you",
+   0.508,
+   0.608
+  ],
+  [
+   "in",
+   0.658,
+   0.758
+  ],
+  [
+   "Flatland",
+   0.833,
+   1.308
+  ],
+  [
+   "know",
+   1.383,
+   1.583
+  ],
+  [
+   "anything",
+   1.658,
+   2.083
+  ],
+  [
+   "about",
+   2.133,
+   2.408
+  ],
+  [
+   "angles",
+   2.483,
+   2.908
+  ],
+  [
+   "and",
+   2.958,
+   3.033
+  ],
+  [
+   "degrees,",
+   3.058,
+   3.633
+  ],
+  [
+   "or",
+   3.783,
+   3.933
+  ],
+  [
+   "minutes?",
+   4.008,
+   4.508666666666667
+  ]
+ ]
+}

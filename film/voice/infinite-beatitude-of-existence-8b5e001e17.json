@@ -1,0 +1,39 @@
+{
+ "text": "\u201cInfinite beatitude of existence!",
+ "voice": "KokoroVoice(name='af_nicole', speed=0.92, pitch=1.08, reverb=0.45, reverb_seconds=3.0, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "543d1b0fd62e1bd8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cInfinite",
+   0.11358024691358024,
+   0.6691358024691357
+  ],
+  [
+   "beatitude",
+   0.7617283950617283,
+   1.9191358024691356
+  ],
+  [
+   "of",
+   2.0348765432098763,
+   2.104320987654321
+  ],
+  [
+   "existence!",
+   2.1506172839506172,
+   2.9432098765432095
+  ]
+ ]
+}

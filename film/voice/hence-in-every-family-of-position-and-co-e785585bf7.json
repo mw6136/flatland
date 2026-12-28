@@ -1,0 +1,174 @@
+{
+ "text": "Hence, in every family of position and consideration, \u201cback motion\u201d is as prevalent as time itself; and the husbands and sons in these households enjoy immunity at least from invisible attacks.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "a15360c9d6b44e8f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Hence,",
+   0.069,
+   0.444
+  ],
+  [
+   "in",
+   0.609,
+   0.709
+  ],
+  [
+   "every",
+   0.7839999999999999,
+   1.034
+  ],
+  [
+   "family",
+   1.109,
+   1.534
+  ],
+  [
+   "of",
+   1.5590000000000002,
+   1.6340000000000001
+  ],
+  [
+   "position",
+   1.6840000000000002,
+   2.209
+  ],
+  [
+   "and",
+   2.259,
+   2.334
+  ],
+  [
+   "consideration,",
+   2.384,
+   3.634
+  ],
+  [
+   "\u201cback",
+   3.8089999999999997,
+   4.034
+  ],
+  [
+   "motion\u201d",
+   4.0840000000000005,
+   4.809
+  ],
+  [
+   "is",
+   5.0089999999999995,
+   5.109
+  ],
+  [
+   "as",
+   5.159,
+   5.2589999999999995
+  ],
+  [
+   "prevalent",
+   5.334,
+   5.834
+  ],
+  [
+   "as",
+   5.909,
+   6.0089999999999995
+  ],
+  [
+   "time",
+   6.084,
+   6.359
+  ],
+  [
+   "itself;",
+   6.409,
+   7.409
+  ],
+  [
+   "and",
+   7.534,
+   7.609
+  ],
+  [
+   "the",
+   7.6339999999999995,
+   7.684
+  ],
+  [
+   "husbands",
+   7.734,
+   8.234
+  ],
+  [
+   "and",
+   8.284,
+   8.384
+  ],
+  [
+   "sons",
+   8.484,
+   8.909
+  ],
+  [
+   "in",
+   8.959,
+   9.034
+  ],
+  [
+   "these",
+   9.059,
+   9.259
+  ],
+  [
+   "households",
+   9.309,
+   10.259
+  ],
+  [
+   "enjoy",
+   10.384,
+   10.859
+  ],
+  [
+   "immunity",
+   10.909,
+   11.534
+  ],
+  [
+   "at",
+   11.609,
+   11.709
+  ],
+  [
+   "least",
+   11.784,
+   12.234
+  ],
+  [
+   "from",
+   12.309,
+   12.459
+  ],
+  [
+   "invisible",
+   12.509,
+   13.059
+  ],
+  [
+   "attacks.",
+   13.109,
+   13.764666666666667
+  ]
+ ]
+}

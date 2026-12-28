@@ -1,0 +1,54 @@
+{
+ "text": "I looked, and, behold, a new world!",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1770ea9b7497b6b1",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.09033333333333333,
+   0.21533333333333332
+  ],
+  [
+   "looked,",
+   0.2653333333333333,
+   0.5403333333333333
+  ],
+  [
+   "and,",
+   0.7053333333333333,
+   0.8053333333333333
+  ],
+  [
+   "behold,",
+   0.8803333333333333,
+   1.6803333333333335
+  ],
+  [
+   "a",
+   1.8303333333333334,
+   1.8803333333333334
+  ],
+  [
+   "new",
+   1.9553333333333334,
+   2.155333333333333
+  ],
+  [
+   "world!",
+   2.2303333333333333,
+   2.8206666666666664
+  ]
+ ]
+}

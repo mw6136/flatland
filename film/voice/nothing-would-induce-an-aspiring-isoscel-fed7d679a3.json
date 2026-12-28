@@ -1,0 +1,149 @@
+{
+ "text": "Nothing would induce an aspiring Isosceles, who had hopes of generating an Equilateral Son, to take a wife who reckoned a single Irregularity among her Ancestors;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "a49061605b38876c",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Nothing",
+   0.094,
+   0.469
+  ],
+  [
+   "would",
+   0.519,
+   0.619
+  ],
+  [
+   "induce",
+   0.669,
+   1.144
+  ],
+  [
+   "an",
+   1.194,
+   1.244
+  ],
+  [
+   "aspiring",
+   1.294,
+   1.919
+  ],
+  [
+   "Isosceles,",
+   1.994,
+   3.194
+  ],
+  [
+   "who",
+   3.319,
+   3.419
+  ],
+  [
+   "had",
+   3.444,
+   3.594
+  ],
+  [
+   "hopes",
+   3.644,
+   3.994
+  ],
+  [
+   "of",
+   4.044,
+   4.144
+  ],
+  [
+   "generating",
+   4.219,
+   4.944
+  ],
+  [
+   "an",
+   4.994,
+   5.094
+  ],
+  [
+   "Equilateral",
+   5.169,
+   5.869
+  ],
+  [
+   "Son,",
+   5.969,
+   6.719
+  ],
+  [
+   "to",
+   6.844,
+   6.919
+  ],
+  [
+   "take",
+   6.969,
+   7.194
+  ],
+  [
+   "a",
+   7.244,
+   7.294
+  ],
+  [
+   "wife",
+   7.369,
+   7.994
+  ],
+  [
+   "who",
+   8.069,
+   8.169
+  ],
+  [
+   "reckoned",
+   8.219,
+   8.594
+  ],
+  [
+   "a",
+   8.669,
+   8.719
+  ],
+  [
+   "single",
+   8.844,
+   9.269
+  ],
+  [
+   "Irregularity",
+   9.344,
+   10.494
+  ],
+  [
+   "among",
+   10.619,
+   10.869
+  ],
+  [
+   "her",
+   10.919,
+   11.044
+  ],
+  [
+   "Ancestors;",
+   11.119,
+   11.989333333333333
+  ]
+ ]
+}

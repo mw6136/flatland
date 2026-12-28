@@ -1,0 +1,74 @@
+{
+ "text": "Every Isosceles now saw and felt a foe in every other.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "33c93a2847f459d3",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Every",
+   0.069,
+   0.319
+  ],
+  [
+   "Isosceles",
+   0.394,
+   1.119
+  ],
+  [
+   "now",
+   1.169,
+   1.394
+  ],
+  [
+   "saw",
+   1.519,
+   2.094
+  ],
+  [
+   "and",
+   2.194,
+   2.269
+  ],
+  [
+   "felt",
+   2.344,
+   2.569
+  ],
+  [
+   "a",
+   2.594,
+   2.644
+  ],
+  [
+   "foe",
+   2.769,
+   3.169
+  ],
+  [
+   "in",
+   3.244,
+   3.344
+  ],
+  [
+   "every",
+   3.419,
+   3.669
+  ],
+  [
+   "other.",
+   3.719,
+   4.096
+  ]
+ ]
+}

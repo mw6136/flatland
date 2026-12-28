@@ -1,0 +1,104 @@
+{
+ "text": "when the Land of Three Dimensions seems almost as visionary as the Land of One or None;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6aa5371cfb36472a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "when",
+   0.069,
+   0.169
+  ],
+  [
+   "the",
+   0.194,
+   0.244
+  ],
+  [
+   "Land",
+   0.294,
+   0.619
+  ],
+  [
+   "of",
+   0.669,
+   0.769
+  ],
+  [
+   "Three",
+   0.869,
+   1.119
+  ],
+  [
+   "Dimensions",
+   1.169,
+   2.169
+  ],
+  [
+   "seems",
+   2.294,
+   2.594
+  ],
+  [
+   "almost",
+   2.669,
+   3.044
+  ],
+  [
+   "as",
+   3.094,
+   3.194
+  ],
+  [
+   "visionary",
+   3.269,
+   4.094
+  ],
+  [
+   "as",
+   4.194,
+   4.294
+  ],
+  [
+   "the",
+   4.344,
+   4.419
+  ],
+  [
+   "Land",
+   4.469,
+   4.819
+  ],
+  [
+   "of",
+   4.869,
+   4.969
+  ],
+  [
+   "One",
+   5.044,
+   5.344
+  ],
+  [
+   "or",
+   5.444,
+   5.544
+  ],
+  [
+   "None;",
+   5.594,
+   6.016
+  ]
+ ]
+}

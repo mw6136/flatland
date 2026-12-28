@@ -1,0 +1,129 @@
+{
+ "text": "is said to have begun by decorating first his house, then his slaves, then his Father, his Sons and Grandsons, lastly himself.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "027d5f4a637c5174",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "is",
+   0.094,
+   0.169
+  ],
+  [
+   "said",
+   0.219,
+   0.394
+  ],
+  [
+   "to",
+   0.444,
+   0.494
+  ],
+  [
+   "have",
+   0.519,
+   0.594
+  ],
+  [
+   "begun",
+   0.644,
+   1.019
+  ],
+  [
+   "by",
+   1.069,
+   1.219
+  ],
+  [
+   "decorating",
+   1.269,
+   1.819
+  ],
+  [
+   "first",
+   1.894,
+   2.169
+  ],
+  [
+   "his",
+   2.194,
+   2.319
+  ],
+  [
+   "house,",
+   2.369,
+   3.044
+  ],
+  [
+   "then",
+   3.169,
+   3.319
+  ],
+  [
+   "his",
+   3.369,
+   3.519
+  ],
+  [
+   "slaves,",
+   3.594,
+   4.444
+  ],
+  [
+   "then",
+   4.569,
+   4.719
+  ],
+  [
+   "his",
+   4.769,
+   4.919
+  ],
+  [
+   "Father,",
+   4.994,
+   5.569
+  ],
+  [
+   "his",
+   5.694,
+   5.844
+  ],
+  [
+   "Sons",
+   5.919,
+   6.269
+  ],
+  [
+   "and",
+   6.319,
+   6.394
+  ],
+  [
+   "Grandsons,",
+   6.444,
+   7.344
+  ],
+  [
+   "lastly",
+   7.519,
+   7.969
+  ],
+  [
+   "himself.",
+   8.019,
+   8.810666666666666
+  ]
+ ]
+}

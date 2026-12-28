@@ -1,0 +1,129 @@
+{
+ "text": "IT was the last day but one of the 1999th year of our era, and the first day of the Long Vacation.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8a69a6416b10e684",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "IT",
+   0.069,
+   0.144
+  ],
+  [
+   "was",
+   0.194,
+   0.369
+  ],
+  [
+   "the",
+   0.369,
+   0.469
+  ],
+  [
+   "last",
+   0.519,
+   0.844
+  ],
+  [
+   "day",
+   0.894,
+   1.444
+  ],
+  [
+   "but",
+   1.519,
+   1.619
+  ],
+  [
+   "one",
+   1.669,
+   1.819
+  ],
+  [
+   "of",
+   1.844,
+   1.944
+  ],
+  [
+   "the",
+   1.944,
+   2.019
+  ],
+  [
+   "1999th",
+   2.069,
+   3.994
+  ],
+  [
+   "year",
+   4.069,
+   4.294
+  ],
+  [
+   "of",
+   4.394,
+   4.469
+  ],
+  [
+   "our",
+   4.519,
+   4.594
+  ],
+  [
+   "era,",
+   4.794,
+   5.394
+  ],
+  [
+   "and",
+   5.519,
+   5.594
+  ],
+  [
+   "the",
+   5.619,
+   5.669
+  ],
+  [
+   "first",
+   5.769,
+   6.094
+  ],
+  [
+   "day",
+   6.144,
+   6.719
+  ],
+  [
+   "of",
+   6.819,
+   6.944
+  ],
+  [
+   "the",
+   6.944,
+   7.019
+  ],
+  [
+   "Long",
+   7.094,
+   7.369
+  ],
+  [
+   "Vacation.",
+   7.419,
+   8.256
+  ]
+ ]
+}

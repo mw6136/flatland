@@ -1,0 +1,49 @@
+{
+ "text": "You are living on a Plane.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f3efb9e4c8af4874",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "You",
+   0.1946808510638298,
+   0.301063829787234
+  ],
+  [
+   "are",
+   0.32765957446808514,
+   0.38085106382978723
+  ],
+  [
+   "living",
+   0.4340425531914894,
+   0.7000000000000001
+  ],
+  [
+   "on",
+   0.7265957446808512,
+   0.8063829787234043
+  ],
+  [
+   "a",
+   0.8329787234042554,
+   0.8861702127659574
+  ],
+  [
+   "Plane.",
+   0.9393617021276597,
+   2.0829787234042554
+  ]
+ ]
+}

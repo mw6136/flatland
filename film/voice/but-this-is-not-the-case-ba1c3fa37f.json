@@ -1,0 +1,49 @@
+{
+ "text": "But this is not the case.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "136d692c5338a501",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.08666666666666667,
+   0.18666666666666668
+  ],
+  [
+   "this",
+   0.23666666666666666,
+   0.6116666666666667
+  ],
+  [
+   "is",
+   0.7116666666666667,
+   0.8616666666666667
+  ],
+  [
+   "not",
+   0.9616666666666667,
+   1.2366666666666666
+  ],
+  [
+   "the",
+   1.2866666666666666,
+   1.3616666666666666
+  ],
+  [
+   "case.",
+   1.4366666666666668,
+   2.026666666666667
+  ]
+ ]
+}

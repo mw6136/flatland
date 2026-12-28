@@ -1,0 +1,104 @@
+{
+ "text": "O Thou Whom I shall always call, everywhere and in all Dimensions, my Priest, Philosopher, and Friend\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "fa13a34b828c23b0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "O",
+   0.119,
+   0.219
+  ],
+  [
+   "Thou",
+   0.269,
+   0.494
+  ],
+  [
+   "Whom",
+   0.544,
+   0.744
+  ],
+  [
+   "I",
+   0.794,
+   0.919
+  ],
+  [
+   "shall",
+   0.919,
+   1.094
+  ],
+  [
+   "always",
+   1.194,
+   1.494
+  ],
+  [
+   "call,",
+   1.569,
+   2.069
+  ],
+  [
+   "everywhere",
+   2.269,
+   2.694
+  ],
+  [
+   "and",
+   2.844,
+   2.919
+  ],
+  [
+   "in",
+   2.969,
+   3.069
+  ],
+  [
+   "all",
+   3.169,
+   3.294
+  ],
+  [
+   "Dimensions,",
+   3.344,
+   4.419
+  ],
+  [
+   "my",
+   4.544,
+   4.719
+  ],
+  [
+   "Priest,",
+   4.794,
+   5.319
+  ],
+  [
+   "Philosopher,",
+   5.494,
+   6.169
+  ],
+  [
+   "and",
+   6.339,
+   6.439
+  ],
+  [
+   "Friend\u2014",
+   6.539000000000001,
+   7.067333333333334
+  ]
+ ]
+}

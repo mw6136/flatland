@@ -1,0 +1,74 @@
+{
+ "text": "This is, of course, a necessity arising from their unfortunate conformation.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "6e924845e622d115",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "This",
+   0.069,
+   0.269
+  ],
+  [
+   "is,",
+   0.369,
+   0.619
+  ],
+  [
+   "of",
+   0.759,
+   0.859
+  ],
+  [
+   "course,",
+   0.9339999999999999,
+   1.534
+  ],
+  [
+   "a",
+   1.659,
+   1.709
+  ],
+  [
+   "necessity",
+   1.7590000000000001,
+   2.734
+  ],
+  [
+   "arising",
+   2.859,
+   3.409
+  ],
+  [
+   "from",
+   3.459,
+   3.584
+  ],
+  [
+   "their",
+   3.634,
+   3.834
+  ],
+  [
+   "unfortunate",
+   3.9339999999999997,
+   4.734
+  ],
+  [
+   "conformation.",
+   4.784,
+   5.807333333333333
+  ]
+ ]
+}

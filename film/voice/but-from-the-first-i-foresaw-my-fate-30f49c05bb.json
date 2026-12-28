@@ -1,0 +1,59 @@
+{
+ "text": "But from the first I foresaw my fate;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ab88d5ac2995fafe",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.06533333333333333,
+   0.16533333333333333
+  ],
+  [
+   "from",
+   0.21533333333333332,
+   0.36533333333333334
+  ],
+  [
+   "the",
+   0.36533333333333334,
+   0.44033333333333335
+  ],
+  [
+   "first",
+   0.5403333333333333,
+   1.2153333333333334
+  ],
+  [
+   "I",
+   1.3403333333333334,
+   1.4403333333333332
+  ],
+  [
+   "foresaw",
+   1.5153333333333334,
+   1.8903333333333334
+  ],
+  [
+   "my",
+   1.9903333333333333,
+   2.1653333333333333
+  ],
+  [
+   "fate;",
+   2.2653333333333334,
+   2.816
+  ]
+ ]
+}

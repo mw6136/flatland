@@ -1,0 +1,164 @@
+{
+ "text": "Year by year the Soldiers and Artisans began more vehemently to assert\u2014and with increasing truth\u2014that there was no great difference between them and the very highest class of Polygons,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c1d5d17937751d93",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Year",
+   0.094,
+   0.319
+  ],
+  [
+   "by",
+   0.369,
+   0.569
+  ],
+  [
+   "year",
+   0.644,
+   1.069
+  ],
+  [
+   "the",
+   1.144,
+   1.219
+  ],
+  [
+   "Soldiers",
+   1.319,
+   1.869
+  ],
+  [
+   "and",
+   1.919,
+   1.994
+  ],
+  [
+   "Artisans",
+   2.144,
+   2.844
+  ],
+  [
+   "began",
+   2.919,
+   3.269
+  ],
+  [
+   "more",
+   3.319,
+   3.444
+  ],
+  [
+   "vehemently",
+   3.569,
+   4.119
+  ],
+  [
+   "to",
+   4.194,
+   4.244
+  ],
+  [
+   "assert\u2014and",
+   4.344,
+   5.419
+  ],
+  [
+   "with",
+   5.444,
+   5.569
+  ],
+  [
+   "increasing",
+   5.619,
+   6.219
+  ],
+  [
+   "truth\u2014that",
+   6.294,
+   7.244
+  ],
+  [
+   "there",
+   7.294,
+   7.394
+  ],
+  [
+   "was",
+   7.394,
+   7.544
+  ],
+  [
+   "no",
+   7.594,
+   7.769
+  ],
+  [
+   "great",
+   7.844,
+   8.119
+  ],
+  [
+   "difference",
+   8.194,
+   8.644
+  ],
+  [
+   "between",
+   8.694,
+   9.069
+  ],
+  [
+   "them",
+   9.119,
+   9.669
+  ],
+  [
+   "and",
+   9.769,
+   9.844
+  ],
+  [
+   "the",
+   9.869,
+   9.919
+  ],
+  [
+   "very",
+   9.994,
+   10.269
+  ],
+  [
+   "highest",
+   10.344,
+   10.794
+  ],
+  [
+   "class",
+   10.844,
+   11.119
+  ],
+  [
+   "of",
+   11.144,
+   11.219
+  ],
+  [
+   "Polygons,",
+   11.294,
+   12.010666666666667
+  ]
+ ]
+}

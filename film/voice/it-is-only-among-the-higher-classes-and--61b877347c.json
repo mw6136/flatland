@@ -1,0 +1,109 @@
+{
+ "text": "It is only among the higher classes and in our more temperate climates that Sight Recognition is practiced.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "064f3b654df66ecb",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "It",
+   0.069,
+   0.144
+  ],
+  [
+   "is",
+   0.194,
+   0.294
+  ],
+  [
+   "only",
+   0.344,
+   0.694
+  ],
+  [
+   "among",
+   0.744,
+   0.944
+  ],
+  [
+   "the",
+   0.969,
+   1.019
+  ],
+  [
+   "higher",
+   1.094,
+   1.394
+  ],
+  [
+   "classes",
+   1.444,
+   2.319
+  ],
+  [
+   "and",
+   2.419,
+   2.519
+  ],
+  [
+   "in",
+   2.569,
+   2.644
+  ],
+  [
+   "our",
+   2.669,
+   2.794
+  ],
+  [
+   "more",
+   2.844,
+   3.019
+  ],
+  [
+   "temperate",
+   3.094,
+   3.519
+  ],
+  [
+   "climates",
+   3.594,
+   4.319
+  ],
+  [
+   "that",
+   4.394,
+   4.544
+  ],
+  [
+   "Sight",
+   4.644,
+   4.894
+  ],
+  [
+   "Recognition",
+   4.944,
+   5.844
+  ],
+  [
+   "is",
+   5.944,
+   6.044
+  ],
+  [
+   "practiced.",
+   6.119,
+   6.848
+  ]
+ ]
+}

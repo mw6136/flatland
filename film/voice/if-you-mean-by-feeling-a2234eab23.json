@@ -1,0 +1,44 @@
+{
+ "text": "\u201cIf you mean by feeling,\u201d",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b7a2f4a393b2ccb4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cIf",
+   0.12788461538461537,
+   0.19999999999999998
+  ],
+  [
+   "you",
+   0.22403846153846155,
+   0.2721153846153846
+  ],
+  [
+   "mean",
+   0.3201923076923077,
+   0.4403846153846154
+  ],
+  [
+   "by",
+   0.48846153846153845,
+   0.6326923076923077
+  ],
+  [
+   "feeling,\u201d",
+   0.7048076923076922,
+   1.4564102564102563
+  ]
+ ]
+}

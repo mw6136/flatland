@@ -1,0 +1,54 @@
+{
+ "text": "calmly replied the voice of the Sphere,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b6d8e66ace1e2243",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "calmly",
+   0.069,
+   0.6296249999999999
+  ],
+  [
+   "replied",
+   0.6296249999999999,
+   1.1406517857142855
+  ],
+  [
+   "the",
+   1.1406517857142855,
+   1.3439999999999999
+  ],
+  [
+   "voice",
+   1.3439999999999999,
+   1.7826718750000001
+  ],
+  [
+   "of",
+   1.7826718750000001,
+   1.9455624999999999
+  ],
+  [
+   "the",
+   1.9455624999999999,
+   2.128375
+  ],
+  [
+   "Sphere,",
+   2.128375,
+   2.7733333333333334
+  ]
+ ]
+}

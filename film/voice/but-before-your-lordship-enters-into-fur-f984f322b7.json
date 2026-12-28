@@ -1,0 +1,144 @@
+{
+ "text": "But before your Lordship enters into further communications, would he deign to satisfy the curiosity of one who would gladly know whence his Visitor came?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "55936b78d023b2af",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "before",
+   0.169,
+   0.494
+  ],
+  [
+   "your",
+   0.544,
+   0.694
+  ],
+  [
+   "Lordship",
+   0.744,
+   1.469
+  ],
+  [
+   "enters",
+   1.569,
+   1.944
+  ],
+  [
+   "into",
+   1.969,
+   2.169
+  ],
+  [
+   "further",
+   2.269,
+   2.594
+  ],
+  [
+   "communications,",
+   2.644,
+   3.944
+  ],
+  [
+   "would",
+   4.069,
+   4.169
+  ],
+  [
+   "he",
+   4.219,
+   4.344
+  ],
+  [
+   "deign",
+   4.419,
+   4.769
+  ],
+  [
+   "to",
+   4.819,
+   4.894
+  ],
+  [
+   "satisfy",
+   4.969,
+   5.669
+  ],
+  [
+   "the",
+   5.719,
+   5.794
+  ],
+  [
+   "curiosity",
+   5.869,
+   6.719
+  ],
+  [
+   "of",
+   6.794,
+   6.894
+  ],
+  [
+   "one",
+   6.969,
+   7.594
+  ],
+  [
+   "who",
+   7.669,
+   7.769
+  ],
+  [
+   "would",
+   7.819,
+   7.944
+  ],
+  [
+   "gladly",
+   8.019,
+   8.494
+  ],
+  [
+   "know",
+   8.569,
+   8.819
+  ],
+  [
+   "whence",
+   8.869,
+   9.119
+  ],
+  [
+   "his",
+   9.144,
+   9.269
+  ],
+  [
+   "Visitor",
+   9.319,
+   9.644
+  ],
+  [
+   "came?",
+   9.719,
+   10.176
+  ]
+ ]
+}

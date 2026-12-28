@@ -1,0 +1,79 @@
+{
+ "text": "and I longed to essay my skill in making a first disciple.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ae2fa091cf679e24",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.069,
+   0.144
+  ],
+  [
+   "I",
+   0.194,
+   0.294
+  ],
+  [
+   "longed",
+   0.369,
+   0.744
+  ],
+  [
+   "to",
+   0.794,
+   0.844
+  ],
+  [
+   "essay",
+   0.944,
+   1.269
+  ],
+  [
+   "my",
+   1.319,
+   1.519
+  ],
+  [
+   "skill",
+   1.594,
+   2.269
+  ],
+  [
+   "in",
+   2.369,
+   2.444
+  ],
+  [
+   "making",
+   2.494,
+   2.819
+  ],
+  [
+   "a",
+   2.819,
+   3.019
+  ],
+  [
+   "first",
+   3.019,
+   3.394
+  ],
+  [
+   "disciple.",
+   3.444,
+   4.181333333333333
+  ]
+ ]
+}

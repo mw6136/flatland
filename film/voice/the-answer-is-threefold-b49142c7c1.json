@@ -1,0 +1,39 @@
+{
+ "text": "The answer is threefold.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "274056f07ad45a5e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.06533333333333333,
+   0.16533333333333333
+  ],
+  [
+   "answer",
+   0.24033333333333334,
+   0.8153333333333334
+  ],
+  [
+   "is",
+   0.9153333333333333,
+   1.1403333333333334
+  ],
+  [
+   "threefold.",
+   1.2903333333333333,
+   2.0906666666666665
+  ]
+ ]
+}

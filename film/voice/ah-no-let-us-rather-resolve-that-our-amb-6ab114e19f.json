@@ -1,0 +1,94 @@
+{
+ "text": "Ah, no! Let us rather resolve that our ambition shall soar with our corporal ascent.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "22d6804a4783a530",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Ah,",
+   0.219,
+   0.319
+  ],
+  [
+   "no!",
+   0.444,
+   0.944
+  ],
+  [
+   "Let",
+   1.194,
+   1.2939999999999998
+  ],
+  [
+   "us",
+   1.3439999999999999,
+   1.444
+  ],
+  [
+   "rather",
+   1.494,
+   1.769
+  ],
+  [
+   "resolve",
+   1.819,
+   2.419
+  ],
+  [
+   "that",
+   2.469,
+   2.544
+  ],
+  [
+   "our",
+   2.594,
+   2.669
+  ],
+  [
+   "ambition",
+   2.7439999999999998,
+   3.2439999999999998
+  ],
+  [
+   "shall",
+   3.319,
+   3.469
+  ],
+  [
+   "soar",
+   3.594,
+   3.844
+  ],
+  [
+   "with",
+   4.144,
+   4.244000000000001
+  ],
+  [
+   "our",
+   4.2940000000000005,
+   4.369000000000001
+  ],
+  [
+   "corporal",
+   4.444,
+   4.844
+  ],
+  [
+   "ascent.",
+   4.894,
+   5.440666666666667
+  ]
+ ]
+}

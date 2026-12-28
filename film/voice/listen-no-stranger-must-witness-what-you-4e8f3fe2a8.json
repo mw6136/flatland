@@ -1,0 +1,64 @@
+{
+ "text": "\u201cListen: no stranger must witness what you have witnessed.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3170847c396650ea",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cListen:",
+   0.19858156028368795,
+   0.6773049645390071
+  ],
+  [
+   "no",
+   0.9007092198581561,
+   1.0868794326241136
+  ],
+  [
+   "stranger",
+   1.1400709219858158,
+   1.671985815602837
+  ],
+  [
+   "must",
+   1.7251773049645394,
+   1.9379432624113477
+  ],
+  [
+   "witness",
+   1.99113475177305,
+   2.49645390070922
+  ],
+  [
+   "what",
+   2.549645390070922,
+   2.6826241134751774
+  ],
+  [
+   "you",
+   2.735815602836879,
+   2.8156028368794326
+  ],
+  [
+   "have",
+   2.8421985815602837,
+   2.948581560283688
+  ],
+  [
+   "witnessed.",
+   3.00177304964539,
+   4.171985815602837
+  ]
+ ]
+}

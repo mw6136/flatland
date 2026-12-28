@@ -1,0 +1,129 @@
+{
+ "text": "Once more I dashed my hardest angle against him, at the same time alarming the whole household by my cries for aid.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "bfb2c9a31b7c73ff",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Once",
+   0.069,
+   0.344
+  ],
+  [
+   "more",
+   0.394,
+   0.694
+  ],
+  [
+   "I",
+   0.769,
+   0.869
+  ],
+  [
+   "dashed",
+   0.944,
+   1.369
+  ],
+  [
+   "my",
+   1.419,
+   1.569
+  ],
+  [
+   "hardest",
+   1.644,
+   2.094
+  ],
+  [
+   "angle",
+   2.169,
+   2.494
+  ],
+  [
+   "against",
+   2.544,
+   2.894
+  ],
+  [
+   "him,",
+   2.919,
+   3.469
+  ],
+  [
+   "at",
+   3.619,
+   3.669
+  ],
+  [
+   "the",
+   3.694,
+   3.769
+  ],
+  [
+   "same",
+   3.844,
+   4.119
+  ],
+  [
+   "time",
+   4.194,
+   4.894
+  ],
+  [
+   "alarming",
+   5.019,
+   5.419
+  ],
+  [
+   "the",
+   5.469,
+   5.519
+  ],
+  [
+   "whole",
+   5.569,
+   5.819
+  ],
+  [
+   "household",
+   5.869,
+   6.519
+  ],
+  [
+   "by",
+   6.569,
+   6.694
+  ],
+  [
+   "my",
+   6.744,
+   6.894
+  ],
+  [
+   "cries",
+   6.969,
+   7.419
+  ],
+  [
+   "for",
+   7.469,
+   7.594
+  ],
+  [
+   "aid.",
+   7.669,
+   8.149333333333333
+  ]
+ ]
+}

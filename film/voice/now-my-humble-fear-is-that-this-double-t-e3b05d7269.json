@@ -1,0 +1,144 @@
+{
+ "text": "Now my humble fear is that this double training, in language as well as in thought, imposes somewhat too heavy a burden upon the young,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e5a1530c167d5f36",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Now",
+   0.094,
+   0.344
+  ],
+  [
+   "my",
+   0.394,
+   0.544
+  ],
+  [
+   "humble",
+   0.594,
+   0.919
+  ],
+  [
+   "fear",
+   1.019,
+   1.494
+  ],
+  [
+   "is",
+   1.569,
+   1.669
+  ],
+  [
+   "that",
+   1.719,
+   1.869
+  ],
+  [
+   "this",
+   1.919,
+   2.094
+  ],
+  [
+   "double",
+   2.169,
+   2.444
+  ],
+  [
+   "training,",
+   2.519,
+   3.219
+  ],
+  [
+   "in",
+   3.394,
+   3.494
+  ],
+  [
+   "language",
+   3.544,
+   4.144
+  ],
+  [
+   "as",
+   4.219,
+   4.319
+  ],
+  [
+   "well",
+   4.369,
+   4.544
+  ],
+  [
+   "as",
+   4.569,
+   4.669
+  ],
+  [
+   "in",
+   4.719,
+   4.844
+  ],
+  [
+   "thought,",
+   4.944,
+   5.619
+  ],
+  [
+   "imposes",
+   5.794,
+   6.344
+  ],
+  [
+   "somewhat",
+   6.444,
+   6.794
+  ],
+  [
+   "too",
+   6.869,
+   7.069
+  ],
+  [
+   "heavy",
+   7.119,
+   7.544
+  ],
+  [
+   "a",
+   7.644,
+   7.694
+  ],
+  [
+   "burden",
+   7.769,
+   8.294
+  ],
+  [
+   "upon",
+   8.369,
+   8.619
+  ],
+  [
+   "the",
+   8.644,
+   8.719
+  ],
+  [
+   "young,",
+   8.794,
+   9.258666666666667
+  ]
+ ]
+}

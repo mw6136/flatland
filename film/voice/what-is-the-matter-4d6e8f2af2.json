@@ -1,0 +1,39 @@
+{
+ "text": "\u201cWhat is the matter?\u201d",
+ "voice": "KokoroVoice(name='bf_emma', speed=0.88, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f57acf258397bf25",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cWhat",
+   0.18666666666666668,
+   0.38666666666666666
+  ],
+  [
+   "is",
+   0.46166666666666667,
+   0.5866666666666667
+  ],
+  [
+   "the",
+   0.6366666666666667,
+   0.7116666666666667
+  ],
+  [
+   "matter?\u201d",
+   0.7616666666666667,
+   1.6
+  ]
+ ]
+}

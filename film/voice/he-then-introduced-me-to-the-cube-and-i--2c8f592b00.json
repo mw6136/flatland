@@ -1,0 +1,124 @@
+{
+ "text": "He then introduced me to the Cube, and I found that this marvelous Being was indeed no Plane, but a Solid;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f1da2c0a9d48ba97",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "He",
+   0.069,
+   0.144
+  ],
+  [
+   "then",
+   0.219,
+   0.494
+  ],
+  [
+   "introduced",
+   0.594,
+   1.169
+  ],
+  [
+   "me",
+   1.219,
+   1.344
+  ],
+  [
+   "to",
+   1.469,
+   1.494
+  ],
+  [
+   "the",
+   1.594,
+   1.669
+  ],
+  [
+   "Cube,",
+   1.744,
+   2.469
+  ],
+  [
+   "and",
+   2.594,
+   2.669
+  ],
+  [
+   "I",
+   2.719,
+   2.819
+  ],
+  [
+   "found",
+   2.894,
+   3.169
+  ],
+  [
+   "that",
+   3.219,
+   3.319
+  ],
+  [
+   "this",
+   3.369,
+   3.569
+  ],
+  [
+   "marvelous",
+   3.669,
+   4.194
+  ],
+  [
+   "Being",
+   4.269,
+   4.594
+  ],
+  [
+   "was",
+   4.644,
+   4.769
+  ],
+  [
+   "indeed",
+   4.819,
+   5.244
+  ],
+  [
+   "no",
+   5.319,
+   5.494
+  ],
+  [
+   "Plane,",
+   5.569,
+   6.244
+  ],
+  [
+   "but",
+   6.369,
+   6.469
+  ],
+  [
+   "a",
+   6.469,
+   6.669
+  ],
+  [
+   "Solid;",
+   6.669,
+   7.189333333333333
+  ]
+ ]
+}

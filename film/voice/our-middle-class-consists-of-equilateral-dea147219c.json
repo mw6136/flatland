@@ -1,0 +1,64 @@
+{
+ "text": "Our Middle Class consists of Equilateral or Equal-sided Triangles.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3a268fbe172b70d4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Our",
+   0.11533333333333333,
+   0.19033333333333333
+  ],
+  [
+   "Middle",
+   0.24033333333333334,
+   0.4653333333333333
+  ],
+  [
+   "Class",
+   0.5153333333333333,
+   1.1653333333333333
+  ],
+  [
+   "consists",
+   1.2653333333333334,
+   1.7653333333333334
+  ],
+  [
+   "of",
+   1.8153333333333332,
+   1.9153333333333333
+  ],
+  [
+   "Equilateral",
+   2.0403333333333333,
+   2.8903333333333334
+  ],
+  [
+   "or",
+   2.9903333333333335,
+   3.0403333333333333
+  ],
+  [
+   "Equal-sided",
+   3.2903333333333333,
+   4.015333333333333
+  ],
+  [
+   "Triangles.",
+   4.090333333333334,
+   4.928
+  ]
+ ]
+}

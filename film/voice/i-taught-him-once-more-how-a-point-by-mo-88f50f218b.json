@@ -1,0 +1,154 @@
+{
+ "text": "I taught him once more how a Point by motion in One Dimension produces a Line, and how a straight Line in Two Dimensions produces a Square.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f175871447c87067",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.069,
+   0.169
+  ],
+  [
+   "taught",
+   0.219,
+   0.419
+  ],
+  [
+   "him",
+   0.444,
+   0.594
+  ],
+  [
+   "once",
+   0.644,
+   0.894
+  ],
+  [
+   "more",
+   0.944,
+   1.444
+  ],
+  [
+   "how",
+   1.519,
+   1.669
+  ],
+  [
+   "a",
+   1.694,
+   1.744
+  ],
+  [
+   "Point",
+   1.819,
+   2.144
+  ],
+  [
+   "by",
+   2.194,
+   2.344
+  ],
+  [
+   "motion",
+   2.394,
+   2.819
+  ],
+  [
+   "in",
+   2.869,
+   2.969
+  ],
+  [
+   "One",
+   3.019,
+   3.194
+  ],
+  [
+   "Dimension",
+   3.244,
+   4.094
+  ],
+  [
+   "produces",
+   4.169,
+   4.694
+  ],
+  [
+   "a",
+   4.744,
+   4.794
+  ],
+  [
+   "Line,",
+   4.844,
+   5.619
+  ],
+  [
+   "and",
+   5.744,
+   5.819
+  ],
+  [
+   "how",
+   5.869,
+   6.019
+  ],
+  [
+   "a",
+   6.069,
+   6.119
+  ],
+  [
+   "straight",
+   6.194,
+   6.544
+  ],
+  [
+   "Line",
+   6.594,
+   7.019
+  ],
+  [
+   "in",
+   7.094,
+   7.194
+  ],
+  [
+   "Two",
+   7.269,
+   7.444
+  ],
+  [
+   "Dimensions",
+   7.494,
+   8.494
+  ],
+  [
+   "produces",
+   8.569,
+   9.144
+  ],
+  [
+   "a",
+   9.194,
+   9.244
+  ],
+  [
+   "Square.",
+   9.319,
+   9.898666666666667
+  ]
+ ]
+}

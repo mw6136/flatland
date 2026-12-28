@@ -1,0 +1,49 @@
+{
+ "text": "I am in no jesting humor.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4122f66b0820e9f3",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.22127659574468087,
+   0.31681131019036957
+  ],
+  [
+   "am",
+   0.31681131019036957,
+   0.507880739081747
+  ],
+  [
+   "in",
+   0.507880739081747,
+   0.688801791713326
+  ],
+  [
+   "no",
+   0.688801791713326,
+   0.8651735722284436
+  ],
+  [
+   "jesting",
+   0.8651735722284436,
+   1.4578787394016957
+  ],
+  [
+   "humor.",
+   1.4578787394016957,
+   2.5351063829787237
+  ]
+ ]
+}

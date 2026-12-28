@@ -1,0 +1,104 @@
+{
+ "text": "The two Northern sides RO, OF, constitute the roof, and for the most part have no doors;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "307bb36743bf249c",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.144
+  ],
+  [
+   "two",
+   0.219,
+   0.344
+  ],
+  [
+   "Northern",
+   0.444,
+   0.794
+  ],
+  [
+   "sides",
+   0.869,
+   1.294
+  ],
+  [
+   "RO,",
+   1.444,
+   2.044
+  ],
+  [
+   "OF,",
+   2.219,
+   2.819
+  ],
+  [
+   "constitute",
+   2.969,
+   3.544
+  ],
+  [
+   "the",
+   3.594,
+   3.669
+  ],
+  [
+   "roof,",
+   3.719,
+   4.369
+  ],
+  [
+   "and",
+   4.494,
+   4.569
+  ],
+  [
+   "for",
+   4.619,
+   4.669
+  ],
+  [
+   "the",
+   4.719,
+   4.794
+  ],
+  [
+   "most",
+   4.844,
+   5.094
+  ],
+  [
+   "part",
+   5.169,
+   5.444
+  ],
+  [
+   "have",
+   5.494,
+   5.644
+  ],
+  [
+   "no",
+   5.694,
+   5.869
+  ],
+  [
+   "doors;",
+   5.944,
+   6.528
+  ]
+ ]
+}

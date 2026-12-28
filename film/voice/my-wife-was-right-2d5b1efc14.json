@@ -1,0 +1,39 @@
+{
+ "text": "My Wife was right.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "a0c6ce95e49828cf",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "My",
+   0.11166666666666666,
+   0.31166666666666665
+  ],
+  [
+   "Wife",
+   0.38666666666666666,
+   0.7616666666666667
+  ],
+  [
+   "was",
+   0.8116666666666666,
+   0.9866666666666667
+  ],
+  [
+   "right.",
+   1.0866666666666667,
+   1.6426666666666667
+  ]
+ ]
+}

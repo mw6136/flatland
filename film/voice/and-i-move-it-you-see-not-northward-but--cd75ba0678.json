@@ -1,0 +1,159 @@
+{
+ "text": "\u201cand I move it, you see, not Northward but\u2014yes, I move it Upward\u2014that is to say, not Northward, but I move it somewhere\u2014not exactly like this, but somehow\u2014\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "91593ea5d7377bcc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cand",
+   0.094,
+   0.169
+  ],
+  [
+   "I",
+   0.219,
+   0.319
+  ],
+  [
+   "move",
+   0.369,
+   0.569
+  ],
+  [
+   "it,",
+   0.619,
+   0.719
+  ],
+  [
+   "you",
+   0.874,
+   0.9239999999999999
+  ],
+  [
+   "see,",
+   1.049,
+   1.199
+  ],
+  [
+   "not",
+   1.374,
+   1.5490000000000002
+  ],
+  [
+   "Northward",
+   1.624,
+   2.399
+  ],
+  [
+   "but\u2014yes,",
+   2.499,
+   3.124
+  ],
+  [
+   "I",
+   3.274,
+   3.374
+  ],
+  [
+   "move",
+   3.424,
+   3.599
+  ],
+  [
+   "it",
+   3.624,
+   3.6990000000000003
+  ],
+  [
+   "Upward\u2014that",
+   3.799,
+   4.499
+  ],
+  [
+   "is",
+   4.549,
+   4.649
+  ],
+  [
+   "to",
+   4.699,
+   4.724
+  ],
+  [
+   "say,",
+   4.849,
+   5.124
+  ],
+  [
+   "not",
+   5.199,
+   5.374
+  ],
+  [
+   "Northward,",
+   5.449,
+   6.249
+  ],
+  [
+   "but",
+   6.374,
+   6.474
+  ],
+  [
+   "I",
+   6.524,
+   6.624
+  ],
+  [
+   "move",
+   6.674,
+   6.874
+  ],
+  [
+   "it",
+   6.924,
+   7.024
+  ],
+  [
+   "somewhere\u2014not",
+   7.099,
+   7.944
+  ],
+  [
+   "exactly",
+   7.994000000000001,
+   8.494
+  ],
+  [
+   "like",
+   8.544,
+   8.744
+  ],
+  [
+   "this,",
+   8.794,
+   9.319
+  ],
+  [
+   "but",
+   9.444,
+   9.569
+  ],
+  [
+   "somehow\u2014\u201d",
+   9.644,
+   10.219333333333333
+  ]
+ ]
+}

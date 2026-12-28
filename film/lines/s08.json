@@ -1,0 +1,350 @@
+{
+ "section": "s08",
+ "title": "Of the Ancient Practice of Painting",
+ "parts": [
+  {
+   "scene": "S08",
+   "first": "s08.000",
+   "last": "s08.037"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s08.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section eight. Of the Ancient Practice of Painting."
+  },
+  {
+   "id": "s08.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "If my Readers have followed me with any attention up to this point, they will not be surprised to hear that life is somewhat dull in Flatland."
+  },
+  {
+   "id": "s08.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "I do not, of course, mean that there are not battles, conspiracies, tumults, factions, and all those other phenomena which are supposed to make History interesting;"
+  },
+  {
+   "id": "s08.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 0.45,
+   "text": "nor would I deny that the strange mixture of the problems of life and the problems of Mathematics, continually inducing conjecture and giving the opportunity of immediate verification, imparts to our existence a zest which you in Spaceland can hardly comprehend."
+  },
+  {
+   "id": "s08.004",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "I speak now from the aesthetic and artistic point of view when I say that life with us is dull; aesthetically and artistically, very dull indeed."
+  },
+  {
+   "id": "s08.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.2,
+   "text": "How can it be otherwise, when all one’s prospect, all one’s landscapes, historical pieces, portraits, flowers, still life, are nothing but a single line, with no varieties except degrees of brightness and obscurity?"
+  },
+  {
+   "id": "s08.006",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.0,
+   "text": "It was not always thus."
+  },
+  {
+   "id": "s08.007",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Color, if Tradition speaks the truth, once for the space of half a dozen centuries or more, threw a transient charm upon the lives of our ancestors in the remotest ages."
+  },
+  {
+   "id": "s08.008a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Some private individual—a Pentagon whose name is variously reported—having casually discovered the constituents of the simpler colors and a rudimentary method of painting,"
+  },
+  {
+   "id": "s08.008b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.5,
+   "text": "is said to have begun by decorating first his house, then his slaves, then his Father, his Sons and Grandsons, lastly himself."
+  },
+  {
+   "id": "s08.009",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "The convenience as well as the beauty of the results commended themselves to all."
+  },
+  {
+   "id": "s08.010",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Wherever Chromatistes,—for by that name the most trustworthy authorities concur in calling him,—turned his variegated frame, there he at once excited attention, and attracted respect."
+  },
+  {
+   "id": "s08.011",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "No one now needed to “feel” him; no one mistook his front for his back; all his movements were readily ascertained by his neighbors without the slightest strain on their powers of calculation;"
+  },
+  {
+   "id": "s08.012",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "no one jostled him, or failed to make way for him; his voice was saved the labor of that exhausting utterance by which we colorless Squares and Pentagons are often forced to proclaim our individuality when we move amid a crowd of ignorant Isosceles."
+  },
+  {
+   "id": "s08.013",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.8,
+   "text": "The fashion spread like wildfire."
+  },
+  {
+   "id": "s08.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "Before a week was over, every Square and Triangle in the district had copied the example of Chromatistes, and only a few of the more conservative Pentagons still held out."
+  },
+  {
+   "id": "s08.015",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "A month or two found even the Dodecagons infected with the innovation."
+  },
+  {
+   "id": "s08.016",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "A year had not elapsed before the habit had spread to all but the very highest of the Nobility."
+  },
+  {
+   "id": "s08.017",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 1.2,
+   "text": "Needless to say, the custom soon made its way from the district of Chromatistes to surrounding regions; and within two generations no one in all Flatland was colorless except the Women and the Priests."
+  },
+  {
+   "id": "s08.018",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Here Nature herself appeared to erect a barrier, and to plead against extending the innovation to these two classes."
+  },
+  {
+   "id": "s08.019",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Many-sidedness was almost essential as a pretext for the Innovators."
+  },
+  {
+   "id": "s08.020a",
+   "speaker": "crowd",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.3,
+   "text": "“Distinction of sides is intended by Nature to imply distinction of colors”"
+  },
+  {
+   "id": "s08.020b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "—such was the sophism which in those days flew from mouth to mouth, converting whole towns at a time to the new culture."
+  },
+  {
+   "id": "s08.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "But manifestly to our Priests and Women this adage did not apply."
+  },
+  {
+   "id": "s08.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "The latter had only one side, and therefore—plurally and pedantically speaking—no sides."
+  },
+  {
+   "id": "s08.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "The former—if at least they would assert their claim to be really and truly Circles, and not mere high-class Polygons with an infinitely large number of infinitesimally small sides—"
+  },
+  {
+   "id": "s08.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "were in the habit of boasting (what Women confessed and deplored) that they also had no sides, being blessed with a perimeter of one line or, in other words, a Circumference."
+  },
+  {
+   "id": "s08.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Hence it came to pass that these two Classes could see no force in the so-called axiom about “Distinction of Sides implying Distinction of Color”;"
+  },
+  {
+   "id": "s08.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "and when all others had succumbed to the fascinations of corporal decoration, the Priests and the Women alone still remained pure from the pollution of paint."
+  },
+  {
+   "id": "s08.027a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "Immoral, licentious, anarchical, unscientific—call them by what names you will—yet, from an aesthetic point of view, those ancient days of the Color Revolt were the glorious childhood of Art in Flatland—"
+  },
+  {
+   "id": "s08.027b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "a childhood, alas, that never ripened into manhood, nor even reached the blossom of youth."
+  },
+  {
+   "id": "s08.028",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "To live was then in itself a delight, because living implied seeing."
+  },
+  {
+   "id": "s08.029",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "Even at a small party, the company was a pleasure to behold; the richly varied hues of the assembly in a church or theater are said to have more than once proved too distracting for our greatest teachers and actors;"
+  },
+  {
+   "id": "s08.030",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 1.2,
+   "text": "but most ravishing of all is said to have been the unspeakable magnificence of a military review."
+  },
+  {
+   "id": "s08.031",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "The sight of a line of battle of twenty thousand Isosceles suddenly facing about, and exchanging the somber black of their bases for the orange and purple of the two sides including their acute angle;"
+  },
+  {
+   "id": "s08.032",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "the militia of the Equilateral Triangles tricolored in red, white, and blue; the mauve, ultramarine, gamboge, and burnt umber of the Square artillerymen rapidly rotating near their vermilion guns;"
+  },
+  {
+   "id": "s08.033",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "the dashing and flashing of the five-colored and six-colored Pentagons and Hexagons careering across the field in their offices of surgeons, geometricians and aides-de-camp—"
+  },
+  {
+   "id": "s08.034a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "all these may well have been sufficient to render credible the famous story how an illustrious Circle, overcome by the artistic beauty of the forces under his command,"
+  },
+  {
+   "id": "s08.034b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 2.5,
+   "text": "threw aside his marshal’s bâton and his royal crown, exclaiming that he henceforth exchanged them for the artist’s pencil."
+  },
+  {
+   "id": "s08.035",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "How great and glorious the sensuous development of these days must have been is in part indicated by the very language and vocabulary of the period."
+  },
+  {
+   "id": "s08.036",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "The commonest utterances of the commonest citizens in the time of the Color Revolt seem to have been suffused with a richer tinge of word or thought;"
+  },
+  {
+   "id": "s08.037",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 3.0,
+   "text": "and to that era we are even now indebted for our finest poetry and for whatever rhythm still remains in the more scientific utterance of these modern days."
+  }
+ ]
+}

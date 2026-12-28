@@ -1,0 +1,49 @@
+{
+ "text": "\u201cyou must have seen a vision;",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "80978799d053b2c7",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cyou",
+   0.12788461538461537,
+   0.17596153846153845
+  ],
+  [
+   "must",
+   0.22403846153846155,
+   0.4163461538461538
+  ],
+  [
+   "have",
+   0.4644230769230769,
+   0.5125
+  ],
+  [
+   "seen",
+   0.560576923076923,
+   0.7288461538461538
+  ],
+  [
+   "a",
+   0.7288461538461538,
+   0.825
+  ],
+  [
+   "vision;",
+   0.825,
+   1.5179487179487179
+  ]
+ ]
+}

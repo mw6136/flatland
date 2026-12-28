@@ -1,0 +1,184 @@
+{
+ "text": "How can it be otherwise, when all one\u2019s prospect, all one\u2019s landscapes, historical pieces, portraits, flowers, still life, are nothing but a single line, with no varieties except degrees of brightness and obscurity?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8ff7ea96baa38c58",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "How",
+   0.069,
+   0.219
+  ],
+  [
+   "can",
+   0.269,
+   0.344
+  ],
+  [
+   "it",
+   0.369,
+   0.419
+  ],
+  [
+   "be",
+   0.444,
+   0.544
+  ],
+  [
+   "otherwise,",
+   0.594,
+   1.269
+  ],
+  [
+   "when",
+   1.369,
+   1.469
+  ],
+  [
+   "all",
+   1.519,
+   1.669
+  ],
+  [
+   "one\u2019s",
+   1.694,
+   1.919
+  ],
+  [
+   "prospect,",
+   1.969,
+   2.744
+  ],
+  [
+   "all",
+   2.869,
+   3.044
+  ],
+  [
+   "one\u2019s",
+   3.094,
+   3.344
+  ],
+  [
+   "landscapes,",
+   3.394,
+   4.369
+  ],
+  [
+   "historical",
+   4.494,
+   5.069
+  ],
+  [
+   "pieces,",
+   5.144,
+   5.769
+  ],
+  [
+   "portraits,",
+   5.919,
+   6.619
+  ],
+  [
+   "flowers,",
+   6.769,
+   7.369
+  ],
+  [
+   "still",
+   7.519,
+   7.769
+  ],
+  [
+   "life,",
+   7.819,
+   8.444
+  ],
+  [
+   "are",
+   8.569,
+   8.619
+  ],
+  [
+   "nothing",
+   8.669,
+   9.019
+  ],
+  [
+   "but",
+   9.069,
+   9.169
+  ],
+  [
+   "a",
+   9.194,
+   9.244
+  ],
+  [
+   "single",
+   9.344,
+   9.669
+  ],
+  [
+   "line,",
+   9.719,
+   10.444
+  ],
+  [
+   "with",
+   10.569,
+   10.694
+  ],
+  [
+   "no",
+   10.744,
+   10.919
+  ],
+  [
+   "varieties",
+   10.969,
+   11.719
+  ],
+  [
+   "except",
+   11.794,
+   12.144
+  ],
+  [
+   "degrees",
+   12.194,
+   12.619
+  ],
+  [
+   "of",
+   12.644,
+   12.719
+  ],
+  [
+   "brightness",
+   12.794,
+   13.394
+  ],
+  [
+   "and",
+   13.469,
+   13.544
+  ],
+  [
+   "obscurity?",
+   13.594,
+   14.485333333333333
+  ]
+ ]
+}

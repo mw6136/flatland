@@ -1,0 +1,59 @@
+{
+ "text": "At once there came a distinctly audible reply,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "021eb914efbfb005",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "At",
+   0.09033333333333333,
+   0.29559649122807014
+  ],
+  [
+   "once",
+   0.29559649122807014,
+   0.7061228070175438
+  ],
+  [
+   "there",
+   0.7061228070175438,
+   1.1268464912280702
+  ],
+  [
+   "came",
+   1.1268464912280702,
+   1.5842807017543858
+  ],
+  [
+   "a",
+   1.5842807017543858,
+   1.6695438596491226
+  ],
+  [
+   "distinctly",
+   1.6695438596491226,
+   2.5153333333333334
+  ],
+  [
+   "audible",
+   2.5153333333333334,
+   3.084824561403509
+  ],
+  [
+   "reply,",
+   3.084824561403509,
+   3.6266666666666665
+  ]
+ ]
+}

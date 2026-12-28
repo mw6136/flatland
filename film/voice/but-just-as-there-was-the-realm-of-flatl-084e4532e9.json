@@ -1,0 +1,144 @@
+{
+ "text": "But, just as there was the realm of Flatland, though that poor puny Lineland Monarch could neither turn to left nor right to discern it,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b05d945bad9226c8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But,",
+   0.044,
+   0.194
+  ],
+  [
+   "just",
+   0.244,
+   0.519
+  ],
+  [
+   "as",
+   0.569,
+   0.669
+  ],
+  [
+   "there",
+   0.719,
+   0.869
+  ],
+  [
+   "was",
+   0.869,
+   1.044
+  ],
+  [
+   "the",
+   1.094,
+   1.169
+  ],
+  [
+   "realm",
+   1.244,
+   1.519
+  ],
+  [
+   "of",
+   1.544,
+   1.619
+  ],
+  [
+   "Flatland,",
+   1.694,
+   2.594
+  ],
+  [
+   "though",
+   2.719,
+   2.819
+  ],
+  [
+   "that",
+   2.869,
+   3.044
+  ],
+  [
+   "poor",
+   3.119,
+   3.394
+  ],
+  [
+   "puny",
+   3.494,
+   3.869
+  ],
+  [
+   "Lineland",
+   3.919,
+   4.394
+  ],
+  [
+   "Monarch",
+   4.444,
+   5.069
+  ],
+  [
+   "could",
+   5.169,
+   5.319
+  ],
+  [
+   "neither",
+   5.369,
+   5.694
+  ],
+  [
+   "turn",
+   5.769,
+   6.069
+  ],
+  [
+   "to",
+   6.119,
+   6.144
+  ],
+  [
+   "left",
+   6.244,
+   6.494
+  ],
+  [
+   "nor",
+   6.569,
+   6.719
+  ],
+  [
+   "right",
+   6.869,
+   7.119
+  ],
+  [
+   "to",
+   7.169,
+   7.194
+  ],
+  [
+   "discern",
+   7.294,
+   7.744
+  ],
+  [
+   "it,",
+   7.794,
+   8.0
+  ]
+ ]
+}

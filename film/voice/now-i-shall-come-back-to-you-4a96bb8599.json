@@ -1,0 +1,54 @@
+{
+ "text": "Now I shall come back to you.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.45, reverb_seconds=2.4, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3c670341f1e3dec0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Now",
+   0.22127659574468087,
+   0.5911992263056093
+  ],
+  [
+   "I",
+   0.5911992263056093,
+   0.6908123791102515
+  ],
+  [
+   "shall",
+   0.6908123791102515,
+   0.9519342359767894
+  ],
+  [
+   "come",
+   0.9519342359767894,
+   1.226273372018053
+  ],
+  [
+   "back",
+   1.226273372018053,
+   1.5164087685364283
+  ],
+  [
+   "to",
+   1.5164087685364283,
+   1.6272243713733079
+  ],
+  [
+   "you.",
+   1.6272243713733079,
+   2.5085106382978726
+  ]
+ ]
+}

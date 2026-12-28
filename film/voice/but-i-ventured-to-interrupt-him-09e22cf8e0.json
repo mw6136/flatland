@@ -1,0 +1,49 @@
+{
+ "text": "but I ventured to interrupt him.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "232ff38b8569ba3a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "but",
+   0.06533333333333333,
+   0.16533333333333333
+  ],
+  [
+   "I",
+   0.21533333333333332,
+   0.31533333333333335
+  ],
+  [
+   "ventured",
+   0.3903333333333333,
+   1.0903333333333334
+  ],
+  [
+   "to",
+   1.1903333333333332,
+   1.2403333333333333
+  ],
+  [
+   "interrupt",
+   1.4653333333333334,
+   1.9403333333333332
+  ],
+  [
+   "him.",
+   1.9903333333333333,
+   2.3893333333333335
+  ]
+ ]
+}

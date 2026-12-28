@@ -1,0 +1,119 @@
+{
+ "text": "for fear lest the freshly developed organism may, by force of unconscious imitation, fall back again into his hereditary level.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "878ba8ebdece7861",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "for",
+   0.069,
+   0.119
+  ],
+  [
+   "fear",
+   0.219,
+   0.494
+  ],
+  [
+   "lest",
+   0.544,
+   0.919
+  ],
+  [
+   "the",
+   0.969,
+   1.044
+  ],
+  [
+   "freshly",
+   1.144,
+   1.544
+  ],
+  [
+   "developed",
+   1.594,
+   2.094
+  ],
+  [
+   "organism",
+   2.244,
+   2.769
+  ],
+  [
+   "may,",
+   2.819,
+   3.394
+  ],
+  [
+   "by",
+   3.519,
+   3.719
+  ],
+  [
+   "force",
+   3.819,
+   4.169
+  ],
+  [
+   "of",
+   4.219,
+   4.319
+  ],
+  [
+   "unconscious",
+   4.419,
+   5.044
+  ],
+  [
+   "imitation,",
+   5.119,
+   6.144
+  ],
+  [
+   "fall",
+   6.319,
+   6.544
+  ],
+  [
+   "back",
+   6.594,
+   6.819
+  ],
+  [
+   "again",
+   6.869,
+   7.419
+  ],
+  [
+   "into",
+   7.519,
+   7.694
+  ],
+  [
+   "his",
+   7.744,
+   7.894
+  ],
+  [
+   "hereditary",
+   7.944,
+   8.594
+  ],
+  [
+   "level.",
+   8.644,
+   9.045333333333334
+  ]
+ ]
+}

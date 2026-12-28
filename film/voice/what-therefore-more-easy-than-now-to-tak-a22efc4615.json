@@ -1,0 +1,129 @@
+{
+ "text": "What therefore more easy than now to take his servant on a second journey into the blessed region of the Fourth Dimension,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "df6e6b023f6d14b3",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "What",
+   0.069,
+   0.219
+  ],
+  [
+   "therefore",
+   0.269,
+   0.644
+  ],
+  [
+   "more",
+   0.744,
+   0.869
+  ],
+  [
+   "easy",
+   1.119,
+   1.469
+  ],
+  [
+   "than",
+   1.544,
+   1.694
+  ],
+  [
+   "now",
+   1.744,
+   2.269
+  ],
+  [
+   "to",
+   2.344,
+   2.369
+  ],
+  [
+   "take",
+   2.469,
+   2.694
+  ],
+  [
+   "his",
+   2.719,
+   2.844
+  ],
+  [
+   "servant",
+   2.919,
+   3.394
+  ],
+  [
+   "on",
+   3.519,
+   3.569
+  ],
+  [
+   "a",
+   3.569,
+   3.744
+  ],
+  [
+   "second",
+   3.744,
+   4.069
+  ],
+  [
+   "journey",
+   4.119,
+   4.894
+  ],
+  [
+   "into",
+   5.019,
+   5.194
+  ],
+  [
+   "the",
+   5.244,
+   5.319
+  ],
+  [
+   "blessed",
+   5.394,
+   5.669
+  ],
+  [
+   "region",
+   5.844,
+   6.569
+  ],
+  [
+   "of",
+   6.669,
+   6.769
+  ],
+  [
+   "the",
+   6.769,
+   6.844
+  ],
+  [
+   "Fourth",
+   6.969,
+   7.269
+  ],
+  [
+   "Dimension,",
+   7.319,
+   8.106666666666667
+  ]
+ ]
+}

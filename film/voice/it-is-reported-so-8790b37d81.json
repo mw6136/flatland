@@ -1,0 +1,39 @@
+{
+ "text": "It is reported so.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c74685659d9bfaa4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "It",
+   0.16808510638297874,
+   0.274468085106383
+  ],
+  [
+   "is",
+   0.3542553191489362,
+   0.4872340425531915
+  ],
+  [
+   "reported",
+   0.5404255319148936,
+   1.098936170212766
+  ],
+  [
+   "so.",
+   1.1787234042553194,
+   2.0563829787234043
+  ]
+ ]
+}

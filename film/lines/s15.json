@@ -1,0 +1,587 @@
+{
+ "section": "s15",
+ "title": "Concerning a Stranger from Spaceland",
+ "parts": [
+  {
+   "scene": "S15A",
+   "first": "s15.000",
+   "last": "s15.022"
+  },
+  {
+   "scene": "S15B",
+   "first": "s15.023a",
+   "last": "s15.052"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s15.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section fifteen. Concerning a Stranger from Spaceland."
+  },
+  {
+   "id": "s15.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.5,
+   "text": "From dreams I proceed to facts."
+  },
+  {
+   "id": "s15.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "It was the last day of the 1999th year of our era."
+  },
+  {
+   "id": "s15.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "The pattering of the rain had long ago announced nightfall; and I was sitting in the company of my wife, musing on the events of the past and the prospects of the coming year, the coming century, the coming Millennium."
+  },
+  {
+   "id": "s15.004",
+   "speaker": "narrator",
+   "kind": "footnote",
+   "para": 2,
+   "pause": 1.2,
+   "text": "A note: When I say “sitting,” of course I do not mean any change of attitude such as you in Flatland signify by that word; for as we have no feet, we can no more “sit” nor “stand” (in your sense of the word) than one of your soles or flounders."
+  },
+  {
+   "id": "s15.005",
+   "speaker": "narrator",
+   "kind": "footnote",
+   "para": 3,
+   "pause": 1.2,
+   "text": "Nevertheless, we perfectly well recognize the different mental states of volition implied in “lying,” “sitting,” and “standing,” which are to some extent indicated to a beholder by a slight increase of luster corresponding to the increase of volition."
+  },
+  {
+   "id": "s15.006",
+   "speaker": "narrator",
+   "kind": "footnote",
+   "para": 4,
+   "pause": 1.2,
+   "text": "But on this, and a thousand other kindred subjects, time forbids me to dwell."
+  },
+  {
+   "id": "s15.007",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "My four Sons and two orphan Grandchildren had retired to their several apartments; and my Wife alone remained with me to see the old Millennium out and the new one in."
+  },
+  {
+   "id": "s15.008",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "I was rapt in thought, pondering in my mind some words that had casually issued from the mouth of my youngest Grandson, a most promising young Hexagon of unusual brilliancy and perfect angularity."
+  },
+  {
+   "id": "s15.009",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "His uncles and I had been giving him his usual practical lesson in Sight Recognition, turning ourselves upon our centers, now rapidly, now more slowly, and questioning him as to our positions;"
+  },
+  {
+   "id": "s15.010",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 1.2,
+   "text": "and his answers had been so satisfactory that I had been induced to reward him by giving him a few hints on Arithmetic, as applied to Geometry."
+  },
+  {
+   "id": "s15.011a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.3,
+   "text": "Taking nine Squares, each an inch every way, I had put them together so as to make one large Square, with a side of three inches,"
+  },
+  {
+   "id": "s15.011b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "and I had hence proved to my little Grandson that—though it was impossible for us to see the inside of the Square—yet we might ascertain the number of square inches in a Square by simply squaring the number of inches in the side:"
+  },
+  {
+   "id": "s15.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 1.2,
+   "text": "“and thus,” said I, “we know that 3², or 9, represents the number of square inches in a Square whose side is 3 inches long.”"
+  },
+  {
+   "id": "s15.015a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.3,
+   "text": "The little Hexagon meditated on this a while and then said to me:"
+  },
+  {
+   "id": "s15.015b",
+   "speaker": "grandson",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.4,
+   "text": "“But you have been teaching me to raise numbers to the third power; I suppose 3³ must mean something in Geometry; what does it mean?”"
+  },
+  {
+   "id": "s15.016",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "“Nothing at all,” replied I, “not at least in Geometry; for Geometry has only Two Dimensions.”"
+  },
+  {
+   "id": "s15.017",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "And then I began to show the boy how a Point by moving through a length of three inches makes a Line of three inches, which may be represented by 3;"
+  },
+  {
+   "id": "s15.018",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 1.2,
+   "text": "and how a Line of three inches, moving parallel to itself through a length of three inches, makes a Square of three inches every way, which may be represented by 3²."
+  },
+  {
+   "id": "s15.019a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.3,
+   "text": "Upon this, my Grandson, again returning to his former suggestion, took me up rather suddenly and exclaimed,"
+  },
+  {
+   "id": "s15.019b",
+   "speaker": "grandson",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.35,
+   "text": "“Well, then, if a Point by moving three inches, makes a Line of three inches represented by 3;"
+  },
+  {
+   "id": "s15.020",
+   "speaker": "grandson",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.35,
+   "text": "and if a straight Line of three inches, moving parallel to itself, makes a Square of three inches every way, represented by 3²;"
+  },
+  {
+   "id": "s15.021",
+   "speaker": "grandson",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.8,
+   "text": "it must be that a Square of three inches every way, moving somehow parallel to itself (but I don’t see how) must make a Something else (but I don’t see what) of three inches every way—and this must be represented by 3³.”"
+  },
+  {
+   "id": "s15.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 2.0,
+   "text": "“Go to bed,” said I, a little ruffled by his interruption; “if you would talk less nonsense, you would remember more sense.”"
+  },
+  {
+   "id": "s15.023a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.3,
+   "text": "So my Grandson had disappeared in disgrace; and there I sat by my Wife’s side, endeavoring to form a retrospect of the year 1999 and of the possibilities of the year 2000,"
+  },
+  {
+   "id": "s15.023b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "but not quite able to shake off the thoughts suggested by the prattle of my bright little Hexagon."
+  },
+  {
+   "id": "s15.024",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "Only a few sands now remained in the half-hour glass."
+  },
+  {
+   "id": "s15.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 1.6,
+   "text": "Rousing myself from my reverie I turned the glass Northward for the last time in the old Millennium; and in the act, I exclaimed aloud, “The boy is a fool.”"
+  },
+  {
+   "id": "s15.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "Straightway I became conscious of a Presence in the room, and a chilling breath thrilled through my very being."
+  },
+  {
+   "id": "s15.027a",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.25,
+   "text": "“He is no such thing,”"
+  },
+  {
+   "id": "s15.027b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.25,
+   "text": "cried my Wife,"
+  },
+  {
+   "id": "s15.027c",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "“and you are breaking the Commandments in thus dishonoring your own Grandson.”"
+  },
+  {
+   "id": "s15.028",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "But I took no notice of her."
+  },
+  {
+   "id": "s15.029",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.3,
+   "text": "Looking round in every direction I could see nothing; yet still I felt a Presence, and shivered as the cold whisper came again. I started up."
+  },
+  {
+   "id": "s15.031a",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.25,
+   "text": "“What is the matter?”"
+  },
+  {
+   "id": "s15.031b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.25,
+   "text": "said my Wife,"
+  },
+  {
+   "id": "s15.031c",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.4,
+   "text": "“there is no draft; what are you looking for?"
+  },
+  {
+   "id": "s15.032",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "There is nothing.”"
+  },
+  {
+   "id": "s15.033",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "There was nothing; and I resumed my seat, again exclaiming, “The boy is a fool, I say; 3³ can have no meaning in Geometry.”"
+  },
+  {
+   "id": "s15.034a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.3,
+   "text": "At once there came a distinctly audible reply,"
+  },
+  {
+   "id": "s15.034b",
+   "speaker": "sphere_unseen",
+   "kind": "line",
+   "para": 12,
+   "pause": 1.2,
+   "text": "“The boy is not a fool; and 3³ has an obvious Geometrical meaning.”"
+  },
+  {
+   "id": "s15.035",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "My Wife as well as myself heard the words, although she did not understand their meaning, and both of us sprang forward in the direction of the sound."
+  },
+  {
+   "id": "s15.036",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "What was our horror when we saw before us a Figure!"
+  },
+  {
+   "id": "s15.037",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "At the first glance it appeared to be a Woman, seen sideways; but a moment’s observation shewed me that the extremities passed into dimness too rapidly to represent one of the Female Sex;"
+  },
+  {
+   "id": "s15.038",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 1.2,
+   "text": "and I should have thought it a Circle, only that it seemed to change its size in a manner impossible for a Circle or for any Regular Figure of which I had had experience."
+  },
+  {
+   "id": "s15.039",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "But my Wife had not my experience, nor the coolness necessary to note these characteristics."
+  },
+  {
+   "id": "s15.040",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "With the usual hastiness and unreasoning jealousy of her Sex, she flew at once to the conclusion that a Woman had entered the house through some small aperture."
+  },
+  {
+   "id": "s15.041a",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.25,
+   "text": "“How comes this person here?”"
+  },
+  {
+   "id": "s15.041b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.25,
+   "text": "she exclaimed,"
+  },
+  {
+   "id": "s15.041c",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.35,
+   "text": "“you promised me, my dear, that there should be no ventilators in our new house.”"
+  },
+  {
+   "id": "s15.042",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.1,
+   "text": "“Nor are there any,” said I; “but what makes you think that the stranger is a Woman? I see by my power of Sight Recognition——”"
+  },
+  {
+   "id": "s15.043a",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.25,
+   "text": "“Oh, I have no patience with your Sight Recognition,”"
+  },
+  {
+   "id": "s15.043b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.25,
+   "text": "replied she,"
+  },
+  {
+   "id": "s15.043c",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.3,
+   "text": "“‘Feeling is believing’ and ‘A Straight Line to the touch is worth a Circle to the sight’”"
+  },
+  {
+   "id": "s15.043d",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 1.2,
+   "text": "—two Proverbs, very common with the Frailer Sex in Flatland."
+  },
+  {
+   "id": "s15.044",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.45,
+   "text": "“Well,” said I, for I was afraid of irritating her, “if it must be so, demand an introduction.”"
+  },
+  {
+   "id": "s15.045a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.3,
+   "text": "Assuming her most gracious manner, my Wife advanced towards the Stranger,"
+  },
+  {
+   "id": "s15.045b",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.2,
+   "text": "“Permit me, Madam, to feel and be felt by——”"
+  },
+  {
+   "id": "s15.045c",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.2,
+   "text": "then, suddenly recoiling,"
+  },
+  {
+   "id": "s15.045d",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 15,
+   "pause": 0.35,
+   "text": "“Oh! it is not a Woman, and there are no angles either, not a trace of one."
+  },
+  {
+   "id": "s15.046",
+   "speaker": "wife",
+   "kind": "line",
+   "para": 15,
+   "pause": 1.2,
+   "text": "Can it be that I have so misbehaved to a perfect Circle?”"
+  },
+  {
+   "id": "s15.047a",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.25,
+   "text": "“I am indeed, in a certain sense a Circle,”"
+  },
+  {
+   "id": "s15.047b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.25,
+   "text": "replied the Voice,"
+  },
+  {
+   "id": "s15.047c",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.45,
+   "text": "“and a more perfect Circle than any in Flatland; but to speak more accurately, I am many Circles in one.”"
+  },
+  {
+   "id": "s15.048a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "Then he added more mildly,"
+  },
+  {
+   "id": "s15.048b",
+   "speaker": "sphere",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "“I have a message, dear Madam, to your husband, which I must not deliver in your presence; and, if you would suffer us to retire for a few minutes——’"
+  },
+  {
+   "id": "s15.049a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 0.3,
+   "text": "But my Wife would not listen to the proposal that our august Visitor should so incommode himself,"
+  },
+  {
+   "id": "s15.049b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 16,
+   "pause": 1.2,
+   "text": "and assuring the Circle that the hour for her own retirement had long passed, with many reiterated apologies for her recent indiscretion, she at last retreated to her apartment."
+  },
+  {
+   "id": "s15.050",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 0.45,
+   "text": "I glanced at the half-hour glass."
+  },
+  {
+   "id": "s15.051",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 1.5,
+   "text": "The last sands had fallen."
+  },
+  {
+   "id": "s15.052",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 17,
+   "pause": 3.0,
+   "text": "The second Millennium had begun,"
+  }
+ ]
+}

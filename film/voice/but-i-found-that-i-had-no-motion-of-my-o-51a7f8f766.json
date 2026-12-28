@@ -1,0 +1,74 @@
+{
+ "text": "But I found that I had no motion of my own.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9dbeb992057ff541",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "I",
+   0.194,
+   0.294
+  ],
+  [
+   "found",
+   0.369,
+   0.844
+  ],
+  [
+   "that",
+   0.919,
+   1.144
+  ],
+  [
+   "I",
+   1.219,
+   1.294
+  ],
+  [
+   "had",
+   1.344,
+   1.494
+  ],
+  [
+   "no",
+   1.569,
+   1.769
+  ],
+  [
+   "motion",
+   1.844,
+   2.369
+  ],
+  [
+   "of",
+   2.444,
+   2.544
+  ],
+  [
+   "my",
+   2.594,
+   2.794
+  ],
+  [
+   "own.",
+   2.944,
+   3.328
+  ]
+ ]
+}

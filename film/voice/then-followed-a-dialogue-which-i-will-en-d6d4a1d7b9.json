@@ -1,0 +1,144 @@
+{
+ "text": "Then followed a dialogue, which I will endeavor to set down as near as I can recollect it, omitting only some of my profuse apologies\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "60c37b281112571f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Then",
+   0.069,
+   0.294
+  ],
+  [
+   "followed",
+   0.394,
+   0.794
+  ],
+  [
+   "a",
+   0.794,
+   0.969
+  ],
+  [
+   "dialogue,",
+   0.969,
+   1.894
+  ],
+  [
+   "which",
+   2.019,
+   2.194
+  ],
+  [
+   "I",
+   2.269,
+   2.369
+  ],
+  [
+   "will",
+   2.419,
+   2.519
+  ],
+  [
+   "endeavor",
+   2.569,
+   2.969
+  ],
+  [
+   "to",
+   3.019,
+   3.044
+  ],
+  [
+   "set",
+   3.169,
+   3.369
+  ],
+  [
+   "down",
+   3.419,
+   3.669
+  ],
+  [
+   "as",
+   3.719,
+   3.819
+  ],
+  [
+   "near",
+   3.869,
+   4.144
+  ],
+  [
+   "as",
+   4.494,
+   4.569
+  ],
+  [
+   "I",
+   4.644,
+   4.744
+  ],
+  [
+   "can",
+   4.794,
+   4.944
+  ],
+  [
+   "recollect",
+   4.994,
+   5.469
+  ],
+  [
+   "it,",
+   5.519,
+   5.994
+  ],
+  [
+   "omitting",
+   6.169,
+   6.669
+  ],
+  [
+   "only",
+   6.794,
+   7.069
+  ],
+  [
+   "some",
+   7.144,
+   7.319
+  ],
+  [
+   "of",
+   7.344,
+   7.419
+  ],
+  [
+   "my",
+   7.469,
+   7.669
+  ],
+  [
+   "profuse",
+   7.719,
+   8.194
+  ],
+  [
+   "apologies\u2014",
+   8.244,
+   9.066666666666666
+  ]
+ ]
+}

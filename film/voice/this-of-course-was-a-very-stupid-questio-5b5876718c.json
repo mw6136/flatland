@@ -1,0 +1,169 @@
+{
+ "text": "This of course was a very stupid question, for feeling could not have answered the purpose; but I asked with the view of irritating the Monarch, and I succeeded perfectly.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "379911bd95c70693",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "This",
+   0.069,
+   0.219
+  ],
+  [
+   "of",
+   0.269,
+   0.369
+  ],
+  [
+   "course",
+   0.444,
+   0.844
+  ],
+  [
+   "was",
+   0.894,
+   1.044
+  ],
+  [
+   "a",
+   1.044,
+   1.169
+  ],
+  [
+   "very",
+   1.169,
+   1.444
+  ],
+  [
+   "stupid",
+   1.519,
+   1.919
+  ],
+  [
+   "question,",
+   1.969,
+   2.769
+  ],
+  [
+   "for",
+   2.894,
+   2.944
+  ],
+  [
+   "feeling",
+   3.044,
+   3.419
+  ],
+  [
+   "could",
+   3.469,
+   3.619
+  ],
+  [
+   "not",
+   3.669,
+   3.844
+  ],
+  [
+   "have",
+   3.894,
+   3.944
+  ],
+  [
+   "answered",
+   4.094,
+   4.419
+  ],
+  [
+   "the",
+   4.469,
+   4.544
+  ],
+  [
+   "purpose;",
+   4.619,
+   5.544
+  ],
+  [
+   "but",
+   5.669,
+   5.769
+  ],
+  [
+   "I",
+   5.819,
+   5.944
+  ],
+  [
+   "asked",
+   6.169,
+   6.494
+  ],
+  [
+   "with",
+   6.569,
+   6.744
+  ],
+  [
+   "the",
+   6.744,
+   6.819
+  ],
+  [
+   "view",
+   6.894,
+   7.094
+  ],
+  [
+   "of",
+   7.194,
+   7.294
+  ],
+  [
+   "irritating",
+   7.419,
+   7.969
+  ],
+  [
+   "the",
+   8.019,
+   8.069
+  ],
+  [
+   "Monarch,",
+   8.119,
+   8.744
+  ],
+  [
+   "and",
+   8.869,
+   8.944
+  ],
+  [
+   "I",
+   8.994,
+   9.094
+  ],
+  [
+   "succeeded",
+   9.144,
+   9.644
+  ],
+  [
+   "perfectly.",
+   9.719,
+   10.453333333333333
+  ]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "section": "t01",
+ "title": "Of Tests",
+ "parts": [
+  {"scene": "T01A", "first": "t01.000", "last": "t01.001"},
+  {"scene": "T01B", "first": "t01.002", "last": "t01.002"}
+ ],
+ "unspoken": [],
+ "lines": [
+  {"id": "t01.000", "speaker": "narrator", "kind": "title", "para": 0, "pause": 1.0,
+   "text": "Section one. Of Tests."},
+  {"id": "t01.001", "speaker": "sphere", "kind": "line", "para": 1, "pause": 2.0,
+   "text": "I am many Circles in one.", "label": "Sphere."},
+  {"id": "t01.002", "speaker": "narrator", "kind": "footnote", "para": 1, "pause": 3.0,
+   "text": "A note: this is a test."}
+ ]
+}

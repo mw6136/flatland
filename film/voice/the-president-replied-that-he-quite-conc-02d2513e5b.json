@@ -1,0 +1,104 @@
+{
+ "text": "The President replied that he quite concurred in my sentiment, and that I could not do better.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "df6b461925decb20",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.144
+  ],
+  [
+   "President",
+   0.194,
+   0.669
+  ],
+  [
+   "replied",
+   0.719,
+   1.494
+  ],
+  [
+   "that",
+   1.569,
+   1.644
+  ],
+  [
+   "he",
+   1.669,
+   1.744
+  ],
+  [
+   "quite",
+   1.794,
+   2.069
+  ],
+  [
+   "concurred",
+   2.119,
+   2.719
+  ],
+  [
+   "in",
+   2.769,
+   2.844
+  ],
+  [
+   "my",
+   2.894,
+   3.069
+  ],
+  [
+   "sentiment,",
+   3.144,
+   4.019
+  ],
+  [
+   "and",
+   4.144,
+   4.219
+  ],
+  [
+   "that",
+   4.244,
+   4.394
+  ],
+  [
+   "I",
+   4.469,
+   4.569
+  ],
+  [
+   "could",
+   4.619,
+   4.769
+  ],
+  [
+   "not",
+   4.819,
+   5.019
+  ],
+  [
+   "do",
+   5.094,
+   5.244
+  ],
+  [
+   "better.",
+   5.294,
+   5.824
+  ]
+ ]
+}

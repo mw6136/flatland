@@ -1,0 +1,79 @@
+{
+ "text": "The latter had only one side, and therefore\u2014plurally and pedantically speaking\u2014no sides.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "a75596b9af94bd15",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.26095205479452055
+  ],
+  [
+   "latter",
+   0.26095205479452055,
+   0.7135205479452055
+  ],
+  [
+   "had",
+   0.7135205479452055,
+   0.8602328767123287
+  ],
+  [
+   "only",
+   0.8602328767123287,
+   1.071739726027397
+  ],
+  [
+   "one",
+   1.071739726027397,
+   1.334753424657534
+  ],
+  [
+   "side,",
+   1.334753424657534,
+   2.001876712328767
+  ],
+  [
+   "and",
+   2.001876712328767,
+   2.243771689497717
+  ],
+  [
+   "therefore\u2014plurally",
+   2.243771689497717,
+   3.698109589041096
+  ],
+  [
+   "and",
+   3.698109589041096,
+   3.81372602739726
+  ],
+  [
+   "pedantically",
+   3.81372602739726,
+   4.493794520547945
+  ],
+  [
+   "speaking\u2014no",
+   4.493794520547945,
+   5.448958904109589
+  ],
+  [
+   "sides.",
+   5.448958904109589,
+   5.982
+  ]
+ ]
+}

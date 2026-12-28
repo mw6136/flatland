@@ -1,0 +1,64 @@
+{
+ "text": "The condition of the unsuccessful minority is truly pitiable.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c89be0cc703c9251",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.06533333333333333,
+   0.27819391025641027
+  ],
+  [
+   "condition",
+   0.27819391025641027,
+   1.1547564102564103
+  ],
+  [
+   "of",
+   1.1547564102564103,
+   1.3196602564102564
+  ],
+  [
+   "the",
+   1.3196602564102564,
+   1.5417756410256411
+  ],
+  [
+   "unsuccessful",
+   1.5417756410256411,
+   2.4997350427350424
+  ],
+  [
+   "minority",
+   2.4997350427350424,
+   3.4235064102564103
+  ],
+  [
+   "is",
+   3.4235064102564103,
+   3.640333333333333
+  ],
+  [
+   "truly",
+   3.640333333333333,
+   4.102794871794871
+  ],
+  [
+   "pitiable.",
+   4.102794871794871,
+   4.714666666666667
+  ]
+ ]
+}

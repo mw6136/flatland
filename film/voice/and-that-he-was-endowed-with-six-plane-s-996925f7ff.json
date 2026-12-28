@@ -1,0 +1,99 @@
+{
+ "text": "and that he was endowed with six plane sides and eight terminal points called solid angles;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "aff75d16e6dd4932",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.069,
+   0.144
+  ],
+  [
+   "that",
+   0.169,
+   0.244
+  ],
+  [
+   "he",
+   0.269,
+   0.319
+  ],
+  [
+   "was",
+   0.369,
+   0.469
+  ],
+  [
+   "endowed",
+   0.519,
+   1.069
+  ],
+  [
+   "with",
+   1.119,
+   1.269
+  ],
+  [
+   "six",
+   1.344,
+   1.594
+  ],
+  [
+   "plane",
+   1.644,
+   1.919
+  ],
+  [
+   "sides",
+   1.994,
+   2.744
+  ],
+  [
+   "and",
+   2.844,
+   2.944
+  ],
+  [
+   "eight",
+   3.069,
+   3.244
+  ],
+  [
+   "terminal",
+   3.319,
+   3.744
+  ],
+  [
+   "points",
+   3.819,
+   4.444
+  ],
+  [
+   "called",
+   4.519,
+   4.794
+  ],
+  [
+   "solid",
+   4.894,
+   5.219
+  ],
+  [
+   "angles;",
+   5.344,
+   5.866666666666666
+  ]
+ ]
+}

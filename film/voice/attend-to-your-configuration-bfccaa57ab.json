@@ -1,0 +1,39 @@
+{
+ "text": "\u201cAttend to your Configuration.\u201d",
+ "voice": "KokoroVoice(name='am_fenrir', speed=0.9, pitch=0.9, reverb=0.12, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "efd5f10f8aff834e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cAttend",
+   0.09222222222222222,
+   0.4255555555555556
+  ],
+  [
+   "to",
+   0.4811111111111111,
+   0.5366666666666666
+  ],
+  [
+   "your",
+   0.5644444444444444,
+   0.6477777777777777
+  ],
+  [
+   "Configuration.\u201d",
+   0.7033333333333334,
+   1.8251851851851852
+  ]
+ ]
+}

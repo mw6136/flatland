@@ -1,0 +1,159 @@
+{
+ "text": "No less than one hundred and twenty rebellions are recorded in our annals, besides minor outbreaks numbered at two hundred and thirty-five; and they have all ended thus.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "5d9c01c2f1752ead",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "No",
+   0.094,
+   0.269
+  ],
+  [
+   "less",
+   0.319,
+   0.569
+  ],
+  [
+   "than",
+   0.619,
+   0.769
+  ],
+  [
+   "one",
+   0.819,
+   1.019
+  ],
+  [
+   "hundred",
+   1.069,
+   1.544
+  ],
+  [
+   "and",
+   1.594,
+   1.669
+  ],
+  [
+   "twenty",
+   1.719,
+   2.094
+  ],
+  [
+   "rebellions",
+   2.144,
+   2.994
+  ],
+  [
+   "are",
+   3.094,
+   3.119
+  ],
+  [
+   "recorded",
+   3.194,
+   3.844
+  ],
+  [
+   "in",
+   3.919,
+   3.994
+  ],
+  [
+   "our",
+   4.044,
+   4.119
+  ],
+  [
+   "annals,",
+   4.294,
+   4.994
+  ],
+  [
+   "besides",
+   5.119,
+   5.569
+  ],
+  [
+   "minor",
+   5.644,
+   5.969
+  ],
+  [
+   "outbreaks",
+   6.144,
+   6.769
+  ],
+  [
+   "numbered",
+   6.869,
+   7.194
+  ],
+  [
+   "at",
+   7.244,
+   7.344
+  ],
+  [
+   "two",
+   7.419,
+   7.544
+  ],
+  [
+   "hundred",
+   7.644,
+   8.094
+  ],
+  [
+   "and",
+   8.169,
+   8.269
+  ],
+  [
+   "thirty-five;",
+   8.344,
+   9.569
+  ],
+  [
+   "and",
+   9.694,
+   9.769
+  ],
+  [
+   "they",
+   9.794,
+   9.869
+  ],
+  [
+   "have",
+   9.919,
+   10.069
+  ],
+  [
+   "all",
+   10.194,
+   10.394
+  ],
+  [
+   "ended",
+   10.519,
+   10.869
+  ],
+  [
+   "thus.",
+   10.944,
+   11.456
+  ]
+ ]
+}

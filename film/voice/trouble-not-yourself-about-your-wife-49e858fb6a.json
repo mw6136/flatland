@@ -1,0 +1,49 @@
+{
+ "text": "\u201cTrouble not yourself about your Wife,\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "16582afdcafd6a5b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cTrouble",
+   0.1946808510638298,
+   0.5404255319148936
+  ],
+  [
+   "not",
+   0.5936170212765959,
+   0.7531914893617021
+  ],
+  [
+   "yourself",
+   0.8063829787234043,
+   1.3117021276595746
+  ],
+  [
+   "about",
+   1.3648936170212767,
+   1.6042553191489364
+  ],
+  [
+   "your",
+   1.6574468085106384,
+   1.8170212765957447
+  ],
+  [
+   "Wife,\u201d",
+   1.870212765957447,
+   2.69468085106383
+  ]
+ ]
+}

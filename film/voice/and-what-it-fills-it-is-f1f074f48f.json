@@ -1,0 +1,49 @@
+{
+ "text": "\u201cand what It fills, It is.",
+ "voice": "KokoroVoice(name='af_nicole', speed=0.92, pitch=1.08, reverb=0.45, reverb_seconds=3.0, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d885b707c4b324ec",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cand",
+   0.1728395061728395,
+   0.24228395061728392
+  ],
+  [
+   "what",
+   0.2885802469135802,
+   0.40432098765432095
+  ],
+  [
+   "It",
+   0.4506172839506173,
+   0.5432098765432098
+  ],
+  [
+   "fills,",
+   0.6358024691358024,
+   1.3302469135802468
+  ],
+  [
+   "It",
+   1.4922839506172838,
+   1.5617283950617284
+  ],
+  [
+   "is.",
+   1.6080246913580245,
+   2.074074074074074
+  ]
+ ]
+}

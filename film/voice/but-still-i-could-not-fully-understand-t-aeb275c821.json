@@ -1,0 +1,184 @@
+{
+ "text": "But still I could not fully understand the meaning of what my Teacher had told me concerning \u201clight\u201d and \u201cshade\u201d and \u201cperspective\u201d; and I did not hesitate to put my difficulties before him.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3b83ff479477344d",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.169
+  ],
+  [
+   "still",
+   0.244,
+   0.669
+  ],
+  [
+   "I",
+   0.744,
+   0.819
+  ],
+  [
+   "could",
+   0.869,
+   0.994
+  ],
+  [
+   "not",
+   1.044,
+   1.219
+  ],
+  [
+   "fully",
+   1.294,
+   1.544
+  ],
+  [
+   "understand",
+   1.619,
+   2.119
+  ],
+  [
+   "the",
+   2.144,
+   2.194
+  ],
+  [
+   "meaning",
+   2.244,
+   2.669
+  ],
+  [
+   "of",
+   2.744,
+   2.819
+  ],
+  [
+   "what",
+   2.869,
+   2.994
+  ],
+  [
+   "my",
+   3.044,
+   3.194
+  ],
+  [
+   "Teacher",
+   3.269,
+   3.694
+  ],
+  [
+   "had",
+   3.744,
+   3.894
+  ],
+  [
+   "told",
+   3.944,
+   4.169
+  ],
+  [
+   "me",
+   4.194,
+   4.269
+  ],
+  [
+   "concerning",
+   4.344,
+   5.219
+  ],
+  [
+   "\u201clight\u201d",
+   5.369,
+   5.969
+  ],
+  [
+   "and",
+   6.119,
+   6.219
+  ],
+  [
+   "\u201cshade\u201d",
+   6.394,
+   7.119
+  ],
+  [
+   "and",
+   7.294,
+   7.419
+  ],
+  [
+   "\u201cperspective\u201d;",
+   7.494,
+   8.644
+  ],
+  [
+   "and",
+   8.844,
+   8.919
+  ],
+  [
+   "I",
+   8.969,
+   9.069
+  ],
+  [
+   "did",
+   9.119,
+   9.294
+  ],
+  [
+   "not",
+   9.294,
+   9.469
+  ],
+  [
+   "hesitate",
+   9.519,
+   10.094
+  ],
+  [
+   "to",
+   10.144,
+   10.169
+  ],
+  [
+   "put",
+   10.269,
+   10.419
+  ],
+  [
+   "my",
+   10.469,
+   10.619
+  ],
+  [
+   "difficulties",
+   10.669,
+   11.369
+  ],
+  [
+   "before",
+   11.419,
+   11.744
+  ],
+  [
+   "him.",
+   11.844,
+   12.181333333333333
+  ]
+ ]
+}

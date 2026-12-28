@@ -1,0 +1,64 @@
+{
+ "text": "Space, my Lord, is height and breadth indefinitely prolonged.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f5f22f4df11ac3e7",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Space,",
+   0.11166666666666666,
+   0.5116666666666667
+  ],
+  [
+   "my",
+   0.5616666666666666,
+   0.7116666666666667
+  ],
+  [
+   "Lord,",
+   0.7616666666666667,
+   1.3116666666666668
+  ],
+  [
+   "is",
+   1.4866666666666666,
+   1.5866666666666667
+  ],
+  [
+   "height",
+   1.6616666666666666,
+   2.0116666666666667
+  ],
+  [
+   "and",
+   2.0866666666666664,
+   2.1866666666666665
+  ],
+  [
+   "breadth",
+   2.2616666666666667,
+   2.736666666666667
+  ],
+  [
+   "indefinitely",
+   2.8366666666666664,
+   3.5366666666666666
+  ],
+  [
+   "prolonged.",
+   3.5866666666666664,
+   4.330666666666667
+  ]
+ ]
+}

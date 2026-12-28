@@ -1,0 +1,74 @@
+{
+ "text": "Meantime bands of Convicts occupied every entrance with an impenetrable phalanx.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "856e1c2b5960c810",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Meantime",
+   0.11533333333333333,
+   0.6653333333333333
+  ],
+  [
+   "bands",
+   0.7403333333333333,
+   1.0903333333333334
+  ],
+  [
+   "of",
+   1.1153333333333333,
+   1.1903333333333332
+  ],
+  [
+   "Convicts",
+   1.2653333333333334,
+   2.0403333333333333
+  ],
+  [
+   "occupied",
+   2.1403333333333334,
+   2.7403333333333335
+  ],
+  [
+   "every",
+   2.840333333333333,
+   3.1403333333333334
+  ],
+  [
+   "entrance",
+   3.215333333333333,
+   3.9903333333333335
+  ],
+  [
+   "with",
+   4.065333333333333,
+   4.190333333333333
+  ],
+  [
+   "an",
+   4.240333333333333,
+   4.340333333333334
+  ],
+  [
+   "impenetrable",
+   4.390333333333333,
+   5.115333333333333
+  ],
+  [
+   "phalanx.",
+   5.215333333333334,
+   5.9093333333333335
+  ]
+ ]
+}

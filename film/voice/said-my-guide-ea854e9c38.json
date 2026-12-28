@@ -1,0 +1,34 @@
+{
+ "text": "said my Guide;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8c5b0a09b0fb7f3c",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "said",
+   0.11166666666666666,
+   0.31166666666666665
+  ],
+  [
+   "my",
+   0.3616666666666667,
+   0.5616666666666666
+  ],
+  [
+   "Guide;",
+   0.6366666666666667,
+   1.3226666666666667
+  ]
+ ]
+}

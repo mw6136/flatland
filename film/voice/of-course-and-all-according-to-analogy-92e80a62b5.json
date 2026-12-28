@@ -1,0 +1,54 @@
+{
+ "text": "Of course; and all according to Analogy.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "19e9b2efa7676b17",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Of",
+   0.1453900709219858,
+   0.2517730496453901
+  ],
+  [
+   "course;",
+   0.33156028368794327,
+   0.8102836879432626
+  ],
+  [
+   "and",
+   1.0336879432624113,
+   1.1134751773049645
+  ],
+  [
+   "all",
+   1.1400709219858158,
+   1.2996453900709222
+  ],
+  [
+   "according",
+   1.3528368794326242,
+   1.8049645390070923
+  ],
+  [
+   "to",
+   1.8581560283687946,
+   1.9645390070921986
+  ],
+  [
+   "Analogy.",
+   2.017730496453901,
+   3.2411347517730498
+  ]
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "text": "Not I. There is no such land.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9e284537bcbb3faf",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Not",
+   0.1946808510638298,
+   0.38085106382978723
+  ],
+  [
+   "I.",
+   0.5670212765957447,
+   0.7531914893617021
+  ],
+  [
+   "There",
+   0.8329787234042554,
+   0.9127659574468086
+  ],
+  [
+   "is",
+   0.9659574468085107,
+   1.0723404255319149
+  ],
+  [
+   "no",
+   1.1255319148936171,
+   1.3117021276595746
+  ],
+  [
+   "such",
+   1.3648936170212767,
+   1.6308510638297873
+  ],
+  [
+   "land.",
+   1.6840425531914893,
+   2.69468085106383
+  ]
+ ]
+}

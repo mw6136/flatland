@@ -1,0 +1,54 @@
+{
+ "text": "With Illustrations by the Author, A SQUARE",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c5d49a809785ba2f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "With",
+   0.09033333333333333,
+   0.24033333333333334
+  ],
+  [
+   "Illustrations",
+   0.29033333333333333,
+   1.1403333333333334
+  ],
+  [
+   "by",
+   1.2153333333333334,
+   1.3403333333333334
+  ],
+  [
+   "the",
+   1.3653333333333333,
+   1.4653333333333334
+  ],
+  [
+   "Author,",
+   1.5403333333333333,
+   2.0403333333333333
+  ],
+  [
+   "A",
+   2.215333333333333,
+   2.2653333333333334
+  ],
+  [
+   "SQUARE",
+   2.340333333333333,
+   2.944
+  ]
+ ]
+}

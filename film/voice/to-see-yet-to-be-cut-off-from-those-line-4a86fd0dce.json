@@ -1,0 +1,109 @@
+{
+ "text": "To see, yet to be cut off from those Linear prospects which are vouchsafed to us in Flatland!",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3e9727560c6f9389",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "To",
+   0.069,
+   0.119
+  ],
+  [
+   "see,",
+   0.269,
+   0.519
+  ],
+  [
+   "yet",
+   0.809,
+   0.9590000000000001
+  ],
+  [
+   "to",
+   1.009,
+   1.034
+  ],
+  [
+   "be",
+   1.084,
+   1.209
+  ],
+  [
+   "cut",
+   1.284,
+   1.459
+  ],
+  [
+   "off",
+   1.584,
+   1.809
+  ],
+  [
+   "from",
+   1.859,
+   1.984
+  ],
+  [
+   "those",
+   2.034,
+   2.2840000000000003
+  ],
+  [
+   "Linear",
+   2.334,
+   2.634
+  ],
+  [
+   "prospects",
+   2.684,
+   3.5340000000000003
+  ],
+  [
+   "which",
+   3.609,
+   3.759
+  ],
+  [
+   "are",
+   3.7840000000000003,
+   3.809
+  ],
+  [
+   "vouchsafed",
+   3.9090000000000003,
+   4.534
+  ],
+  [
+   "to",
+   4.584,
+   4.634
+  ],
+  [
+   "us",
+   4.809,
+   5.184
+  ],
+  [
+   "in",
+   5.284,
+   5.384
+  ],
+  [
+   "Flatland!",
+   5.459,
+   6.12
+  ]
+ ]
+}

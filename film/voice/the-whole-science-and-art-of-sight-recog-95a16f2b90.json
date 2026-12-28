@@ -1,0 +1,169 @@
+{
+ "text": "The whole science and art of Sight Recognition would at once perish; Feeling, so far as it is an art, would not long survive; intercourse would become perilous or impossible;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "1cbc6cf8dfcb50f4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.144
+  ],
+  [
+   "whole",
+   0.194,
+   0.444
+  ],
+  [
+   "science",
+   0.544,
+   1.119
+  ],
+  [
+   "and",
+   1.194,
+   1.269
+  ],
+  [
+   "art",
+   1.419,
+   1.544
+  ],
+  [
+   "of",
+   1.569,
+   1.644
+  ],
+  [
+   "Sight",
+   1.719,
+   1.944
+  ],
+  [
+   "Recognition",
+   1.994,
+   2.844
+  ],
+  [
+   "would",
+   2.919,
+   3.044
+  ],
+  [
+   "at",
+   3.144,
+   3.219
+  ],
+  [
+   "once",
+   3.219,
+   3.519
+  ],
+  [
+   "perish;",
+   3.594,
+   4.494
+  ],
+  [
+   "Feeling,",
+   4.694,
+   5.219
+  ],
+  [
+   "so",
+   5.369,
+   5.569
+  ],
+  [
+   "far",
+   5.644,
+   5.819
+  ],
+  [
+   "as",
+   6.019,
+   6.144
+  ],
+  [
+   "it",
+   6.144,
+   6.269
+  ],
+  [
+   "is",
+   6.319,
+   6.419
+  ],
+  [
+   "an",
+   6.519,
+   6.569
+  ],
+  [
+   "art,",
+   6.744,
+   7.144
+  ],
+  [
+   "would",
+   7.269,
+   7.394
+  ],
+  [
+   "not",
+   7.444,
+   7.619
+  ],
+  [
+   "long",
+   7.669,
+   7.919
+  ],
+  [
+   "survive;",
+   7.994,
+   8.869
+  ],
+  [
+   "intercourse",
+   9.044,
+   9.669
+  ],
+  [
+   "would",
+   9.719,
+   9.819
+  ],
+  [
+   "become",
+   9.869,
+   10.194
+  ],
+  [
+   "perilous",
+   10.269,
+   10.919
+  ],
+  [
+   "or",
+   11.019,
+   11.094
+  ],
+  [
+   "impossible;",
+   11.294,
+   12.010666666666667
+  ]
+ ]
+}

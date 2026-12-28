@@ -1,0 +1,54 @@
+{
+ "text": "It is up above and down below.",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "a1d41690a31d558a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "It",
+   0.16808510638297874,
+   0.24787234042553194
+  ],
+  [
+   "is",
+   0.301063829787234,
+   0.38085106382978723
+  ],
+  [
+   "up",
+   0.4074468085106383,
+   0.5670212765957447
+  ],
+  [
+   "above",
+   0.6202127659574468,
+   0.9659574468085107
+  ],
+  [
+   "and",
+   0.9925531914893618,
+   1.0723404255319149
+  ],
+  [
+   "down",
+   1.1255319148936171,
+   1.3914893617021278
+  ],
+  [
+   "below.",
+   1.44468085106383,
+   2.4819148936170214
+  ]
+ ]
+}

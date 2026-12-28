@@ -1,0 +1,79 @@
+{
+ "text": "But he found himself encompassed with guards and forced to remain silent",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d5ba38c9b9c475db",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "he",
+   0.169,
+   0.244
+  ],
+  [
+   "found",
+   0.294,
+   0.544
+  ],
+  [
+   "himself",
+   0.569,
+   1.094
+  ],
+  [
+   "encompassed",
+   1.169,
+   1.794
+  ],
+  [
+   "with",
+   1.844,
+   1.994
+  ],
+  [
+   "guards",
+   2.069,
+   2.569
+  ],
+  [
+   "and",
+   2.619,
+   2.744
+  ],
+  [
+   "forced",
+   2.844,
+   3.519
+  ],
+  [
+   "to",
+   3.619,
+   3.694
+  ],
+  [
+   "remain",
+   3.744,
+   4.169
+  ],
+  [
+   "silent",
+   4.294,
+   4.906666666666666
+  ]
+ ]
+}

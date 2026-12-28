@@ -1,0 +1,159 @@
+{
+ "text": "he at last made all things clear to me, so that I could now readily distinguish between a Circle and a Sphere, a Plane Figure and a Solid.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ef0390dfa6d63d58",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "he",
+   0.069,
+   0.119
+  ],
+  [
+   "at",
+   0.169,
+   0.219
+  ],
+  [
+   "last",
+   0.269,
+   0.669
+  ],
+  [
+   "made",
+   0.719,
+   0.944
+  ],
+  [
+   "all",
+   1.069,
+   1.194
+  ],
+  [
+   "things",
+   1.269,
+   1.544
+  ],
+  [
+   "clear",
+   1.619,
+   1.894
+  ],
+  [
+   "to",
+   1.944,
+   1.969
+  ],
+  [
+   "me,",
+   2.069,
+   2.244
+  ],
+  [
+   "so",
+   2.719,
+   2.819
+  ],
+  [
+   "that",
+   2.844,
+   2.919
+  ],
+  [
+   "I",
+   2.969,
+   3.069
+  ],
+  [
+   "could",
+   3.119,
+   3.269
+  ],
+  [
+   "now",
+   3.319,
+   3.594
+  ],
+  [
+   "readily",
+   3.669,
+   3.994
+  ],
+  [
+   "distinguish",
+   4.044,
+   4.719
+  ],
+  [
+   "between",
+   4.769,
+   5.044
+  ],
+  [
+   "a",
+   5.044,
+   5.219
+  ],
+  [
+   "Circle",
+   5.219,
+   5.644
+  ],
+  [
+   "and",
+   5.694,
+   5.769
+  ],
+  [
+   "a",
+   5.769,
+   5.944
+  ],
+  [
+   "Sphere,",
+   5.944,
+   6.669
+  ],
+  [
+   "a",
+   6.669,
+   6.969
+  ],
+  [
+   "Plane",
+   6.969,
+   7.294
+  ],
+  [
+   "Figure",
+   7.394,
+   7.944
+  ],
+  [
+   "and",
+   8.069,
+   8.169
+  ],
+  [
+   "a",
+   8.169,
+   8.344
+  ],
+  [
+   "Solid.",
+   8.344,
+   8.874666666666666
+  ]
+ ]
+}

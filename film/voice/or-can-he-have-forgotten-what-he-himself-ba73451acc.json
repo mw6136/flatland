@@ -1,0 +1,79 @@
+{
+ "text": "Or can he have forgotten what he himself imparted to his servant?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4227dbb461b05e17",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Or",
+   0.094,
+   0.169
+  ],
+  [
+   "can",
+   0.269,
+   0.419
+  ],
+  [
+   "he",
+   0.469,
+   0.519
+  ],
+  [
+   "have",
+   0.594,
+   0.744
+  ],
+  [
+   "forgotten",
+   0.794,
+   1.519
+  ],
+  [
+   "what",
+   1.594,
+   1.694
+  ],
+  [
+   "he",
+   1.744,
+   1.794
+  ],
+  [
+   "himself",
+   1.844,
+   2.544
+  ],
+  [
+   "imparted",
+   2.619,
+   3.244
+  ],
+  [
+   "to",
+   3.319,
+   3.344
+  ],
+  [
+   "his",
+   3.444,
+   3.594
+  ],
+  [
+   "servant?",
+   3.669,
+   4.224
+  ]
+ ]
+}

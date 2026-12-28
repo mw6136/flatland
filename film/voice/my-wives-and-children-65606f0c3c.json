@@ -1,0 +1,39 @@
+{
+ "text": "\u201cMy wives and children,\u201d",
+ "voice": "KokoroVoice(name='am_puck', speed=0.9, pitch=1.04, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-us', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "977693c2c6f8ab2a",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cMy",
+   0.12788461538461537,
+   0.2721153846153846
+  ],
+  [
+   "wives",
+   0.3201923076923077,
+   0.5846153846153845
+  ],
+  [
+   "and",
+   0.6086538461538461,
+   0.6807692307692307
+  ],
+  [
+   "children,\u201d",
+   0.7288461538461538,
+   1.5384615384615385
+  ]
+ ]
+}

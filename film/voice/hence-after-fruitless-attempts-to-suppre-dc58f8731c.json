@@ -1,0 +1,149 @@
+{
+ "text": "Hence, after fruitless attempts to suppress such investigations indirectly by making them liable to a heavy tax, the Legislature, in comparatively recent times, absolutely prohibited them.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "02649c3b76796260",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Hence,",
+   0.069,
+   0.494
+  ],
+  [
+   "after",
+   0.704,
+   0.9039999999999999
+  ],
+  [
+   "fruitless",
+   1.004,
+   1.4040000000000001
+  ],
+  [
+   "attempts",
+   1.454,
+   1.9040000000000001
+  ],
+  [
+   "to",
+   1.954,
+   1.979
+  ],
+  [
+   "suppress",
+   2.079,
+   2.629
+  ],
+  [
+   "such",
+   2.729,
+   2.979
+  ],
+  [
+   "investigations",
+   3.029,
+   4.178999999999999
+  ],
+  [
+   "indirectly",
+   4.279,
+   5.379
+  ],
+  [
+   "by",
+   5.478999999999999,
+   5.629
+  ],
+  [
+   "making",
+   5.678999999999999,
+   6.004
+  ],
+  [
+   "them",
+   6.053999999999999,
+   6.204
+  ],
+  [
+   "liable",
+   6.279,
+   6.704
+  ],
+  [
+   "to",
+   6.779,
+   6.829
+  ],
+  [
+   "a",
+   6.829,
+   7.029
+  ],
+  [
+   "heavy",
+   7.029,
+   7.303999999999999
+  ],
+  [
+   "tax,",
+   7.379,
+   8.179
+  ],
+  [
+   "the",
+   8.304,
+   8.379000000000001
+  ],
+  [
+   "Legislature,",
+   8.429,
+   9.454
+  ],
+  [
+   "in",
+   9.654,
+   9.754000000000001
+  ],
+  [
+   "comparatively",
+   9.804,
+   10.604000000000001
+  ],
+  [
+   "recent",
+   10.679,
+   11.029
+  ],
+  [
+   "times,",
+   11.079,
+   11.829
+  ],
+  [
+   "absolutely",
+   12.054,
+   12.679
+  ],
+  [
+   "prohibited",
+   12.729000000000001,
+   13.304
+  ],
+  [
+   "them.",
+   13.354000000000001,
+   13.649333333333335
+  ]
+ ]
+}

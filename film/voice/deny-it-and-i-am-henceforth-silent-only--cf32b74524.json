@@ -1,0 +1,74 @@
+{
+ "text": "Deny it, and I am henceforth silent. Only vouchsafe an answer.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8b18353754b1d1b3",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Deny",
+   0.069,
+   0.444
+  ],
+  [
+   "it,",
+   0.519,
+   0.719
+  ],
+  [
+   "and",
+   0.819,
+   0.894
+  ],
+  [
+   "I",
+   0.969,
+   1.119
+  ],
+  [
+   "am",
+   1.169,
+   1.219
+  ],
+  [
+   "henceforth",
+   1.269,
+   1.819
+  ],
+  [
+   "silent.",
+   1.894,
+   2.619
+  ],
+  [
+   "Only",
+   2.844,
+   3.094
+  ],
+  [
+   "vouchsafe",
+   3.169,
+   3.794
+  ],
+  [
+   "an",
+   3.894,
+   3.919
+  ],
+  [
+   "answer.",
+   4.044,
+   4.565333333333333
+  ]
+ ]
+}

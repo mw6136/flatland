@@ -1,0 +1,54 @@
+{
+ "text": "From Space, from Space, Sir: whence else?",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "11f0099437a1d7fb",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "From",
+   0.16808510638297874,
+   0.32765957446808514
+  ],
+  [
+   "Space,",
+   0.38085106382978723,
+   0.7797872340425532
+  ],
+  [
+   "from",
+   0.8329787234042554,
+   0.9659574468085107
+  ],
+  [
+   "Space,",
+   1.0191489361702128,
+   1.3914893617021278
+  ],
+  [
+   "Sir:",
+   1.471276595744681,
+   1.7372340425531916
+  ],
+  [
+   "whence",
+   1.9872340425531918,
+   2.253191489361702
+  ],
+  [
+   "else?",
+   2.3063829787234043,
+   3.290425531914894
+  ]
+ ]
+}

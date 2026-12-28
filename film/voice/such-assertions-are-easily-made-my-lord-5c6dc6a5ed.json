@@ -1,0 +1,54 @@
+{
+ "text": "Such assertions are easily made, my Lord.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9f7f5bc16e1f509f",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Such",
+   0.11166666666666666,
+   0.33666666666666667
+  ],
+  [
+   "assertions",
+   0.38666666666666666,
+   1.3116666666666668
+  ],
+  [
+   "are",
+   1.4116666666666666,
+   1.5616666666666668
+  ],
+  [
+   "easily",
+   1.6616666666666666,
+   2.111666666666667
+  ],
+  [
+   "made,",
+   2.1616666666666666,
+   2.5866666666666664
+  ],
+  [
+   "my",
+   2.7466666666666666,
+   2.8966666666666665
+  ],
+  [
+   "Lord.",
+   2.9466666666666668,
+   3.4093333333333335
+  ]
+ ]
+}

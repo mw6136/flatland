@@ -1,0 +1,169 @@
+{
+ "text": "I ask therefore, is it, or is it not, the fact, that ere now your countrymen also have witnessed the descent of Beings of a higher order than their own,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "02c7df24eed219ac",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.094,
+   0.194
+  ],
+  [
+   "ask",
+   0.319,
+   0.469
+  ],
+  [
+   "therefore,",
+   0.519,
+   0.969
+  ],
+  [
+   "is",
+   1.319,
+   1.444
+  ],
+  [
+   "it,",
+   1.519,
+   1.969
+  ],
+  [
+   "or",
+   2.144,
+   2.194
+  ],
+  [
+   "is",
+   2.369,
+   2.469
+  ],
+  [
+   "it",
+   2.519,
+   2.619
+  ],
+  [
+   "not,",
+   2.669,
+   3.094
+  ],
+  [
+   "the",
+   3.194,
+   3.269
+  ],
+  [
+   "fact,",
+   3.344,
+   3.994
+  ],
+  [
+   "that",
+   4.119,
+   4.269
+  ],
+  [
+   "ere",
+   4.419,
+   4.544
+  ],
+  [
+   "now",
+   4.594,
+   4.794
+  ],
+  [
+   "your",
+   4.844,
+   4.944
+  ],
+  [
+   "countrymen",
+   5.044,
+   5.619
+  ],
+  [
+   "also",
+   5.744,
+   6.044
+  ],
+  [
+   "have",
+   6.069,
+   6.194
+  ],
+  [
+   "witnessed",
+   6.269,
+   6.719
+  ],
+  [
+   "the",
+   6.769,
+   6.819
+  ],
+  [
+   "descent",
+   6.869,
+   7.219
+  ],
+  [
+   "of",
+   7.244,
+   7.319
+  ],
+  [
+   "Beings",
+   7.394,
+   7.919
+  ],
+  [
+   "of",
+   8.019,
+   8.069
+  ],
+  [
+   "a",
+   8.069,
+   8.194
+  ],
+  [
+   "higher",
+   8.194,
+   8.494
+  ],
+  [
+   "order",
+   8.694,
+   8.969
+  ],
+  [
+   "than",
+   9.019,
+   9.144
+  ],
+  [
+   "their",
+   9.194,
+   9.344
+  ],
+  [
+   "own,",
+   9.519,
+   9.898666666666667
+  ]
+ ]
+}

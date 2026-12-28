@@ -1,0 +1,74 @@
+{
+ "text": "But surely you cannot be ignorant of so simple a distinction.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d923c36d9454f5e4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.169
+  ],
+  [
+   "surely",
+   0.269,
+   0.894
+  ],
+  [
+   "you",
+   0.994,
+   1.069
+  ],
+  [
+   "cannot",
+   1.119,
+   1.419
+  ],
+  [
+   "be",
+   1.469,
+   1.619
+  ],
+  [
+   "ignorant",
+   1.694,
+   2.219
+  ],
+  [
+   "of",
+   2.294,
+   2.394
+  ],
+  [
+   "so",
+   2.469,
+   2.694
+  ],
+  [
+   "simple",
+   2.819,
+   3.319
+  ],
+  [
+   "a",
+   3.394,
+   3.419
+  ],
+  [
+   "distinction.",
+   3.469,
+   4.330666666666667
+  ]
+ ]
+}

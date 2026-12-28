@@ -1,0 +1,104 @@
+{
+ "text": "Desperate with fear, I rushed forward with an unceremonious \u201cYou must permit me, Sir\u2014\u201d and felt him.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "3a0b6af8543c642e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Desperate",
+   0.069,
+   0.469
+  ],
+  [
+   "with",
+   0.519,
+   0.669
+  ],
+  [
+   "fear,",
+   0.744,
+   1.219
+  ],
+  [
+   "I",
+   1.394,
+   1.494
+  ],
+  [
+   "rushed",
+   1.569,
+   1.869
+  ],
+  [
+   "forward",
+   1.944,
+   2.294
+  ],
+  [
+   "with",
+   2.344,
+   2.444
+  ],
+  [
+   "an",
+   2.494,
+   2.544
+  ],
+  [
+   "unceremonious",
+   2.619,
+   3.869
+  ],
+  [
+   "\u201cYou",
+   3.994,
+   4.044
+  ],
+  [
+   "must",
+   4.119,
+   4.319
+  ],
+  [
+   "permit",
+   4.369,
+   4.669
+  ],
+  [
+   "me,",
+   4.719,
+   4.844
+  ],
+  [
+   "Sir\u2014\u201d",
+   4.969,
+   5.219
+  ],
+  [
+   "and",
+   5.594,
+   5.669
+  ],
+  [
+   "felt",
+   5.744,
+   5.969
+  ],
+  [
+   "him.",
+   5.994,
+   6.314666666666667
+  ]
+ ]
+}

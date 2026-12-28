@@ -1,0 +1,134 @@
+{
+ "text": "and without formality of mathematical examination, to destroy all such as were Isosceles of any degree, to scourge and imprison any regular Triangle,",
+ "voice": "KokoroVoice(name='bm_lewis', speed=1.04, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e9816c531103b7c0",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "and",
+   0.041,
+   0.116
+  ],
+  [
+   "without",
+   0.141,
+   0.466
+  ],
+  [
+   "formality",
+   0.541,
+   1.141
+  ],
+  [
+   "of",
+   1.191,
+   1.266
+  ],
+  [
+   "mathematical",
+   1.316,
+   1.966
+  ],
+  [
+   "examination,",
+   2.016,
+   3.016
+  ],
+  [
+   "to",
+   3.141,
+   3.191
+  ],
+  [
+   "destroy",
+   3.241,
+   3.766
+  ],
+  [
+   "all",
+   3.841,
+   4.041
+  ],
+  [
+   "such",
+   4.116,
+   4.341
+  ],
+  [
+   "as",
+   4.366,
+   4.466
+  ],
+  [
+   "were",
+   4.516,
+   4.616
+  ],
+  [
+   "Isosceles",
+   4.666,
+   5.391
+  ],
+  [
+   "of",
+   5.441,
+   5.516
+  ],
+  [
+   "any",
+   5.566,
+   5.716
+  ],
+  [
+   "degree,",
+   5.766,
+   6.516
+  ],
+  [
+   "to",
+   6.666,
+   6.741
+  ],
+  [
+   "scourge",
+   6.841,
+   7.366
+  ],
+  [
+   "and",
+   7.416,
+   7.491
+  ],
+  [
+   "imprison",
+   7.516,
+   8.091
+  ],
+  [
+   "any",
+   8.141,
+   8.316
+  ],
+  [
+   "regular",
+   8.416,
+   8.841
+  ],
+  [
+   "Triangle,",
+   8.916,
+   9.472
+  ]
+ ]
+}

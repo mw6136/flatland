@@ -1,0 +1,555 @@
+{
+ "section": "s10",
+ "title": "Of the Suppression of the Chromatic Sedition",
+ "parts": [
+  {
+   "scene": "S10A",
+   "first": "s10.000",
+   "last": "s10.022"
+  },
+  {
+   "scene": "S10B",
+   "first": "s10.023",
+   "last": "s10.058"
+  }
+ ],
+ "unspoken": [],
+ "lines": [
+  {
+   "id": "s10.000",
+   "speaker": "narrator",
+   "kind": "title",
+   "para": 0,
+   "pause": 1.5,
+   "text": "Section ten. Of the Suppression of the Chromatic Sedition."
+  },
+  {
+   "id": "s10.001",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 1,
+   "pause": 1.2,
+   "text": "The agitation for the Universal Color Bill continued for three years; and up to the last moment of that period it seemed as though Anarchy were destined to triumph."
+  },
+  {
+   "id": "s10.002",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "A whole army of Polygons, who turned out to fight as private soldiers, was utterly annihilated by a superior force of Isosceles Triangles—the Squares and Pentagons meanwhile remaining neutral."
+  },
+  {
+   "id": "s10.003",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "Worse than all, some of the ablest Circles fell a prey to conjugal fury."
+  },
+  {
+   "id": "s10.004",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "Infuriated by political animosity, the wives in many a noble household wearied their lords with prayers to give up their opposition to the Color Bill;"
+  },
+  {
+   "id": "s10.005",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 0.45,
+   "text": "and some, finding their entreaties fruitless, fell on and slaughtered their innocent children and husbands, perishing themselves in the act of carnage."
+  },
+  {
+   "id": "s10.006",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 2,
+   "pause": 1.2,
+   "text": "It is recorded that during that triennial agitation no less than twenty-three Circles perished in domestic discord."
+  },
+  {
+   "id": "s10.007",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.45,
+   "text": "Great indeed was the peril. It seemed as though the Priests had no choice between submission and extermination;"
+  },
+  {
+   "id": "s10.009a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 0.15,
+   "text": "when suddenly the course of events was completely changed by one of those picturesque incidents"
+  },
+  {
+   "id": "s10.009b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 3,
+   "pause": 1.2,
+   "text": "which Statesmen ought never to neglect, often to anticipate, and sometimes perhaps to originate, because of the absurdly disproportionate power with which they appeal to the sympathies of the populace."
+  },
+  {
+   "id": "s10.010",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "It happened that an Isosceles of a low type, with a brain little if at all above four degrees—"
+  },
+  {
+   "id": "s10.011",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "accidentally dabbling in the colors of some Tradesman whose shop he had plundered—painted himself, or caused himself to be painted (for the story varies) with the twelve colors of a Dodecahedron."
+  },
+  {
+   "id": "s10.012",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "Going into the Market Place he accosted in a feigned voice a maiden, the orphan daughter of a noble Polygon, whose affection in former days he had sought in vain;"
+  },
+  {
+   "id": "s10.013a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "and by a series of deceptions, aided on the one side by a string of lucky accidents too long to relate,"
+  },
+  {
+   "id": "s10.013b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 0.45,
+   "text": "and, on the other, by an almost inconceivable fatuity and neglect of ordinary precautions on the part of the relations of the bride, he succeeded in consummating the marriage."
+  },
+  {
+   "id": "s10.014",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 4,
+   "pause": 2.0,
+   "text": "The unhappy girl committed suicide on discovering the fraud to which she had been subjected."
+  },
+  {
+   "id": "s10.015",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "When the news of this catastrophe spread from State to State the minds of the Women were violently agitated."
+  },
+  {
+   "id": "s10.016",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Sympathy with the miserable victim and anticipations of similar deceptions for themselves, their sisters, and their daughters, made them now regard the Color Bill in an entirely new aspect."
+  },
+  {
+   "id": "s10.017",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 0.45,
+   "text": "Not a few openly avowed themselves converted to antagonism; the rest needed only a slight stimulus to make a similar avowal."
+  },
+  {
+   "id": "s10.018",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 5,
+   "pause": 1.2,
+   "text": "Seizing this favorable opportunity the Circles hastily convened an extraordinary Assembly of the States; and besides the usual guard of Convicts, they secured the attendance of a large number of reactionary Women."
+  },
+  {
+   "id": "s10.019",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "Amidst an unprecedented concourse, the Chief Circle of those days—by name Pantocyclus—arose to find himself hissed and hooted by a hundred and twenty thousand Isosceles."
+  },
+  {
+   "id": "s10.020",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "But he secured silence by declaring that henceforth the Circles would enter on a policy of Concession; yielding to the wishes of the majority, they would accept the Color Bill."
+  },
+  {
+   "id": "s10.021",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 0.45,
+   "text": "The uproar being at once converted to applause, he invited Chromatistes, the leader of the Sedition, into the center of the hall, to receive in the name of his followers the submission of the Hierarchy."
+  },
+  {
+   "id": "s10.022",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 6,
+   "pause": 2.0,
+   "text": "Then followed a speech, a masterpiece of rhetoric, which occupied nearly a day in the delivery, and to which no summary can do justice."
+  },
+  {
+   "id": "s10.023",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "With a grave appearance of impartiality he declared that as they were now finally committing themselves to Reform or Innovation, it was desirable that they should take one last view of the perimeter of the whole subject, its defects as well as its advantages."
+  },
+  {
+   "id": "s10.024a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "Gradually introducing the mention of the dangers to the Tradesmen, the Professional Classes and the Gentlemen,"
+  },
+  {
+   "id": "s10.024b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 0.45,
+   "text": "he silenced the rising murmurs of the Isosceles by reminding them that, in spite of all these defects, he was willing to accept the Bill if it was approved by the majority."
+  },
+  {
+   "id": "s10.025",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 7,
+   "pause": 1.2,
+   "text": "But it was manifest that all, except the Isosceles, were moved by his words and were either neutral or averse to the Bill."
+  },
+  {
+   "id": "s10.026",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Turning now to the Workmen he asserted that their interests must not be neglected, and that, if they intended to accept the Color Bill, they ought at least to do so with a full view of the consequences."
+  },
+  {
+   "id": "s10.027",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "Many of them, he said, were on the point of being admitted to the class of the Regular Triangles; others anticipated for their children a distinction they could not hope for themselves."
+  },
+  {
+   "id": "s10.028",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "That honorable ambition would now have to be sacrificed."
+  },
+  {
+   "id": "s10.029",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "With the universal adoption of Color, all distinctions would cease; Regularity would be confused with Irregularity; development would give place to retrogression; the Workman would in a few generations be degraded to the level of the Military, or even the Convict Class;"
+  },
+  {
+   "id": "s10.030a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 0.45,
+   "text": "political power would be in the hands of the greatest number, that is to say the Criminal Classes,"
+  },
+  {
+   "id": "s10.030b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 8,
+   "pause": 1.2,
+   "text": "who were already more numerous than the Workmen, and would soon out-number all the other Classes put together when the usual Compensative Laws of Nature were violated."
+  },
+  {
+   "id": "s10.031",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "A subdued murmur of assent ran through the ranks of the Artisans, and Chromatistes, in alarm, attempted to step forward and address them."
+  },
+  {
+   "id": "s10.032a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.15,
+   "text": "But he found himself encompassed with guards and forced to remain silent"
+  },
+  {
+   "id": "s10.032b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "while the Chief Circle in a few impassioned words made a final appeal to the Women, exclaiming that, if the Color Bill passed, no marriage would henceforth be safe, no woman’s honor secure;"
+  },
+  {
+   "id": "s10.033",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.45,
+   "text": "fraud, deception, hypocrisy would pervade every household; domestic bliss would share the fate of the Constitution and pass to speedy perdition."
+  },
+  {
+   "id": "s10.034a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 9,
+   "pause": 0.3,
+   "text": "Sooner than this, he cried"
+  },
+  {
+   "id": "s10.034b",
+   "speaker": "pantocyclus",
+   "kind": "line",
+   "para": 9,
+   "pause": 2.5,
+   "text": "“Come death.”"
+  },
+  {
+   "id": "s10.035",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "At these words, which were the preconcerted signal for action, the Isosceles Convicts fell on and transfixed the wretched Chromatistes;"
+  },
+  {
+   "id": "s10.036",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 0.45,
+   "text": "the Regular Classes opening their ranks, made way for a band of Women who, under direction of the Circles, moved, back foremost, invisibly and unerringly upon the unconscious Soldiers; the Artisans, imitating the example of their betters, also opened their ranks."
+  },
+  {
+   "id": "s10.037",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 10,
+   "pause": 1.2,
+   "text": "Meantime bands of Convicts occupied every entrance with an impenetrable phalanx."
+  },
+  {
+   "id": "s10.038",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "The battle, or rather carnage, was of short duration."
+  },
+  {
+   "id": "s10.039",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "Under the skillful generalship of the Circles almost every Woman’s charge was fatal, and very many extracted their sting uninjured, ready for a second slaughter."
+  },
+  {
+   "id": "s10.040",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "But no second blow was needed; the rabble of the Isosceles did the rest of the business for themselves."
+  },
+  {
+   "id": "s10.041a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.3,
+   "text": "Surprised, leader-less, attacked in front by invisible foes, and finding egress cut off by the Convicts behind them, they at once—after their manner—lost all presence of mind, and raised the cry of"
+  },
+  {
+   "id": "s10.041b",
+   "speaker": "crowd",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.6,
+   "text": "“treachery.”"
+  },
+  {
+   "id": "s10.042",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "This sealed their fate."
+  },
+  {
+   "id": "s10.043",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 0.45,
+   "text": "Every Isosceles now saw and felt a foe in every other."
+  },
+  {
+   "id": "s10.044",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 11,
+   "pause": 2.0,
+   "text": "In half an hour not one of that vast multitude was living; and the fragments of seven score thousand of the Criminal Class slain by one another’s angles attested the triumph of Order."
+  },
+  {
+   "id": "s10.045",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "The Circles delayed not to push their victory to the uttermost."
+  },
+  {
+   "id": "s10.046",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "The Working Men they spared but decimated."
+  },
+  {
+   "id": "s10.047",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "The Militia of the Equilaterals was at once called out; and every Triangle suspected of Irregularity on reasonable grounds, was destroyed by Court Martial, without the formality of exact measurement by the Social Board."
+  },
+  {
+   "id": "s10.048",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "The homes of the Military and Artisan classes were inspected in a course of visitations extending through upwards of a year;"
+  },
+  {
+   "id": "s10.049a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.15,
+   "text": "and during that period every town, village, and hamlet was systematically purged of that excess of the lower orders"
+  },
+  {
+   "id": "s10.049b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 0.45,
+   "text": "which had been brought about by the neglect to pay the Tribute of Criminals to the Schools and University, and by the violation of the other natural Laws of the Constitution of Flatland."
+  },
+  {
+   "id": "s10.050",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 12,
+   "pause": 1.2,
+   "text": "Thus the balance of classes was again restored."
+  },
+  {
+   "id": "s10.051",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "Needless to say that henceforth the use of Color was abolished, and its possession prohibited."
+  },
+  {
+   "id": "s10.052",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "Even the utterance of any word denoting Color, except by the Circles or by qualified scientific teachers, was punished by a severe penalty."
+  },
+  {
+   "id": "s10.053a",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "Only at our University in some of the very highest and most esoteric classes—which I myself have never been privileged to attend—"
+  },
+  {
+   "id": "s10.053b",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 0.45,
+   "text": "it is understood that the sparing use of Color is still sanctioned for the purpose of illustrating some of the deeper problems of mathematics."
+  },
+  {
+   "id": "s10.054",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 13,
+   "pause": 1.2,
+   "text": "But of this I can only speak from hearsay."
+  },
+  {
+   "id": "s10.055",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "Elsewhere in Flatland, Color is now non-existent."
+  },
+  {
+   "id": "s10.056",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "The art of making it is known to only one living person, the Chief Circle for the time being; and by him it is handed down on his death-bed to none but his Successor."
+  },
+  {
+   "id": "s10.057",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 0.45,
+   "text": "One manufactory alone produces it; and, lest the secret should be betrayed, the Workmen are annually consumed, and fresh ones introduced."
+  },
+  {
+   "id": "s10.058",
+   "speaker": "narrator",
+   "kind": "line",
+   "para": 14,
+   "pause": 3.0,
+   "text": "So great is the terror with which even now our Aristocracy looks back to the far-distant days of the agitation for the Universal Color Bill."
+  }
+ ]
+}

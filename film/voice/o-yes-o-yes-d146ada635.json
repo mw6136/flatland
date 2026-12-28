@@ -1,0 +1,39 @@
+{
+ "text": "\u201cO yes! O yes!\u201d",
+ "voice": "KokoroVoice(name='bm_lewis', speed=0.96, pitch=1.0, reverb=0.15, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "28b6b16bf131bd7d",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cO",
+   0.11233333333333333,
+   0.2623333333333333
+  ],
+  [
+   "yes!",
+   0.3373333333333333,
+   0.7623333333333333
+  ],
+  [
+   "O",
+   1.0973333333333333,
+   1.2473333333333332
+  ],
+  [
+   "yes!\u201d",
+   1.3223333333333334,
+   1.76
+  ]
+ ]
+}

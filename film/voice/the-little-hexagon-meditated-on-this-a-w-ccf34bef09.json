@@ -1,0 +1,84 @@
+{
+ "text": "The little Hexagon meditated on this a while and then said to me:",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "11f15ecd4ee796a5",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.144
+  ],
+  [
+   "little",
+   0.194,
+   0.444
+  ],
+  [
+   "Hexagon",
+   0.519,
+   1.269
+  ],
+  [
+   "meditated",
+   1.394,
+   2.044
+  ],
+  [
+   "on",
+   2.094,
+   2.219
+  ],
+  [
+   "this",
+   2.269,
+   2.419
+  ],
+  [
+   "a",
+   2.469,
+   2.519
+  ],
+  [
+   "while",
+   2.569,
+   3.269
+  ],
+  [
+   "and",
+   3.369,
+   3.469
+  ],
+  [
+   "then",
+   3.519,
+   3.719
+  ],
+  [
+   "said",
+   3.819,
+   4.044
+  ],
+  [
+   "to",
+   4.119,
+   4.194
+  ],
+  [
+   "me:",
+   4.244,
+   4.565333333333333
+  ]
+ ]
+}

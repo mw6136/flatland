@@ -1,0 +1,109 @@
+{
+ "text": "but not quite able to shake off the thoughts suggested by the prattle of my bright little Hexagon.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "869a82a9b9129a39",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "but",
+   0.044,
+   0.144
+  ],
+  [
+   "not",
+   0.194,
+   0.344
+  ],
+  [
+   "quite",
+   0.394,
+   0.594
+  ],
+  [
+   "able",
+   0.619,
+   0.794
+  ],
+  [
+   "to",
+   0.844,
+   0.919
+  ],
+  [
+   "shake",
+   1.019,
+   1.294
+  ],
+  [
+   "off",
+   1.319,
+   1.569
+  ],
+  [
+   "the",
+   1.619,
+   1.694
+  ],
+  [
+   "thoughts",
+   1.794,
+   2.319
+  ],
+  [
+   "suggested",
+   2.419,
+   3.119
+  ],
+  [
+   "by",
+   3.194,
+   3.319
+  ],
+  [
+   "the",
+   3.344,
+   3.419
+  ],
+  [
+   "prattle",
+   3.494,
+   4.244
+  ],
+  [
+   "of",
+   4.344,
+   4.444
+  ],
+  [
+   "my",
+   4.494,
+   4.644
+  ],
+  [
+   "bright",
+   4.719,
+   5.019
+  ],
+  [
+   "little",
+   5.069,
+   5.319
+  ],
+  [
+   "Hexagon.",
+   5.369,
+   6.1226666666666665
+  ]
+ ]
+}

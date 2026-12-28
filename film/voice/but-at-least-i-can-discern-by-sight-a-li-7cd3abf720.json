@@ -1,0 +1,109 @@
+{
+ "text": "But at least I can discern, by sight, a Line from a Point. And let me prove it.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "46ce382cad6410ce",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "at",
+   0.169,
+   0.219
+  ],
+  [
+   "least",
+   0.269,
+   0.544
+  ],
+  [
+   "I",
+   0.619,
+   0.719
+  ],
+  [
+   "can",
+   0.769,
+   0.894
+  ],
+  [
+   "discern,",
+   0.944,
+   1.544
+  ],
+  [
+   "by",
+   1.619,
+   1.819
+  ],
+  [
+   "sight,",
+   1.894,
+   2.369
+  ],
+  [
+   "a",
+   2.519,
+   2.569
+  ],
+  [
+   "Line",
+   2.644,
+   2.994
+  ],
+  [
+   "from",
+   3.044,
+   3.169
+  ],
+  [
+   "a",
+   3.194,
+   3.244
+  ],
+  [
+   "Point.",
+   3.319,
+   4.019
+  ],
+  [
+   "And",
+   4.144,
+   4.219
+  ],
+  [
+   "let",
+   4.269,
+   4.419
+  ],
+  [
+   "me",
+   4.444,
+   4.544
+  ],
+  [
+   "prove",
+   4.619,
+   4.894
+  ],
+  [
+   "it.",
+   4.944,
+   5.205333333333333
+  ]
+ ]
+}

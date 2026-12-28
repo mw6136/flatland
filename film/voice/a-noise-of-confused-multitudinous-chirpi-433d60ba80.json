@@ -1,0 +1,169 @@
+{
+ "text": "A noise of confused, multitudinous chirping or twittering issued from them at intervals as long as they were moving; but sometimes they ceased from motion, and then all was silence.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "ef32370c5df743dc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "A",
+   0.094,
+   0.144
+  ],
+  [
+   "noise",
+   0.219,
+   0.619
+  ],
+  [
+   "of",
+   0.669,
+   0.769
+  ],
+  [
+   "confused,",
+   0.819,
+   1.719
+  ],
+  [
+   "multitudinous",
+   1.869,
+   2.694
+  ],
+  [
+   "chirping",
+   2.769,
+   3.269
+  ],
+  [
+   "or",
+   3.344,
+   3.444
+  ],
+  [
+   "twittering",
+   3.519,
+   4.244
+  ],
+  [
+   "issued",
+   4.344,
+   4.694
+  ],
+  [
+   "from",
+   4.744,
+   4.894
+  ],
+  [
+   "them",
+   4.944,
+   5.144
+  ],
+  [
+   "at",
+   5.219,
+   5.319
+  ],
+  [
+   "intervals",
+   5.394,
+   6.169
+  ],
+  [
+   "as",
+   6.269,
+   6.369
+  ],
+  [
+   "long",
+   6.419,
+   6.594
+  ],
+  [
+   "as",
+   6.644,
+   6.744
+  ],
+  [
+   "they",
+   6.794,
+   6.944
+  ],
+  [
+   "were",
+   6.994,
+   7.069
+  ],
+  [
+   "moving;",
+   7.144,
+   7.994
+  ],
+  [
+   "but",
+   8.119,
+   8.219
+  ],
+  [
+   "sometimes",
+   8.269,
+   8.994
+  ],
+  [
+   "they",
+   9.069,
+   9.219
+  ],
+  [
+   "ceased",
+   9.294,
+   9.544
+  ],
+  [
+   "from",
+   9.594,
+   9.744
+  ],
+  [
+   "motion,",
+   9.794,
+   10.594
+  ],
+  [
+   "and",
+   10.719,
+   10.794
+  ],
+  [
+   "then",
+   10.819,
+   11.044
+  ],
+  [
+   "all",
+   11.144,
+   11.444
+  ],
+  [
+   "was",
+   11.494,
+   11.644
+  ],
+  [
+   "silence.",
+   11.744,
+   12.458666666666666
+  ]
+ ]
+}

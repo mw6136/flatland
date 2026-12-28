@@ -1,0 +1,54 @@
+{
+ "text": "Elsewhere in Flatland, Color is now non-existent.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d6d2bac7be2814d8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Elsewhere",
+   0.09033333333333333,
+   0.5653333333333334
+  ],
+  [
+   "in",
+   0.6153333333333333,
+   0.7153333333333334
+  ],
+  [
+   "Flatland,",
+   0.7903333333333333,
+   1.5653333333333332
+  ],
+  [
+   "Color",
+   1.7403333333333333,
+   2.1653333333333333
+  ],
+  [
+   "is",
+   2.2403333333333335,
+   2.340333333333333
+  ],
+  [
+   "now",
+   2.3903333333333334,
+   2.6153333333333335
+  ],
+  [
+   "non-existent.",
+   2.6903333333333332,
+   3.6693333333333333
+  ]
+ ]
+}

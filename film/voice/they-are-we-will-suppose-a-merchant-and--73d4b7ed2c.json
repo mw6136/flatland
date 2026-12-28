@@ -1,0 +1,149 @@
+{
+ "text": "They are, we will suppose, a Merchant and a Physician, or in other words, an Equilateral Triangle and a Pentagon: how am I to distinguish them?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "9ec6fbe4a0c47e20",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "They",
+   0.069,
+   0.219
+  ],
+  [
+   "are,",
+   0.319,
+   0.469
+  ],
+  [
+   "we",
+   0.544,
+   0.619
+  ],
+  [
+   "will",
+   0.669,
+   0.794
+  ],
+  [
+   "suppose,",
+   0.869,
+   1.619
+  ],
+  [
+   "a",
+   1.744,
+   1.794
+  ],
+  [
+   "Merchant",
+   1.869,
+   2.394
+  ],
+  [
+   "and",
+   2.444,
+   2.519
+  ],
+  [
+   "a",
+   2.544,
+   2.569
+  ],
+  [
+   "Physician,",
+   2.619,
+   3.419
+  ],
+  [
+   "or",
+   3.569,
+   3.719
+  ],
+  [
+   "in",
+   3.769,
+   3.844
+  ],
+  [
+   "other",
+   3.894,
+   4.094
+  ],
+  [
+   "words,",
+   4.144,
+   4.719
+  ],
+  [
+   "an",
+   4.844,
+   4.944
+  ],
+  [
+   "Equilateral",
+   5.019,
+   5.719
+  ],
+  [
+   "Triangle",
+   5.794,
+   6.469
+  ],
+  [
+   "and",
+   6.544,
+   6.619
+  ],
+  [
+   "a",
+   6.644,
+   6.669
+  ],
+  [
+   "Pentagon:",
+   6.744,
+   7.719
+  ],
+  [
+   "how",
+   7.869,
+   8.044
+  ],
+  [
+   "am",
+   8.119,
+   8.244
+  ],
+  [
+   "I",
+   8.319,
+   8.494
+  ],
+  [
+   "to",
+   8.544,
+   8.619
+  ],
+  [
+   "distinguish",
+   8.669,
+   9.319
+  ],
+  [
+   "them?",
+   9.369,
+   9.664
+  ]
+ ]
+}

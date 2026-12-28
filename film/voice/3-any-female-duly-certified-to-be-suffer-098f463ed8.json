@@ -1,0 +1,164 @@
+{
+ "text": "3. Any Female, duly certified to be suffering from St. Vitus\u2019s Dance, fits, chronic cold accompanied by violent sneezing, or any disease necessitating involuntary motions, shall be instantly destroyed.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "44e7d80a86a0e25e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "3.",
+   0.094,
+   0.369
+  ],
+  [
+   "Any",
+   0.859,
+   1.009
+  ],
+  [
+   "Female,",
+   1.084,
+   1.684
+  ],
+  [
+   "duly",
+   1.834,
+   2.134
+  ],
+  [
+   "certified",
+   2.209,
+   2.7840000000000003
+  ],
+  [
+   "to",
+   2.834,
+   2.859
+  ],
+  [
+   "be",
+   2.9090000000000003,
+   3.0340000000000003
+  ],
+  [
+   "suffering",
+   3.109,
+   3.484
+  ],
+  [
+   "from",
+   3.5340000000000003,
+   3.684
+  ],
+  [
+   "St.",
+   3.759,
+   3.959
+  ],
+  [
+   "Vitus\u2019s",
+   4.0089999999999995,
+   4.509
+  ],
+  [
+   "Dance,",
+   4.584,
+   5.284
+  ],
+  [
+   "fits,",
+   5.484,
+   6.109
+  ],
+  [
+   "chronic",
+   6.284,
+   6.609
+  ],
+  [
+   "cold",
+   6.684,
+   7.234
+  ],
+  [
+   "accompanied",
+   7.334,
+   7.909
+  ],
+  [
+   "by",
+   7.959,
+   8.109
+  ],
+  [
+   "violent",
+   8.184,
+   8.633999999999999
+  ],
+  [
+   "sneezing,",
+   8.709,
+   9.584
+  ],
+  [
+   "or",
+   9.709,
+   9.758999999999999
+  ],
+  [
+   "any",
+   9.908999999999999,
+   10.033999999999999
+  ],
+  [
+   "disease",
+   10.084,
+   10.533999999999999
+  ],
+  [
+   "necessitating",
+   10.584,
+   11.408999999999999
+  ],
+  [
+   "involuntary",
+   11.459,
+   12.059
+  ],
+  [
+   "motions,",
+   12.109,
+   13.008999999999999
+  ],
+  [
+   "shall",
+   13.133999999999999,
+   13.234
+  ],
+  [
+   "be",
+   13.283999999999999,
+   13.383999999999999
+  ],
+  [
+   "instantly",
+   13.584,
+   14.133999999999999
+  ],
+  [
+   "destroyed.",
+   14.209,
+   15.01
+  ]
+ ]
+}

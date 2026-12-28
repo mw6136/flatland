@@ -1,0 +1,49 @@
+{
+ "text": "A note: this is a test.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c6d5704d0aaadc51",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "A",
+   0.09033333333333333,
+   0.21533333333333332
+  ],
+  [
+   "note:",
+   0.21533333333333332,
+   0.6153333333333333
+  ],
+  [
+   "this",
+   0.7653333333333334,
+   1.0153333333333334
+  ],
+  [
+   "is",
+   1.0903333333333334,
+   1.2153333333333334
+  ],
+  [
+   "a",
+   1.2153333333333334,
+   1.4153333333333333
+  ],
+  [
+   "test.",
+   1.4153333333333333,
+   2.055333333333333
+  ]
+ ]
+}

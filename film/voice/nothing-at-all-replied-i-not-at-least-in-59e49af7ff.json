@@ -1,0 +1,99 @@
+{
+ "text": "\u201cNothing at all,\u201d replied I, \u201cnot at least in Geometry; for Geometry has only Two Dimensions.\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8e3cdd68999a57cc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cNothing",
+   0.094,
+   0.419
+  ],
+  [
+   "at",
+   0.469,
+   0.569
+  ],
+  [
+   "all,\u201d",
+   0.619,
+   1.119
+  ],
+  [
+   "replied",
+   1.269,
+   1.694
+  ],
+  [
+   "I,",
+   1.769,
+   2.294
+  ],
+  [
+   "\u201cnot",
+   2.469,
+   2.619
+  ],
+  [
+   "at",
+   2.644,
+   2.694
+  ],
+  [
+   "least",
+   2.744,
+   2.994
+  ],
+  [
+   "in",
+   3.044,
+   3.144
+  ],
+  [
+   "Geometry;",
+   3.194,
+   4.094
+  ],
+  [
+   "for",
+   4.219,
+   4.294
+  ],
+  [
+   "Geometry",
+   4.344,
+   4.969
+  ],
+  [
+   "has",
+   5.019,
+   5.169
+  ],
+  [
+   "only",
+   5.219,
+   5.519
+  ],
+  [
+   "Two",
+   5.619,
+   5.819
+  ],
+  [
+   "Dimensions.\u201d",
+   5.869,
+   6.848
+  ]
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "text": "It was commenced by the Stranger with some impatience at the lengthiness of my introductory process.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "171a7bb447e3e692",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "It",
+   0.069,
+   0.144
+  ],
+  [
+   "was",
+   0.169,
+   0.294
+  ],
+  [
+   "commenced",
+   0.344,
+   0.819
+  ],
+  [
+   "by",
+   0.869,
+   0.994
+  ],
+  [
+   "the",
+   1.019,
+   1.094
+  ],
+  [
+   "Stranger",
+   1.169,
+   2.069
+  ],
+  [
+   "with",
+   2.169,
+   2.319
+  ],
+  [
+   "some",
+   2.394,
+   2.594
+  ],
+  [
+   "impatience",
+   2.644,
+   3.694
+  ],
+  [
+   "at",
+   3.794,
+   3.869
+  ],
+  [
+   "the",
+   3.919,
+   3.994
+  ],
+  [
+   "lengthiness",
+   4.069,
+   4.994
+  ],
+  [
+   "of",
+   5.094,
+   5.194
+  ],
+  [
+   "my",
+   5.244,
+   5.469
+  ],
+  [
+   "introductory",
+   5.519,
+   6.219
+  ],
+  [
+   "process.",
+   6.269,
+   6.997333333333334
+  ]
+ ]
+}

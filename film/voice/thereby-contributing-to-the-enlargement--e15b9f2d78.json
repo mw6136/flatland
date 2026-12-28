@@ -1,0 +1,59 @@
+{
+ "text": "Thereby contributing To the Enlargement of THE IMAGINATION",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "381111ff6fe42868",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Thereby",
+   0.069,
+   0.6856666666666668
+  ],
+  [
+   "contributing",
+   0.6856666666666668,
+   1.4856666666666667
+  ],
+  [
+   "To",
+   1.4856666666666667,
+   1.582235294117647
+  ],
+  [
+   "the",
+   1.582235294117647,
+   1.8263529411764705
+  ],
+  [
+   "Enlargement",
+   1.8263529411764705,
+   2.802823529411765
+  ],
+  [
+   "of",
+   2.802823529411765,
+   2.920470588235294
+  ],
+  [
+   "THE",
+   2.920470588235294,
+   3.1306143790849674
+  ],
+  [
+   "IMAGINATION",
+   3.1306143790849674,
+   3.989333333333333
+  ]
+ ]
+}

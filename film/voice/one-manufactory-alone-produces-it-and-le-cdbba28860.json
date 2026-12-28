@@ -1,0 +1,124 @@
+{
+ "text": "One manufactory alone produces it; and, lest the secret should be betrayed, the Workmen are annually consumed, and fresh ones introduced.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "eee9a21e6dfb7d63",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "One",
+   0.094,
+   0.294
+  ],
+  [
+   "manufactory",
+   0.344,
+   1.144
+  ],
+  [
+   "alone",
+   1.219,
+   1.619
+  ],
+  [
+   "produces",
+   1.669,
+   2.219
+  ],
+  [
+   "it;",
+   2.294,
+   2.769
+  ],
+  [
+   "and,",
+   2.919,
+   3.019
+  ],
+  [
+   "lest",
+   3.094,
+   3.294
+  ],
+  [
+   "the",
+   3.344,
+   3.419
+  ],
+  [
+   "secret",
+   3.519,
+   3.894
+  ],
+  [
+   "should",
+   3.944,
+   4.044
+  ],
+  [
+   "be",
+   4.094,
+   4.194
+  ],
+  [
+   "betrayed,",
+   4.244,
+   5.119
+  ],
+  [
+   "the",
+   5.244,
+   5.319
+  ],
+  [
+   "Workmen",
+   5.369,
+   5.794
+  ],
+  [
+   "are",
+   5.844,
+   5.944
+  ],
+  [
+   "annually",
+   6.019,
+   6.369
+  ],
+  [
+   "consumed,",
+   6.419,
+   7.369
+  ],
+  [
+   "and",
+   7.494,
+   7.569
+  ],
+  [
+   "fresh",
+   7.669,
+   7.969
+  ],
+  [
+   "ones",
+   8.019,
+   8.319
+  ],
+  [
+   "introduced.",
+   8.394,
+   9.258666666666667
+  ]
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "text": "Only at our University in some of the very highest and most esoteric classes\u2014which I myself have never been privileged to attend\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "7ce5356c6512509b",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Only",
+   0.069,
+   0.444
+  ],
+  [
+   "at",
+   0.519,
+   0.594
+  ],
+  [
+   "our",
+   0.619,
+   0.719
+  ],
+  [
+   "University",
+   0.769,
+   1.844
+  ],
+  [
+   "in",
+   1.944,
+   2.044
+  ],
+  [
+   "some",
+   2.119,
+   2.269
+  ],
+  [
+   "of",
+   2.294,
+   2.444
+  ],
+  [
+   "the",
+   2.519,
+   2.794
+  ],
+  [
+   "very",
+   2.869,
+   3.619
+  ],
+  [
+   "highest",
+   3.719,
+   3.794
+  ],
+  [
+   "and",
+   3.844,
+   4.119
+  ],
+  [
+   "most",
+   4.194,
+   4.844
+  ],
+  [
+   "esoteric",
+   4.919,
+   5.869
+  ],
+  [
+   "classes\u2014which",
+   5.994,
+   6.144
+  ],
+  [
+   "I",
+   6.194,
+   6.294
+  ],
+  [
+   "myself",
+   6.344,
+   7.144
+  ],
+  [
+   "have",
+   7.219,
+   7.369
+  ],
+  [
+   "never",
+   7.419,
+   7.644
+  ],
+  [
+   "been",
+   7.694,
+   7.869
+  ],
+  [
+   "privileged",
+   7.944,
+   8.519
+  ],
+  [
+   "to",
+   8.569,
+   8.669
+  ],
+  [
+   "attend\u2014",
+   8.719,
+   9.322666666666667
+  ]
+ ]
+}

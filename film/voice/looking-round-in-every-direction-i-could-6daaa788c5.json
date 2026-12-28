@@ -1,0 +1,149 @@
+{
+ "text": "Looking round in every direction I could see nothing; yet still I felt a Presence, and shivered as the cold whisper came again. I started up.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "bffc2760e83c9c40",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Looking",
+   0.094,
+   0.369
+  ],
+  [
+   "round",
+   0.419,
+   0.719
+  ],
+  [
+   "in",
+   0.769,
+   0.869
+  ],
+  [
+   "every",
+   0.944,
+   1.194
+  ],
+  [
+   "direction",
+   1.244,
+   1.844
+  ],
+  [
+   "I",
+   1.919,
+   2.019
+  ],
+  [
+   "could",
+   2.069,
+   2.219
+  ],
+  [
+   "see",
+   2.294,
+   2.469
+  ],
+  [
+   "nothing;",
+   2.519,
+   3.144
+  ],
+  [
+   "yet",
+   3.269,
+   3.444
+  ],
+  [
+   "still",
+   3.519,
+   3.869
+  ],
+  [
+   "I",
+   3.944,
+   4.044
+  ],
+  [
+   "felt",
+   4.119,
+   4.319
+  ],
+  [
+   "a",
+   4.344,
+   4.369
+  ],
+  [
+   "Presence,",
+   4.419,
+   5.144
+  ],
+  [
+   "and",
+   5.269,
+   5.394
+  ],
+  [
+   "shivered",
+   5.519,
+   6.094
+  ],
+  [
+   "as",
+   6.194,
+   6.294
+  ],
+  [
+   "the",
+   6.344,
+   6.419
+  ],
+  [
+   "cold",
+   6.494,
+   6.819
+  ],
+  [
+   "whisper",
+   6.869,
+   7.219
+  ],
+  [
+   "came",
+   7.269,
+   7.494
+  ],
+  [
+   "again.",
+   7.544,
+   8.344
+  ],
+  [
+   "I",
+   8.519,
+   8.619
+  ],
+  [
+   "started",
+   8.694,
+   9.144
+  ],
+  [
+   "up.",
+   9.194,
+   9.557333333333334
+  ]
+ ]
+}

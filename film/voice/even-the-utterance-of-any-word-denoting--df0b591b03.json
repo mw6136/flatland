@@ -1,0 +1,134 @@
+{
+ "text": "Even the utterance of any word denoting Color, except by the Circles or by qualified scientific teachers, was punished by a severe penalty.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "f34c230df3e6e058",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Even",
+   0.069,
+   0.319
+  ],
+  [
+   "the",
+   0.344,
+   0.469
+  ],
+  [
+   "utterance",
+   0.544,
+   0.969
+  ],
+  [
+   "of",
+   1.019,
+   1.119
+  ],
+  [
+   "any",
+   1.194,
+   1.444
+  ],
+  [
+   "word",
+   1.519,
+   1.819
+  ],
+  [
+   "denoting",
+   1.869,
+   2.394
+  ],
+  [
+   "Color,",
+   2.469,
+   3.069
+  ],
+  [
+   "except",
+   3.244,
+   3.594
+  ],
+  [
+   "by",
+   3.644,
+   3.769
+  ],
+  [
+   "the",
+   3.819,
+   3.894
+  ],
+  [
+   "Circles",
+   3.969,
+   4.769
+  ],
+  [
+   "or",
+   4.869,
+   4.944
+  ],
+  [
+   "by",
+   4.994,
+   5.169
+  ],
+  [
+   "qualified",
+   5.244,
+   5.844
+  ],
+  [
+   "scientific",
+   5.894,
+   6.494
+  ],
+  [
+   "teachers,",
+   6.569,
+   7.469
+  ],
+  [
+   "was",
+   7.594,
+   7.744
+  ],
+  [
+   "punished",
+   7.819,
+   8.469
+  ],
+  [
+   "by",
+   8.569,
+   8.719
+  ],
+  [
+   "a",
+   8.769,
+   8.819
+  ],
+  [
+   "severe",
+   8.894,
+   9.294
+  ],
+  [
+   "penalty.",
+   9.369,
+   10.048
+  ]
+ ]
+}

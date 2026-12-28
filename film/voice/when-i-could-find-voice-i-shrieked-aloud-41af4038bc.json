@@ -1,0 +1,109 @@
+{
+ "text": "When I could find voice, I shrieked aloud in agony, \u201cEither this is madness or it is Hell.\u201d",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "000a03c6e73531e5",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "When",
+   0.044,
+   0.144
+  ],
+  [
+   "I",
+   0.194,
+   0.244
+  ],
+  [
+   "could",
+   0.294,
+   0.444
+  ],
+  [
+   "find",
+   0.494,
+   0.769
+  ],
+  [
+   "voice,",
+   0.844,
+   1.419
+  ],
+  [
+   "I",
+   1.544,
+   1.644
+  ],
+  [
+   "shrieked",
+   1.744,
+   2.019
+  ],
+  [
+   "aloud",
+   2.069,
+   2.519
+  ],
+  [
+   "in",
+   2.569,
+   2.669
+  ],
+  [
+   "agony,",
+   2.744,
+   3.444
+  ],
+  [
+   "\u201cEither",
+   3.644,
+   3.894
+  ],
+  [
+   "this",
+   3.944,
+   4.094
+  ],
+  [
+   "is",
+   4.144,
+   4.244
+  ],
+  [
+   "madness",
+   4.319,
+   4.919
+  ],
+  [
+   "or",
+   5.019,
+   5.169
+  ],
+  [
+   "it",
+   5.219,
+   5.294
+  ],
+  [
+   "is",
+   5.344,
+   5.469
+  ],
+  [
+   "Hell.\u201d",
+   5.519,
+   5.973333333333334
+  ]
+ ]
+}

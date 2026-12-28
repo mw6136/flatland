@@ -1,0 +1,159 @@
+{
+ "text": "But on a sign from the presiding Circle,\u2014who showed not the slightest alarm or surprise\u2014six Isosceles of a low type from six different quarters rushed upon the Sphere.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "dea152292ffb97b4",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "on",
+   0.194,
+   0.244
+  ],
+  [
+   "a",
+   0.244,
+   0.419
+  ],
+  [
+   "sign",
+   0.419,
+   0.769
+  ],
+  [
+   "from",
+   0.819,
+   0.969
+  ],
+  [
+   "the",
+   0.969,
+   1.019
+  ],
+  [
+   "presiding",
+   1.069,
+   1.594
+  ],
+  [
+   "Circle,\u2014who",
+   1.669,
+   2.619
+  ],
+  [
+   "showed",
+   2.719,
+   2.969
+  ],
+  [
+   "not",
+   3.019,
+   3.169
+  ],
+  [
+   "the",
+   3.219,
+   3.294
+  ],
+  [
+   "slightest",
+   3.394,
+   3.894
+  ],
+  [
+   "alarm",
+   3.944,
+   4.444
+  ],
+  [
+   "or",
+   4.519,
+   4.569
+  ],
+  [
+   "surprise\u2014six",
+   4.669,
+   6.219
+  ],
+  [
+   "Isosceles",
+   6.319,
+   7.144
+  ],
+  [
+   "of",
+   7.269,
+   7.319
+  ],
+  [
+   "a",
+   7.319,
+   7.419
+  ],
+  [
+   "low",
+   7.419,
+   7.669
+  ],
+  [
+   "type",
+   7.744,
+   8.294
+  ],
+  [
+   "from",
+   8.369,
+   8.519
+  ],
+  [
+   "six",
+   8.619,
+   8.869
+  ],
+  [
+   "different",
+   8.919,
+   9.194
+  ],
+  [
+   "quarters",
+   9.244,
+   9.969
+  ],
+  [
+   "rushed",
+   10.094,
+   10.419
+  ],
+  [
+   "upon",
+   10.469,
+   10.694
+  ],
+  [
+   "the",
+   10.719,
+   10.794
+  ],
+  [
+   "Sphere.",
+   10.869,
+   11.392
+  ]
+ ]
+}

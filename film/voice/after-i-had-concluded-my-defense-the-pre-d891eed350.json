@@ -1,0 +1,154 @@
+{
+ "text": "After I had concluded my defense, the President, perhaps perceiving that some of the junior Circles had been moved by my evident earnestness, asked me two questions:\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4038cd915c6cb584",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "After",
+   0.144,
+   0.344
+  ],
+  [
+   "I",
+   0.469,
+   0.544
+  ],
+  [
+   "had",
+   0.594,
+   0.719
+  ],
+  [
+   "concluded",
+   0.769,
+   1.344
+  ],
+  [
+   "my",
+   1.394,
+   1.569
+  ],
+  [
+   "defense,",
+   1.619,
+   2.469
+  ],
+  [
+   "the",
+   2.594,
+   2.669
+  ],
+  [
+   "President,",
+   2.744,
+   3.569
+  ],
+  [
+   "perhaps",
+   3.694,
+   4.069
+  ],
+  [
+   "perceiving",
+   4.119,
+   4.719
+  ],
+  [
+   "that",
+   4.769,
+   4.919
+  ],
+  [
+   "some",
+   4.994,
+   5.194
+  ],
+  [
+   "of",
+   5.219,
+   5.319
+  ],
+  [
+   "the",
+   5.319,
+   5.394
+  ],
+  [
+   "junior",
+   5.469,
+   5.819
+  ],
+  [
+   "Circles",
+   5.894,
+   6.669
+  ],
+  [
+   "had",
+   6.744,
+   6.919
+  ],
+  [
+   "been",
+   6.919,
+   7.069
+  ],
+  [
+   "moved",
+   7.144,
+   7.594
+  ],
+  [
+   "by",
+   7.644,
+   7.769
+  ],
+  [
+   "my",
+   7.819,
+   7.969
+  ],
+  [
+   "evident",
+   8.094,
+   8.469
+  ],
+  [
+   "earnestness,",
+   8.594,
+   9.544
+  ],
+  [
+   "asked",
+   9.794,
+   9.994
+  ],
+  [
+   "me",
+   10.019,
+   10.094
+  ],
+  [
+   "two",
+   10.244,
+   10.369
+  ],
+  [
+   "questions:\u2014",
+   10.469,
+   11.221333333333334
+  ]
+ ]
+}

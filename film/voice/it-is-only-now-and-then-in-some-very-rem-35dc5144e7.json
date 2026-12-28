@@ -1,0 +1,134 @@
+{
+ "text": "It is only now and then in some very remote and backward agricultural district that an antiquarian may still discover a square house.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "d0e7bc6ef501406c",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "It",
+   0.069,
+   0.144
+  ],
+  [
+   "is",
+   0.194,
+   0.294
+  ],
+  [
+   "only",
+   0.394,
+   0.669
+  ],
+  [
+   "now",
+   0.744,
+   1.094
+  ],
+  [
+   "and",
+   1.169,
+   1.269
+  ],
+  [
+   "then",
+   1.319,
+   1.794
+  ],
+  [
+   "in",
+   1.894,
+   1.994
+  ],
+  [
+   "some",
+   2.044,
+   2.244
+  ],
+  [
+   "very",
+   2.319,
+   2.594
+  ],
+  [
+   "remote",
+   2.644,
+   3.369
+  ],
+  [
+   "and",
+   3.469,
+   3.569
+  ],
+  [
+   "backward",
+   3.644,
+   4.094
+  ],
+  [
+   "agricultural",
+   4.219,
+   4.869
+  ],
+  [
+   "district",
+   4.919,
+   5.844
+  ],
+  [
+   "that",
+   5.944,
+   6.044
+  ],
+  [
+   "an",
+   6.094,
+   6.119
+  ],
+  [
+   "antiquarian",
+   6.219,
+   7.219
+  ],
+  [
+   "may",
+   7.319,
+   7.469
+  ],
+  [
+   "still",
+   7.544,
+   7.844
+  ],
+  [
+   "discover",
+   7.894,
+   8.394
+  ],
+  [
+   "a",
+   8.394,
+   8.744
+  ],
+  [
+   "square",
+   8.744,
+   9.094
+  ],
+  [
+   "house.",
+   9.144,
+   9.706666666666667
+  ]
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "text": "But among the lower classes the art of Sight Recognition is regarded as an unattainable luxury.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "24e34e11ae981864",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "But",
+   0.044,
+   0.144
+  ],
+  [
+   "among",
+   0.169,
+   0.394
+  ],
+  [
+   "the",
+   0.444,
+   0.519
+  ],
+  [
+   "lower",
+   0.594,
+   0.869
+  ],
+  [
+   "classes",
+   0.919,
+   1.694
+  ],
+  [
+   "the",
+   1.769,
+   1.869
+  ],
+  [
+   "art",
+   1.944,
+   2.144
+  ],
+  [
+   "of",
+   2.169,
+   2.244
+  ],
+  [
+   "Sight",
+   2.319,
+   2.569
+  ],
+  [
+   "Recognition",
+   2.619,
+   3.619
+  ],
+  [
+   "is",
+   3.719,
+   3.819
+  ],
+  [
+   "regarded",
+   3.869,
+   4.694
+  ],
+  [
+   "as",
+   4.794,
+   4.894
+  ],
+  [
+   "an",
+   4.944,
+   5.044
+  ],
+  [
+   "unattainable",
+   5.144,
+   5.894
+  ],
+  [
+   "luxury.",
+   5.944,
+   6.570666666666667
+  ]
+ ]
+}

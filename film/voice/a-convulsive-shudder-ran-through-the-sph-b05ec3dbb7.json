@@ -1,0 +1,54 @@
+{
+ "text": "A convulsive shudder ran through the Sphere.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "8cac7fc10c298f38",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "A",
+   0.09033333333333333,
+   0.14033333333333334
+  ],
+  [
+   "convulsive",
+   0.19033333333333333,
+   0.8903333333333333
+  ],
+  [
+   "shudder",
+   1.0153333333333334,
+   1.5903333333333334
+  ],
+  [
+   "ran",
+   1.7153333333333334,
+   1.9653333333333334
+  ],
+  [
+   "through",
+   2.0403333333333333,
+   2.215333333333333
+  ],
+  [
+   "the",
+   2.2653333333333334,
+   2.340333333333333
+  ],
+  [
+   "Sphere.",
+   2.4153333333333333,
+   2.986666666666667
+  ]
+ ]
+}

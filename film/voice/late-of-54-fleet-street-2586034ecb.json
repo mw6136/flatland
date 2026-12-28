@@ -1,0 +1,44 @@
+{
+ "text": "(Late of 54 FLEET STREET)",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "69beeb22ed4272cc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "(Late",
+   0.11533333333333333,
+   0.6034912280701754
+  ],
+  [
+   "of",
+   0.6034912280701754,
+   0.8303333333333334
+  ],
+  [
+   "54",
+   0.8303333333333334,
+   1.0503333333333333
+  ],
+  [
+   "FLEET",
+   1.0503333333333333,
+   1.694280701754386
+  ],
+  [
+   "STREET)",
+   1.694280701754386,
+   2.3253333333333335
+  ]
+ ]
+}

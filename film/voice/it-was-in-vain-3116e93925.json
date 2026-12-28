@@ -1,0 +1,39 @@
+{
+ "text": "It was in vain.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "4f149023676907a8",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "It",
+   0.11166666666666666,
+   0.23666666666666666
+  ],
+  [
+   "was",
+   0.2866666666666667,
+   0.46166666666666667
+  ],
+  [
+   "in",
+   0.5366666666666666,
+   0.7116666666666667
+  ],
+  [
+   "vain.",
+   0.7866666666666666,
+   1.4506666666666668
+  ]
+ ]
+}

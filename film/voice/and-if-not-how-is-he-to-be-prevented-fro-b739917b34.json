@@ -1,0 +1,109 @@
+{
+ "text": "And if not, how is he to be prevented from carrying desolation into the ranks of his comrades?",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "b8be729e6e669d3d",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "And",
+   0.069,
+   0.21300000000000002
+  ],
+  [
+   "if",
+   0.21300000000000002,
+   0.354
+  ],
+  [
+   "not,",
+   0.354,
+   0.9273333333333336
+  ],
+  [
+   "how",
+   0.9273333333333336,
+   1.186
+  ],
+  [
+   "is",
+   1.186,
+   1.293
+  ],
+  [
+   "he",
+   1.293,
+   1.4065
+  ],
+  [
+   "to",
+   1.4065,
+   1.5265
+  ],
+  [
+   "be",
+   1.5265,
+   1.6465
+  ],
+  [
+   "prevented",
+   1.6465,
+   2.263111111111111
+  ],
+  [
+   "from",
+   2.263111111111111,
+   2.497
+  ],
+  [
+   "carrying",
+   2.497,
+   3.065
+  ],
+  [
+   "desolation",
+   3.065,
+   4.169
+  ],
+  [
+   "into",
+   4.169,
+   4.409
+  ],
+  [
+   "the",
+   4.409,
+   4.6266
+  ],
+  [
+   "ranks",
+   4.6266,
+   4.9885
+  ],
+  [
+   "of",
+   4.9885,
+   5.073333333333333
+  ],
+  [
+   "his",
+   5.073333333333333,
+   5.27488
+  ],
+  [
+   "comrades?",
+   5.27488,
+   6.016
+  ]
+ ]
+}

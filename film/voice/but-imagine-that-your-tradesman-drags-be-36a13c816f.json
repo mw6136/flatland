@@ -1,0 +1,124 @@
+{
+ "text": "but imagine that your Tradesman drags behind his regular and respectable vertex, a parallelogram of twelve or thirteen inches in diagonal:\u2014",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "5c69af4749151a03",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "but",
+   0.044,
+   0.144
+  ],
+  [
+   "imagine",
+   0.194,
+   0.944
+  ],
+  [
+   "that",
+   1.019,
+   1.119
+  ],
+  [
+   "your",
+   1.169,
+   1.269
+  ],
+  [
+   "Tradesman",
+   1.394,
+   1.994
+  ],
+  [
+   "drags",
+   2.094,
+   2.569
+  ],
+  [
+   "behind",
+   2.619,
+   3.019
+  ],
+  [
+   "his",
+   3.044,
+   3.169
+  ],
+  [
+   "regular",
+   3.244,
+   3.869
+  ],
+  [
+   "and",
+   3.969,
+   4.044
+  ],
+  [
+   "respectable",
+   4.094,
+   4.769
+  ],
+  [
+   "vertex,",
+   4.819,
+   5.819
+  ],
+  [
+   "a",
+   5.819,
+   6.094
+  ],
+  [
+   "parallelogram",
+   6.094,
+   7.094
+  ],
+  [
+   "of",
+   7.194,
+   7.294
+  ],
+  [
+   "twelve",
+   7.369,
+   7.869
+  ],
+  [
+   "or",
+   7.944,
+   7.994
+  ],
+  [
+   "thirteen",
+   8.144,
+   8.569
+  ],
+  [
+   "inches",
+   8.644,
+   9.344
+  ],
+  [
+   "in",
+   9.444,
+   9.544
+  ],
+  [
+   "diagonal:\u2014",
+   9.594,
+   10.325333333333333
+  ]
+ ]
+}

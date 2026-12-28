@@ -1,0 +1,114 @@
+{
+ "text": "As long as any part of me remained in his dominion and in his view, the King kept exclaiming,",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "edc6cccff3b1c936",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "As",
+   0.094,
+   0.219
+  ],
+  [
+   "long",
+   0.269,
+   0.494
+  ],
+  [
+   "as",
+   0.544,
+   0.644
+  ],
+  [
+   "any",
+   0.694,
+   0.844
+  ],
+  [
+   "part",
+   0.919,
+   1.169
+  ],
+  [
+   "of",
+   1.194,
+   1.244
+  ],
+  [
+   "me",
+   1.294,
+   1.494
+  ],
+  [
+   "remained",
+   1.569,
+   2.044
+  ],
+  [
+   "in",
+   2.119,
+   2.194
+  ],
+  [
+   "his",
+   2.244,
+   2.394
+  ],
+  [
+   "dominion",
+   2.444,
+   3.244
+  ],
+  [
+   "and",
+   3.369,
+   3.519
+  ],
+  [
+   "in",
+   3.594,
+   3.694
+  ],
+  [
+   "his",
+   3.744,
+   3.944
+  ],
+  [
+   "view,",
+   4.019,
+   4.619
+  ],
+  [
+   "the",
+   4.744,
+   4.819
+  ],
+  [
+   "King",
+   4.894,
+   5.219
+  ],
+  [
+   "kept",
+   5.294,
+   5.544
+  ],
+  [
+   "exclaiming,",
+   5.619,
+   6.4
+  ]
+ ]
+}

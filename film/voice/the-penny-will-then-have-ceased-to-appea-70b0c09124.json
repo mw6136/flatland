@@ -1,0 +1,139 @@
+{
+ "text": "the penny will then have ceased to appear oval at all, and will have become, so far as you can see, a straight line.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "5732f9a80fc0914e",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "the",
+   0.069,
+   0.144
+  ],
+  [
+   "penny",
+   0.219,
+   0.544
+  ],
+  [
+   "will",
+   0.594,
+   0.669
+  ],
+  [
+   "then",
+   0.719,
+   0.869
+  ],
+  [
+   "have",
+   0.919,
+   1.044
+  ],
+  [
+   "ceased",
+   1.119,
+   1.369
+  ],
+  [
+   "to",
+   1.419,
+   1.519
+  ],
+  [
+   "appear",
+   1.569,
+   1.944
+  ],
+  [
+   "oval",
+   2.019,
+   2.344
+  ],
+  [
+   "at",
+   2.394,
+   2.469
+  ],
+  [
+   "all,",
+   2.519,
+   3.119
+  ],
+  [
+   "and",
+   3.244,
+   3.319
+  ],
+  [
+   "will",
+   3.369,
+   3.469
+  ],
+  [
+   "have",
+   3.494,
+   3.619
+  ],
+  [
+   "become,",
+   3.669,
+   4.344
+  ],
+  [
+   "so",
+   4.519,
+   4.719
+  ],
+  [
+   "far",
+   4.794,
+   5.044
+  ],
+  [
+   "as",
+   5.094,
+   5.169
+  ],
+  [
+   "you",
+   5.219,
+   5.294
+  ],
+  [
+   "can",
+   5.344,
+   5.519
+  ],
+  [
+   "see,",
+   5.619,
+   6.069
+  ],
+  [
+   "a",
+   6.244,
+   6.294
+  ],
+  [
+   "straight",
+   6.369,
+   6.719
+  ],
+  [
+   "line.",
+   6.769,
+   7.296
+  ]
+ ]
+}

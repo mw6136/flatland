@@ -1,0 +1,119 @@
+{
+ "text": "Hearing these words the King advanced towards me with a menacing cry as if to pierce me through the diagonal;",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "62917be46b7a18c7",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "Hearing",
+   0.069,
+   0.469
+  ],
+  [
+   "these",
+   0.519,
+   0.769
+  ],
+  [
+   "words",
+   0.844,
+   1.494
+  ],
+  [
+   "the",
+   1.569,
+   1.644
+  ],
+  [
+   "King",
+   1.719,
+   2.019
+  ],
+  [
+   "advanced",
+   2.094,
+   2.544
+  ],
+  [
+   "towards",
+   2.594,
+   3.019
+  ],
+  [
+   "me",
+   3.069,
+   3.444
+  ],
+  [
+   "with",
+   3.519,
+   3.619
+  ],
+  [
+   "a",
+   3.644,
+   3.694
+  ],
+  [
+   "menacing",
+   3.769,
+   4.269
+  ],
+  [
+   "cry",
+   4.344,
+   5.144
+  ],
+  [
+   "as",
+   5.244,
+   5.344
+  ],
+  [
+   "if",
+   5.394,
+   5.494
+  ],
+  [
+   "to",
+   5.544,
+   5.619
+  ],
+  [
+   "pierce",
+   5.694,
+   6.044
+  ],
+  [
+   "me",
+   6.094,
+   6.294
+  ],
+  [
+   "through",
+   6.394,
+   6.594
+  ],
+  [
+   "the",
+   6.644,
+   6.719
+  ],
+  [
+   "diagonal;",
+   6.769,
+   7.552
+  ]
+ ]
+}

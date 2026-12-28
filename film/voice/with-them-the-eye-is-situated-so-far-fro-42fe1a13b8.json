@@ -1,0 +1,154 @@
+{
+ "text": "With them, the eye is situated so far from their vertex that they can scarcely take cognizance of what goes on at that extremity of their frame.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "e0ad697c56d04f89",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "With",
+   0.069,
+   0.219
+  ],
+  [
+   "them,",
+   0.269,
+   0.619
+  ],
+  [
+   "the",
+   0.719,
+   0.819
+  ],
+  [
+   "eye",
+   0.894,
+   1.169
+  ],
+  [
+   "is",
+   1.219,
+   1.319
+  ],
+  [
+   "situated",
+   1.394,
+   1.944
+  ],
+  [
+   "so",
+   2.044,
+   2.294
+  ],
+  [
+   "far",
+   2.394,
+   2.694
+  ],
+  [
+   "from",
+   2.744,
+   2.869
+  ],
+  [
+   "their",
+   2.919,
+   3.069
+  ],
+  [
+   "vertex",
+   3.144,
+   4.119
+  ],
+  [
+   "that",
+   4.219,
+   4.319
+  ],
+  [
+   "they",
+   4.369,
+   4.519
+  ],
+  [
+   "can",
+   4.569,
+   4.719
+  ],
+  [
+   "scarcely",
+   4.819,
+   5.344
+  ],
+  [
+   "take",
+   5.394,
+   5.644
+  ],
+  [
+   "cognizance",
+   5.719,
+   6.694
+  ],
+  [
+   "of",
+   6.794,
+   6.894
+  ],
+  [
+   "what",
+   6.944,
+   7.069
+  ],
+  [
+   "goes",
+   7.119,
+   7.369
+  ],
+  [
+   "on",
+   7.419,
+   7.894
+  ],
+  [
+   "at",
+   7.994,
+   8.044
+  ],
+  [
+   "that",
+   8.094,
+   8.244
+  ],
+  [
+   "extremity",
+   8.294,
+   8.944
+  ],
+  [
+   "of",
+   8.994,
+   9.069
+  ],
+  [
+   "their",
+   9.119,
+   9.269
+  ],
+  [
+   "frame.",
+   9.369,
+   9.856
+  ]
+ ]
+}

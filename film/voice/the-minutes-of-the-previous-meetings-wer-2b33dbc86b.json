@@ -1,0 +1,174 @@
+{
+ "text": "The minutes of the previous meetings were now read by one whom I at once recognized as my brother, a perfectly Symmetrical Square, and the Chief Clerk of the High Council.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "db63453e072e66ca",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "The",
+   0.069,
+   0.119
+  ],
+  [
+   "minutes",
+   0.169,
+   0.494
+  ],
+  [
+   "of",
+   0.519,
+   0.619
+  ],
+  [
+   "the",
+   0.619,
+   0.694
+  ],
+  [
+   "previous",
+   0.769,
+   1.219
+  ],
+  [
+   "meetings",
+   1.269,
+   2.044
+  ],
+  [
+   "were",
+   2.119,
+   2.169
+  ],
+  [
+   "now",
+   2.244,
+   2.494
+  ],
+  [
+   "read",
+   2.569,
+   2.794
+  ],
+  [
+   "by",
+   2.844,
+   2.994
+  ],
+  [
+   "one",
+   3.069,
+   3.419
+  ],
+  [
+   "whom",
+   3.494,
+   3.694
+  ],
+  [
+   "I",
+   3.744,
+   3.844
+  ],
+  [
+   "at",
+   3.944,
+   4.019
+  ],
+  [
+   "once",
+   4.019,
+   4.319
+  ],
+  [
+   "recognized",
+   4.369,
+   5.069
+  ],
+  [
+   "as",
+   5.144,
+   5.244
+  ],
+  [
+   "my",
+   5.294,
+   5.469
+  ],
+  [
+   "brother,",
+   5.544,
+   6.244
+  ],
+  [
+   "a",
+   6.244,
+   6.544
+  ],
+  [
+   "perfectly",
+   6.544,
+   7.119
+  ],
+  [
+   "Symmetrical",
+   7.194,
+   7.769
+  ],
+  [
+   "Square,",
+   7.844,
+   8.619
+  ],
+  [
+   "and",
+   8.744,
+   8.819
+  ],
+  [
+   "the",
+   8.844,
+   8.894
+  ],
+  [
+   "Chief",
+   8.969,
+   9.244
+  ],
+  [
+   "Clerk",
+   9.319,
+   9.969
+  ],
+  [
+   "of",
+   10.069,
+   10.169
+  ],
+  [
+   "the",
+   10.169,
+   10.244
+  ],
+  [
+   "High",
+   10.294,
+   10.544
+  ],
+  [
+   "Council.",
+   10.619,
+   11.264
+  ]
+ ]
+}

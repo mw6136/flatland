@@ -1,0 +1,49 @@
+{
+ "text": "\u201cHa! Is it come to this?\u201d",
+ "voice": "KokoroVoice(name='bm_fable', speed=0.9, pitch=0.94, reverb=0.22, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c092a1311036b6b1",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "\u201cHa!",
+   0.22127659574468087,
+   0.5936170212765959
+  ],
+  [
+   "Is",
+   1.0617021276595746,
+   1.1414893617021278
+  ],
+  [
+   "it",
+   1.1946808510638298,
+   1.274468085106383
+  ],
+  [
+   "come",
+   1.3276595744680852,
+   1.5404255319148936
+  ],
+  [
+   "to",
+   1.5936170212765957,
+   1.673404255319149
+  ],
+  [
+   "this?\u201d",
+   1.7265957446808509,
+   2.5510638297872337
+  ]
+ ]
+}

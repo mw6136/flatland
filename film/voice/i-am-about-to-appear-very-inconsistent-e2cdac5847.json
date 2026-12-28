@@ -1,0 +1,54 @@
+{
+ "text": "I am about to appear very inconsistent.",
+ "voice": "KokoroVoice(name='bm_george', speed=0.95, pitch=1.0, reverb=0.0, reverb_seconds=1.6, level=-20.0, lang='en-gb', sentence_pause=0.35, clause_pause=0.12, tail=0.0, version=1)",
+ "suffix": ".flac",
+ "audio": "c5b6519594824ddc",
+ "edit": {
+  "start": 0.0,
+  "end": null,
+  "speed": 1.0,
+  "loop": null,
+  "gain": 0.0,
+  "fade_in": 0.0,
+  "fade_out": 0.0,
+  "pan": 0.0,
+  "duck": 0.0
+ },
+ "words": [
+  [
+   "I",
+   0.094,
+   0.16060156250000002
+  ],
+  [
+   "am",
+   0.16060156250000002,
+   0.2938046875
+  ],
+  [
+   "about",
+   0.2938046875,
+   0.594
+  ],
+  [
+   "to",
+   0.594,
+   0.7205625
+  ],
+  [
+   "appear",
+   0.7205625,
+   1.4846249999999999
+  ],
+  [
+   "very",
+   1.4846249999999999,
+   1.9765833333333334
+  ],
+  [
+   "inconsistent.",
+   1.9765833333333334,
+   2.986666666666667
+  ]
+ ]
+}
