@@ -6,7 +6,7 @@ voices that run offline (only the Contents page and two running heads are shown 
 over animation drawn in code with [`ManimGX`](https://github.com/academa-labs/manimgx). The score and
 the sound effects are synthesized in code as well, with no samples.
 
-https://github.com/user-attachments/assets/1c9d3c1e-d681-4b43-8e9a-8da34c681f3f
+https://github.com/user-attachments/assets/ae81cbf5-5bdb-4781-95ec-06fdd77436b2
 
 *A one-minute preview, with scenes of Flatland, the age of color, Lineland, the Sphere, Pointland, and the prison.*
 
