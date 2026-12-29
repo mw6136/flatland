@@ -3057,7 +3057,7 @@ every frame of the film is drawn.
 - A part is final only when its render reports no layout problems (2D) and no sound cut short.
 - Folders `drafts/` and `renders/` sit directly in the project root, because the root is already
   180 characters and Windows paths stop at 260. The narration cache is `film/voice/` (beside the scene
-  files); music and effects cache in `film/music/` and `film/sfx/`.
+  files); the score and effects are in `music/` and `sfx/` at the root (sound.md § 8).
 - The expected total is about 40 parts; simple 2D at `medium` renders at about 2.6 times real time, shots
   with updaters at 3 to 4 times; the whole film in about 10 to 16 hours of rendering, two parts at
   a time (an estimate from the measures above).

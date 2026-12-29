@@ -642,8 +642,8 @@ That is 39 scenes and about 3¾ hours with the title sequences, cards, and credi
 - **Tempo** is given in quarter notes a minute (♩) unless stated; a beat at ♩ = 72 lasts
   60/72 s. Onsets are placed at `round(beat × 60/♩ × 48000)` samples, so loop periods need not
   be whole numbers of samples per beat.
-- A prototype parser and bar checker is `scratchpad/work/sound/t_notation.py`; every string
-  below passes it.
+- A prototype parser and bar checker, a scratch script not kept in this repository, passes every
+  string below.
 
 ### 4.2 The Flatland theme (D minor, 3/4, ♩ = 84, 16 bars = 34.29 s)
 
