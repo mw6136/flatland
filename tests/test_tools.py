@@ -20,7 +20,8 @@ What is proven, with asserts:
 - join_film: no drift (each flash and its click in the joined film, at the place the part put
   them, to the frame), captions shifted by the exact frame-count offsets, chapters, and the
   loudness targets of docs/sound.md § 7.4 (master -16.0 ± 0.3 LUFS; the MP4 -16.0 ± 0.5 LUFS and
-  a true peak of at most -1.0 dBTP by ffmpeg);
+  a true peak of at most -1.0 dBTP by ffmpeg), after the retiming of tools/retime_film.py, whose
+  own checks (every packet at its time, the sound, chapters, and captions as joined) must pass;
 - check_mix: stems and the music-to-voice ratio of a scene re-run without video;
 - draft: a draft render, `manimgx inspect` storyboards, and one PNG per line.
 """

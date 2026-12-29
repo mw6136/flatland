@@ -6,6 +6,7 @@
                                                               the parts of a scene file outside the playlist
     options: --folder renders/   --skip-missing (join what exists)   --keep (keep the WAVs)
              --no-master (encode the pre-master as it is)   --no-verify
+             --no-retime (keep the join's own decode times, step 8)
 
 Zero drift (docs/api/sound_render.md § 6.5, measured there): each part's video is stream-copied
 into a file of its own (no audio among the concat inputs, which is what made every join add
@@ -41,6 +42,10 @@ Steps:
    and B-frames shift decode times), the chapters as ffmpeg reads them back (titles, starts, and
    ends within 1 ms), and its sound with ffmpeg's `ebur128` (sound.md § 7.5: -16.0 ± 0.5 LUFS,
    true peak ≤ -1.0 dBTP).
+8. tools/retime_film.py gives the video new decode times, without re-encoding, and checks the
+   result packet by packet: the concat join keeps each part's decode-time shift, so seeks land
+   up to 8 s late and Windows' Media Foundation, which ignores the join's edit list, shows the
+   picture 1.2 s behind the sound (its docstring has the measurements and the method).
 
 Temporary files sit directly in build/ (the project root is 180 characters long and Windows
 paths stop at 260) and are deleted at the end unless --keep.
@@ -397,6 +402,7 @@ class JoinReport:
     captions: int
     master: dict | None = None
     film: dict | None = None  # ffmpeg's ebur128 of the finished file, and its frame count
+    retime: dict | None = None  # tools/retime_film.py's report (step 8)
     checks: dict[str, bool] = field(default_factory=dict)
     warnings: list[str] = field(default_factory=list)
     elapsed: float = 0.0
@@ -418,6 +424,10 @@ class JoinReport:
                          f"{self.master['after']['true_peak']:.2f} dBTP (WAV)")
         if self.film:
             lines.append(f"  film:   {self.film['ebur128']}")
+        if self.retime:
+            lines.append(f"  retime: {self.retime['packets']} video packets, keyframes decoding more "
+                         f"than 2 frames early {self.retime['keyframes_decoding_more_than_2_frames_early']}, "
+                         f"{self.retime['search']['slowed_falls']} falls slowed")
         for name, passed in self.checks.items():
             lines.append(f"  {'ok  ' if passed else 'FAIL'}  {name}")
         lines += [f"  warning: {w}" for w in self.warnings]
@@ -505,7 +515,7 @@ def timeline_errors(path: Path, counts: Sequence[int], offsets: Sequence[Fractio
 
 def join(parts: Sequence[rf.Part], output: Path | str = BUILD / f"{FILM_NAME}.mp4", *,
          folder: Path = rf.RENDERS, master_audio: bool = True, keep: bool = False,
-         verify: bool = True, skip_missing: bool = False,
+         verify: bool = True, skip_missing: bool = False, retime: bool = True,
          echo: Callable[[str], None] = print) -> JoinReport:
     """Join rendered parts into one film with zero drift.
 
@@ -517,6 +527,7 @@ def join(parts: Sequence[rf.Part], output: Path | str = BUILD / f"{FILM_NAME}.mp
         keep: Keep the pre-master and master WAVs and the video copies.
         verify: Check the result's frame count and loudness with ffmpeg.
         skip_missing: Leave out parts that have no render (else raise).
+        retime: Give the video new decode times at the end (step 8, tools/retime_film.py).
         echo: Where progress goes.
 
     Returns:
@@ -676,6 +687,13 @@ def join(parts: Sequence[rf.Part], output: Path | str = BUILD / f"{FILM_NAME}.mp
                 abs(loud.integrated - LOUDNESS[0]) <= LOUDNESS[1])
             report.checks[f"film true peak ≤ {MAX_TRUE_PEAK} dBTP (ebur128)"] = (
                 loud.true_peak <= MAX_TRUE_PEAK)
+    if retime:
+        import retime_film
+
+        echo(f"join: retiming {output.name}")
+        report.retime = retime_film.retime(output, output, srt if cues else None, verify=verify,
+                                           echo=echo)
+        report.checks.update({f"retimed: {k}": v for k, v in report.retime["checks"].items()})
     if not keep:
         for path in temps:
             path.unlink(missing_ok=True)
@@ -697,6 +715,8 @@ def main(argv: list[str]) -> int:
     parser.add_argument("--keep", action="store_true", help="keep the WAVs and video copies")
     parser.add_argument("--no-master", action="store_true", help="encode the pre-master as is")
     parser.add_argument("--no-verify", action="store_true", help="skip the checks of the result")
+    parser.add_argument("--no-retime", action="store_true",
+                        help="keep the join's own decode times (step 8)")
     parser.add_argument("--file", type=Path, help="a scene file outside the playlist (its parts)")
     parser.add_argument("--section", help="with --file: the line file naming its parts")
     parser.add_argument("--lines", type=Path, help="the line files' folder (default film/lines)")
@@ -706,7 +726,8 @@ def main(argv: list[str]) -> int:
              else rf.playlist(warn=lambda w: print(f"note: {w}")))
     parts = rf.select(every, args.only)
     report = join(parts, args.output, folder=args.folder, master_audio=not args.no_master,
-                  keep=args.keep, verify=not args.no_verify, skip_missing=args.skip_missing)
+                  keep=args.keep, verify=not args.no_verify, skip_missing=args.skip_missing,
+                  retime=not args.no_retime)
     print(report.text())
     return 0 if report.ok else 1
 

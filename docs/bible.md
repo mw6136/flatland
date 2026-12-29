@@ -2808,7 +2808,11 @@ No sound is louder than the narration's peaks; nothing is sampled.
   reflowed to the usual subtitle limits: a cue under 5/6 s, or read faster than 22 characters a
   second, joins its neighbor of the same spoken line or is held into the pause after it, and a
   cue has at most two lines of 42 characters; chapters), and
-  verifies the result: `build/Flatland.mp4` and `build/Flatland.srt`.
+  verifies the result: `build/Flatland.mp4` and `build/Flatland.srt`. Its last step (unless
+  `--no-retime`) is `tools/retime_film.py`.
+- `tools/retime_film.py [FILM] [-o OUT] [--srt S]` gives a joined film's video new decode times,
+  without re-encoding (the method and its measurements are in its docstring), so that seeks land
+  on time and `VLC` and Windows' `Media Foundation` play picture and sound in sync.
 - `tools/check_mix.py S04A` (the scene's stems), `--renders` (the parts' soundtracks), `--film`
   (the finished film's loudness), sound.md § 7.5.
 - `tools/render_score.py [names] [--list] [--check-only] [--workers N] [--determinism N]` builds

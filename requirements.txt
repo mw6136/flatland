@@ -4,6 +4,9 @@ manimgx==0.1.1
 numpy==2.5.5
 soundfile==0.14.0
 imageio-ffmpeg==0.8.2
+# the release film's decode times (tools/retime_film.py); PyPI has since yanked 19.0.1 for a
+# fault in decoding sound, which the tool does not do
+av==19.0.1
 # speaking lines again (the voice cache in film/voice/ already holds every line)
 kokoro-onnx==0.6.1
 onnxruntime==1.32.0

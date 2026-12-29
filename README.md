@@ -195,7 +195,11 @@ render) are made in `Python` with `NumPy` by [`flatland/synth/`](flatland/synth/
    sample for sample, masters the sound to −16 LUFS with a true-peak limiter at −1.5 dBTP
    ([`tools/master.py`](tools/master.py)), merges and reflows the subtitles (at most two lines of
    42 characters, at least 5/6 s each), adds the chapters, and verifies the result, chapters
-   included.
+   included. Last, [`tools/retime_film.py`](tools/retime_film.py) gives the video new decode
+   times, without re-encoding. The concat join keeps each part's own decode times, with which
+   seeks landed up to 8 s late and Windows' `Media Foundation` showed the picture 1.2 s behind the
+   sound. With the new ones, seeks land on time (at most 2 frames late, except near the 10 longest
+   holds), and `VLC` and Windows play picture and sound in sync.
 7. **Review.** Every line was drafted and reviewed at its end frame. The finished film was then
    reviewed again at full resolution, in 15 stretches, each checked by a second, skeptical
    reviewer. Of the 99 defects confirmed, all but one were fixed in three rounds, each verified
@@ -214,7 +218,7 @@ The code, scripts, and documents were written with `Claude Code` (Anthropic `Opu
 | `script/` | the shot script of each section |
 | `film/` | the scene files, the line files (`lines/`), and the voice cache (`voice/`) |
 | `flatland/` | the shared library on `ManimGX`, with the synthesizer (`synth/`) |
-| `tools/` | rendering, drafting, joining, mastering, voicing, and checking tools |
+| `tools/` | rendering, drafting, joining, retiming, mastering, voicing, and checking tools |
 | `tests/` | the tests, plain scripts (`python tests/test_scene.py`) |
 | `docs/` | the style bible, library guide and library requests (with the final review), rulings, brief, sound design, running time, continuity and pronunciation records, and notes on `ManimGX`'s API (`api/`) |
 | `review/` | the library's style frames (`lib_*.png`, approved by ruling 30, and `lib2_*.png`, from library pass 2) and the casting reel from which the narrator was chosen |
@@ -238,7 +242,7 @@ repository's root (several tools need it, among them `tools/join_film.py`, `tool
 ```sh
 python tools/render_score.py          # optional: synthesize music/ and sfx/ again, and rewrite their manifests
 python tools/render_film.py --jobs 3  # render the 43 parts into renders/
-python tools/join_film.py             # join and master them into build/Flatland.mp4 and .srt
+python tools/join_film.py             # join, master, and retime them into build/Flatland.mp4 and .srt
 ```
 
 Other useful commands:
@@ -301,6 +305,7 @@ through [`kokoro-onnx`](https://github.com/thewh1teagle/kokoro-onnx) by thewh1te
 | [`NumPy`](https://numpy.org/) | geometry, and the whole synthesizer | BSD-3-Clause |
 | [`python-soundfile`](https://github.com/bastibe/python-soundfile) and [`libsndfile`](https://libsndfile.github.io/libsndfile/) | FLAC and WAV files | BSD-3-Clause; LGPL |
 | [`imageio-ffmpeg`](https://github.com/imageio/imageio-ffmpeg), with an [`FFmpeg 9.0.2`](https://ffmpeg.org/) build from [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) | joining, measuring loudness, and encoding the sound | BSD-2-Clause; GPL-3.0-or-later ([`FFmpeg` licensing](https://ffmpeg.org/legal.html)) |
+| [`PyAV`](https://pyav.basswood.io/) | retiming the film's video, and decoding the pictures that the retiming measures | BSD-3-Clause |
 | [`x264`](https://www.videolan.org/developers/x264.html) | the H.264 encoder inside `ManimGX` | GPL-2.0-or-later |
 | [New Computer Modern](https://ctan.org/pkg/newcomputermodern) by Antonis Tsolomitis, through `Typst` | the typeface | GPL-3.0-or-later with font exception (roman); GUST Font License (italic) |
 | [`Pillow`](https://python-pillow.org/) | the tests' frame checks | MIT-CMU |
